@@ -7,7 +7,7 @@
       <color>242424D0</color>
       <!-- fadeShader applies to the background fading (whole screen) -->
       <fadeShader>
-        <path>:/shaders/blur.glsl</path>
+        <path>./blur.glsl</path>
         <blur>4</blur>
       </fadeShader>
       <!-- menuShader applies under the menu only -->
@@ -38,7 +38,7 @@
     </image>
     <!-- Blurs help bar on systemview -->
     <screenshader name="syshelpblur" extra="static" ifHelpPrompts="true">
-      <path>:/shaders/blur.glsl</path>
+      <path>./blur.glsl</path>
       <pos>0 0.935</pos>
       <size>1 0.066</size>
       <zIndex>49</zIndex>
@@ -58,7 +58,7 @@
   <view name="basic, detailed, grid, gamecarousel">
     <!-- Blurs help bar on gamelists -->
     <screenshader name="gamelistblur" extra="true" ifHelpPrompts="true">
-      <path>:/shaders/blur.glsl</path>
+      <path>./blur.glsl</path>
       <pos>0 0.935</pos>
       <size>1 0.066</size>
       <zIndex>49</zIndex>
