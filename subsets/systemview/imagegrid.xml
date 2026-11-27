@@ -17,7 +17,7 @@
       <pos>0.005 0.22</pos>
       <size>0.99 0.78</size>
       <pos verticalScreen="true">0.005 0.17</pos>
-      <size verticalScreen="true">0.99 0.83</size>      
+      <size verticalScreen="true">0.99 0.83</size>
       <cellProportion>1.25</cellProportion>
       <autoLayout verticalScreen="true">2 0</autoLayout>
       <cellProportion verticalScreen="true">1.33</cellProportion>
@@ -213,14 +213,6 @@
       <size verticalScreen="true">1 0.83</size>
       <zIndex>13</zIndex>
     </image>
-    <text name="systemInfo" visible="false"/>
-    <text name="systemInfoEx" extra="true">
-      <alignment>right</alignment>
-      <verticalAlignment>center</verticalAlignment>
-      <pos>0.03 0.04</pos>
-      <size>0.94 0.16</size>
-      <pos verticalScreen="true">0.03 0.02</pos>
-    </text>
     <!-- White logos -->
     <image name="logo">
       <path>${themePath}/art/logos/${system.theme}-w.png</path>
@@ -245,5 +237,45 @@
       <path>${themePath}/art/logos/jp/${system.theme}.svg</path>
       <path>${themePath}/art/logos/jp/${system.theme}-w.svg</path>
     </image>
+    <!-- Header -->
+    <image name="headerLine" extra="static">
+      <pos verticalScreen="false">0 0.155</pos>
+    </image>
+    <image name="headerLineShadow" extra="true">
+      <pos verticalScreen="false">0 0.16</pos>
+    </image>
+    <image name="headerConsole" extra="true" ifSubset="systembackground:consoles">
+      <pos>0.5 0.08</pos>
+      <minSize>1 0.16</minSize>
+    </image>
+    <text name="systemInfo" visible="false"/>
+    <text name="systemInfoEx" verticalScreen="false" extra="true">
+      <alignment>right</alignment>
+      <pos>0.03 0.00</pos>
+      <size>0.94 0.16</size>
+      <lineSpacing>1.3</lineSpacing>
+      <fontSize>0.018</fontSize>
+    </text>
+    <text name="manufacturerName" extra="static">
+      <pos>0.029 0.016</pos>
+    </text>
+    <text name="fullName" extra="true">
+      <pos>0.03 0.095</pos>
+      <text>{system:fullName}+({system:releaseYear}.empty()?"":" ("+{system:releaseYear}+")")</text>
+    </text>
+    <text name="releaseYyear" extra="true" visible="false"/>
+    <image name="backgroundEraser" extra="static">
+      <pos>0 0.16</pos>
+      <size>1 0.84</size>
+    </image>
+    <image name="backgroundFader" extra="static">
+      <pos>0 0.16</pos>
+      <size>1 0.84</size>
+    </image>
+    <control name="ControllerOverlay" extra="true" pos="0.5 0.08" maxSize="0.33 0.13"/>
+    <imagegrid name="imagegrid">
+      <pos>0.005 0.16</pos>
+      <size>0.99 0.84</size>
+    </imagegrid>
   </view>
 </theme>

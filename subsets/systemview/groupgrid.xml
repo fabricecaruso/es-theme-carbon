@@ -10,7 +10,7 @@
     <include name="alpha" displayName="Alphabetical"/>
     <include name="start" displayName="Start"/>
     <include name="end" displayName="End"/>
-    <include name="customatstart" displayName="Custom collections at Start / Auto Collections at Bottom"/>
+    <include name="customatstart" displayName="Custom at Start / Auto at Bottom"/>
   </subset>
   <view name="system" extraTransition="fade &amp; slide" extraTransitionSpeed="400" extraTransitionDirection="vertical">
     <imagegrid name="imagegrid">

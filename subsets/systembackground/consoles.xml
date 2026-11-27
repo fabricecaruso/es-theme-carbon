@@ -16,8 +16,8 @@
       <color>FFFFFFF0</color>
       <zIndex>21</zIndex>
       
-      <pos ifSubset="systemview:imagegrid">0.5 0.11</pos>
-      <maxSize ifSubset="systemview:imagegrid">0.33 0.19</maxSize>
+      <pos ifSubset="systemview:imagegrid|systemview:groupimagegrid">0.5 0.08</pos>
+      <maxSize ifSubset="systemview:imagegrid|systemview:groupimagegrid">0.33 0.13</maxSize>
     </image>
     <image name="ControllerOverlay" extra="true" region="br">
       <path>./../../art/consoles/br/${system.theme}.png</path>

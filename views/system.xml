@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!--
 Theme: es-theme-carbon
 author: Fabrice CARUSO
@@ -80,6 +80,8 @@ originally based on: "simple" by nils bonenberger
       <color>${baseColor}</color>
       <zIndex>19</zIndex>
       <linearSmooth>true</linearSmooth>
+	  <pos ifSubset="systemview:imagegrid|systemview:groupimagegrid">0.5 0.08</pos>
+	  <maxSize ifSubset="systemview:imagegrid|systemview:groupimagegrid">0.33 0.13</maxSize>
     </image>
   </view>    
   <feature supported="manufacturer">
@@ -102,6 +104,7 @@ originally based on: "simple" by nils bonenberger
         <glowSize tinyScreen="true">1</glowSize>
       </text>
       <text name="fullName" extra="true">
+      <!--<text>{system:fullName}+({system:releaseYear}.empty()?"":" ("+{system:releaseYear}+")")</text>-->
         <text>${system.fullName}</text>
         <alignment>left</alignment>
         <verticalAlignment>top</verticalAlignment>
