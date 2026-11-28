@@ -14,6 +14,7 @@
   </subset>
   <view name="system" extraTransition="fade &amp; slide" extraTransitionSpeed="400" extraTransitionDirection="vertical">
     <imagegrid name="imagegrid">
+      <padding>0.03 0.03 0.03 0.11</padding>
       <groupBy>manufacturer</groupBy>
       <groupBy ifSubset="groupgridby:hardwareType">hardwareType</groupBy>
       <groupHeight>0.038</groupHeight>

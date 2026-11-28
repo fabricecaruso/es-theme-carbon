@@ -18,7 +18,7 @@
       <size>0.99 0.78</size>
       <pos verticalScreen="true">0.005 0.17</pos>
       <size verticalScreen="true">0.99 0.83</size>
-      <cellProportion>1.25</cellProportion>
+      <cellProportion>1.10</cellProportion>
       <autoLayout verticalScreen="true">2 0</autoLayout>
       <cellProportion verticalScreen="true">1.33</cellProportion>
       <margin>${grid.itemspacing.px}</margin>
