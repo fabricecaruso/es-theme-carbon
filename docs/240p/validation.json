@@ -1,0 +1,103 @@
+{
+  "sourceCommit": "f58038ef7797d87904fea1ca2d8bdf5c52721a0b",
+  "testedPackageRevision": 9,
+  "testedPackageSha256": "4ddccb5818c28c4f03fd528ca95b5aac782b4bd2f8519bf100c1206ed4edb8ae",
+  "testedFromCleanExtractedZip": true,
+  "method": "Native checks of description timing, optional video playback, artwork and HD equivalence; includes five baseline reference cases",
+  "environment": "Batocera EmulationStation v39; Xvfb; llvmpipe; synthetic test entries and media",
+  "userTesting": {
+    "testedBy": "Redemp",
+    "batoceraVersions": [
+      "v44",
+      "v45"
+    ],
+    "source": "Confirmed by Redemp"
+  },
+  "resolutions": [
+    "320x240",
+    "321x240"
+  ],
+  "configurations": 54,
+  "captures": 211,
+  "issues": [],
+  "originalFiles": 2330,
+  "originalArtworkUnchanged": true,
+  "originalNon240pXmlSemanticsPreserved": true,
+  "modifiedRuntimeFiles": 13,
+  "addedRuntimeFiles": 33,
+  "rootSvgFiles": 0,
+  "previousBaselineValidation": [
+    {
+      "revision": 7,
+      "configurations": 38,
+      "captures": 226
+    },
+    {
+      "revision": 8,
+      "configurations": 18,
+      "captures": 108
+    }
+  ],
+  "candidateCases": 49,
+  "referenceCases": 5,
+  "hdComparisons": [
+    {
+      "width": 1280,
+      "height": 720,
+      "view": "detailed",
+      "differentPixels": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "view": "Content",
+      "differentPixels": 0
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "view": "detailed",
+      "differentPixels": 0
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "view": "Content",
+      "differentPixels": 0
+    }
+  ],
+  "hdComparisonMethod": "Identical private removal of storyboards, text scrolling, selected-card zoom and border colour animation in before/after HD fixtures; shipped files unchanged",
+  "forced1080pLayoutChecked": true,
+  "metadataFontReductionPercent": 6.805111821086262,
+  "verticalScrollReductionPercent": 35.71428571428571,
+  "screenshotNativeResolution": [
+    320,
+    240
+  ],
+  "screenshotPublishedResolution": [
+    640,
+    480
+  ],
+  "screenshotScaling": "2x nearest-neighbour",
+  "screenshotsUseBundledCarbonArtwork": true,
+  "additionalDeepReview": {
+    "configurations": 64,
+    "captures": 1059,
+    "issues": [],
+    "caseKinds": {
+      "motion": 20,
+      "edges": 10,
+      "toggle": 11,
+      "manual": 6,
+      "activation": 10,
+      "menu": 3,
+      "status": 4
+    },
+    "runtimeUnchanged": true,
+    "method": "Current packaged theme; independent video switches, rapid/held system navigation, media/metadata edge cases, manual grids, resolution boundaries, menus and status visibility",
+    "activationMethod": "Private marker inside the unchanged conditional 240p include; production files and resolution predicate unmodified",
+    "originalXmlSemanticsChecked": 13,
+    "literalAssetReferencesChecked": 124,
+    "generatorReproducesPublishedTheme": true
+  }
+}

@@ -17,7 +17,7 @@
       <cellProportion verticalScreen="true">0.77</cellProportion>
       <autoLayout verticalScreen="true">2 0</autoLayout>
       <margin>0.008 0.010</margin>
-      <itemTemplate>
+      <itemTemplate if="${layout240pEnabled} == 0">
         <container name="contentRoot">
           <pos>0 0</pos>
           <size>1 1</size>

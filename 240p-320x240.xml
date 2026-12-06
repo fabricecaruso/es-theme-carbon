@@ -1,0 +1,2981 @@
+<?xml version='1.0' encoding='utf-8'?>
+<theme defaultView="Icons">
+  <formatVersion>7</formatVersion>
+  <variables>
+    <font240pSetting>${settings.FontScale}</font240pSetting>
+    <font240pScale>1.5</font240pScale>
+    <font240pScale if="${font240pSetting} &gt;= '0' &amp;&amp; ${font240pSetting} &lt; '4'">${font240pSetting} * 1.0</font240pScale>
+    <font240pScale if="${font240pScale} &lt;= 0 || ${font240pScale} &gt;= 4">1.5</font240pScale>
+    <menu240pSetting>${settings.MenuFontScale}</menu240pSetting>
+    <menu240pScale>1.5</menu240pScale>
+    <menu240pScale if="${menu240pSetting} &gt;= '0' &amp;&amp; ${menu240pSetting} &lt; '4'">${menu240pSetting} * 1.0</menu240pScale>
+    <menu240pScale if="${menu240pScale} &lt;= 0 || ${menu240pScale} &gt;= 4">1.5</menu240pScale>
+    <rows240p>7</rows240p>
+    <rows240p if="${font240pScale} &gt; 1.5">7</rows240p>
+    <rows240p if="${font240pScale} &gt; 1.9">6</rows240p>
+    <rows240p if="${font240pScale} &gt; 2.2">5</rows240p>
+    <rows240p if="${font240pScale} &gt; 2.6">4</rows240p>
+    <rows240p if="${font240pScale} &gt; 3.2">3</rows240p>
+    <selector240pHeight>0.675 / ${rows240p}</selector240pHeight>
+    <font240pList>0.05</font240pList>
+    <font240pList if="${font240pScale} &lt; 1.5">0.0751 / ${font240pScale}</font240pList>
+    <font240pHeading>0.0751 / ${font240pScale}</font240pHeading>
+    <font240pTitle>0.066666667 / ${font240pScale}</font240pTitle>
+    <font240pCard>0.0626 / ${font240pScale}</font240pCard>
+    <font240pSmall>0.0626 / ${font240pScale}</font240pSmall>
+    <font240pMenuHeading>0.0626 / ${menu240pScale}</font240pMenuHeading>
+    <font240pMenuBody>0.066666667 / ${menu240pScale}</font240pMenuBody>
+    <font240pMenuSmall>0.058333333 / ${menu240pScale}</font240pMenuSmall>
+    <font240pStatus>0.0626 / ${font240pScale}</font240pStatus>
+    <font240pMetadata>0.05834 / ${font240pScale}</font240pMetadata>
+    <font240pSystemHelp>0.05834 / ${font240pScale}</font240pSystemHelp>
+    <font240pSystemHelp ifSubset="helpsystem:6buttons|8buttons">0.0542 / ${font240pScale}</font240pSystemHelp>
+    <selection240pColor>${baseColor}</selection240pColor>
+    <help240pColor>${baseColor}</help240pColor>
+    <help240pA>./art/buttons/240p-help-a.svg</help240pA>
+    <help240pB>./art/buttons/240p-help-b.svg</help240pB>
+    <help240pX>./art/buttons/240p-help-x.svg</help240pX>
+    <help240pY>./art/buttons/240p-help-y.svg</help240pY>
+    <help240pA ifSubset="helpsystem:xboxbuttons">./art/buttons/240p-help-b.svg</help240pA>
+    <help240pB ifSubset="helpsystem:xboxbuttons">./art/buttons/240p-help-a.svg</help240pB>
+    <help240pX ifSubset="helpsystem:xboxbuttons">./art/buttons/240p-help-y.svg</help240pX>
+    <help240pY ifSubset="helpsystem:xboxbuttons">./art/buttons/240p-help-x.svg</help240pY>
+    <help240pA ifSubset="helpsystem:psxbuttons">./art/buttons/240p-help-circle.svg</help240pA>
+    <help240pB ifSubset="helpsystem:psxbuttons">./art/buttons/240p-help-cross.svg</help240pB>
+    <help240pX ifSubset="helpsystem:psxbuttons">./art/buttons/240p-help-triangle.svg</help240pX>
+    <help240pY ifSubset="helpsystem:psxbuttons">./art/buttons/240p-help-square.svg</help240pY>
+    <help240pA ifSubset="helpsystem:buttons">./art/buttons/240p-help-position-east.svg</help240pA>
+    <help240pB ifSubset="helpsystem:buttons">./art/buttons/240p-help-position-south.svg</help240pB>
+    <help240pX ifSubset="helpsystem:buttons">./art/buttons/240p-help-position-north.svg</help240pX>
+    <help240pY ifSubset="helpsystem:buttons">./art/buttons/240p-help-position-west.svg</help240pY>
+    <help240pA ifSubset="helpsystem:6buttons">./art/buttons/240p-help-6buttons-east.svg</help240pA>
+    <help240pB ifSubset="helpsystem:6buttons">./art/buttons/240p-help-6buttons-south.svg</help240pB>
+    <help240pX ifSubset="helpsystem:6buttons">./art/buttons/240p-help-6buttons-north.svg</help240pX>
+    <help240pY ifSubset="helpsystem:6buttons">./art/buttons/240p-help-6buttons-west.svg</help240pY>
+    <help240pA ifSubset="helpsystem:8buttons">./art/buttons/240p-help-8buttons-east.svg</help240pA>
+    <help240pB ifSubset="helpsystem:8buttons">./art/buttons/240p-help-8buttons-south.svg</help240pB>
+    <help240pX ifSubset="helpsystem:8buttons">./art/buttons/240p-help-8buttons-north.svg</help240pX>
+    <help240pY ifSubset="helpsystem:8buttons">./art/buttons/240p-help-8buttons-west.svg</help240pY>
+    <help240pColor ifSubset="colorset:blue">588CD3</help240pColor>
+    <selection240pColor ifSubset="colorset:cyan">198383</selection240pColor>
+    <help240pColor ifSubset="colorset:cyan">2E9999</help240pColor>
+    <selection240pColor ifSubset="colorset:gray">767676</selection240pColor>
+    <help240pColor ifSubset="colorset:gray">A4A4A4</help240pColor>
+    <selection240pColor ifSubset="colorset:green">1F891F</selection240pColor>
+    <help240pColor ifSubset="colorset:green">449E44</help240pColor>
+    <selection240pColor ifSubset="colorset:orange">A86700</selection240pColor>
+    <help240pColor ifSubset="colorset:orange">DD8800</help240pColor>
+    <help240pColor ifSubset="colorset:red">C27878</help240pColor>
+    <help240pColor ifSubset="colorset:violet">D462B2</help240pColor>
+    <selection240pColor ifSubset="colorset:yellow">8C7414</selection240pColor>
+    <help240pColor ifSubset="colorset:yellow">BF9F1C</help240pColor>
+    <help240pColor ifSubset="helpsystem:standard">D8D8D8</help240pColor>
+  </variables>
+  <include ifSubset="systembackground:carbon controllers|mini-consoles|simple|mini random image|mini random box|mini random video">./subsets/systembackground/animatedbackground.xml</include>
+  <view name="basic,detailed,video,grid,gamecarousel">
+    <image name="logo,md_image,md_thumbnail,md_marquee,md_flag,md_manual,md_nomanual,md_savestate,md_nosavestate,md_cheevos,md_notcheevos,md_kidgame,md_notkidgame,md_hidden" />
+    <text name="logoText,md_name,md_description,md_developer,md_publisher,md_genre,md_players,md_playcount,md_gametime,md_lbl_rating,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_releasedate" />
+    <rating name="md_rating" />
+    <datetime name="md_releasedate,md_lastplayed" />
+    <video name="md_video" />
+    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoEx,top,top-shadow,topLine,topline,videobox">
+      <visible>false</visible>
+    </control>
+    <clock name="clock">
+      <visible>false</visible>
+      <color>00000000</color>
+      <opacity>0</opacity>
+    </clock>
+    <rectangle name="240p-shade" extra="true">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <color>00000060</color>
+      <zIndex>10000</zIndex>
+    </rectangle>
+    <text name="240p-title" extra="true">
+      <text>${system.fullName}</text>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pHeading}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10040</zIndex>
+      <pos>0.05 0.1</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.1</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+    </text>
+    <helpsystem name="help">
+      <pos>0.05 0.916666667</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pSmall}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>${help240pColor}</iconColor>
+      <glowSize>0</glowSize>
+      <iconStart>./art/buttons/240p-help-start.svg</iconStart>
+      <iconSelect>./art/buttons/240p-help-select.svg</iconSelect>
+      <iconA>${help240pA}</iconA>
+      <iconB>${help240pB}</iconB>
+      <iconX>${help240pX}</iconX>
+      <iconY>${help240pY}</iconY>
+      <iconUpDown>./art/buttons/240p-help-dpad-updown.svg</iconUpDown>
+      <iconLeftRight>./art/buttons/240p-help-dpad-leftright.svg</iconLeftRight>
+      <iconUpDownLeftRight>./art/buttons/240p-help-dpad-all.svg</iconUpDownLeftRight>
+    </helpsystem>
+    <clock name="240p-status-clock" extra="true">
+      <pos>0.05 0.025</pos>
+      <size>0.25 0.058333333</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pSmall}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <multiLine>false</multiLine>
+      <autoScroll>none</autoScroll>
+      <glowSize>0</glowSize>
+      <zIndex>10040</zIndex>
+    </clock>
+    <networkIcon name="240p-status-network" extra="true">
+      <pos>0.90625 0.041666667</pos>
+      <size>0.04375 0.058333333</size>
+      <origin>0 0</origin>
+      <path>./art/icons/240p-wifi.svg</path>
+      <networkIcon>./art/icons/240p-wifi.svg</networkIcon>
+      <color>FFFFFF</color>
+      <visible>{settings:ShowNetworkIndicator} &amp;&amp; {global:network}</visible>
+      <zIndex>10040</zIndex>
+    </networkIcon>
+  </view>
+  <customView name="Boxes">
+    <image name="logo,md_image,md_thumbnail,md_marquee,md_flag,md_manual,md_nomanual,md_savestate,md_nosavestate,md_cheevos,md_notcheevos,md_kidgame,md_notkidgame,md_hidden" />
+    <text name="logoText,md_name,md_description,md_developer,md_publisher,md_genre,md_players,md_playcount,md_gametime,md_lbl_rating,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_releasedate" />
+    <rating name="md_rating" />
+    <datetime name="md_releasedate,md_lastplayed" />
+    <video name="md_video" />
+    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoEx,top,top-shadow,topLine,topline,videobox">
+      <visible>false</visible>
+    </control>
+    <clock name="clock">
+      <visible>false</visible>
+      <color>00000000</color>
+      <opacity>0</opacity>
+    </clock>
+    <rectangle name="240p-shade" extra="true">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <color>00000060</color>
+      <zIndex>10000</zIndex>
+    </rectangle>
+    <text name="240p-title" extra="true">
+      <text>${system.fullName}</text>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pHeading}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10040</zIndex>
+      <pos>0.05 0.1</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.1</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+    </text>
+    <helpsystem name="help">
+      <pos>0.05 0.916666667</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pSmall}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>${help240pColor}</iconColor>
+      <glowSize>0</glowSize>
+      <iconStart>./art/buttons/240p-help-start.svg</iconStart>
+      <iconSelect>./art/buttons/240p-help-select.svg</iconSelect>
+      <iconA>${help240pA}</iconA>
+      <iconB>${help240pB}</iconB>
+      <iconX>${help240pX}</iconX>
+      <iconY>${help240pY}</iconY>
+      <iconUpDown>./art/buttons/240p-help-dpad-updown.svg</iconUpDown>
+      <iconLeftRight>./art/buttons/240p-help-dpad-leftright.svg</iconLeftRight>
+      <iconUpDownLeftRight>./art/buttons/240p-help-dpad-all.svg</iconUpDownLeftRight>
+    </helpsystem>
+    <clock name="240p-status-clock" extra="true">
+      <pos>0.05 0.025</pos>
+      <size>0.25 0.058333333</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pSmall}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <multiLine>false</multiLine>
+      <autoScroll>none</autoScroll>
+      <glowSize>0</glowSize>
+      <zIndex>10040</zIndex>
+    </clock>
+    <networkIcon name="240p-status-network" extra="true">
+      <pos>0.90625 0.041666667</pos>
+      <size>0.04375 0.058333333</size>
+      <origin>0 0</origin>
+      <path>./art/icons/240p-wifi.svg</path>
+      <networkIcon>./art/icons/240p-wifi.svg</networkIcon>
+      <color>FFFFFF</color>
+      <visible>{settings:ShowNetworkIndicator} &amp;&amp; {global:network}</visible>
+      <zIndex>10040</zIndex>
+    </networkIcon>
+  </customView>
+  <customView name="Carousel" inherits="grid">
+    <image name="logo,md_image,md_thumbnail,md_marquee,md_flag,md_manual,md_nomanual,md_savestate,md_nosavestate,md_cheevos,md_notcheevos,md_kidgame,md_notkidgame,md_hidden" />
+    <text name="logoText,md_name,md_description,md_developer,md_publisher,md_genre,md_players,md_playcount,md_gametime,md_lbl_rating,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_releasedate" />
+    <rating name="md_rating" />
+    <datetime name="md_releasedate,md_lastplayed" />
+    <video name="md_video" />
+    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoEx,top,top-shadow,topLine,topline,videobox">
+      <visible>false</visible>
+    </control>
+    <clock name="clock">
+      <visible>false</visible>
+      <color>00000000</color>
+      <opacity>0</opacity>
+    </clock>
+    <rectangle name="240p-shade" extra="true">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <color>00000060</color>
+      <zIndex>10000</zIndex>
+    </rectangle>
+    <text name="240p-title" extra="true">
+      <text>${system.fullName}</text>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pHeading}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10040</zIndex>
+      <pos>0.05 0.1</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.1</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+    </text>
+    <helpsystem name="help">
+      <pos>0.05 0.916666667</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pSmall}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>${help240pColor}</iconColor>
+      <glowSize>0</glowSize>
+      <iconStart>./art/buttons/240p-help-start.svg</iconStart>
+      <iconSelect>./art/buttons/240p-help-select.svg</iconSelect>
+      <iconA>${help240pA}</iconA>
+      <iconB>${help240pB}</iconB>
+      <iconX>${help240pX}</iconX>
+      <iconY>${help240pY}</iconY>
+      <iconUpDown>./art/buttons/240p-help-dpad-updown.svg</iconUpDown>
+      <iconLeftRight>./art/buttons/240p-help-dpad-leftright.svg</iconLeftRight>
+      <iconUpDownLeftRight>./art/buttons/240p-help-dpad-all.svg</iconUpDownLeftRight>
+    </helpsystem>
+    <clock name="240p-status-clock" extra="true">
+      <pos>0.05 0.025</pos>
+      <size>0.25 0.058333333</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pSmall}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <multiLine>false</multiLine>
+      <autoScroll>none</autoScroll>
+      <glowSize>0</glowSize>
+      <zIndex>10040</zIndex>
+    </clock>
+    <networkIcon name="240p-status-network" extra="true">
+      <pos>0.90625 0.041666667</pos>
+      <size>0.04375 0.058333333</size>
+      <origin>0 0</origin>
+      <path>./art/icons/240p-wifi.svg</path>
+      <networkIcon>./art/icons/240p-wifi.svg</networkIcon>
+      <color>FFFFFF</color>
+      <visible>{settings:ShowNetworkIndicator} &amp;&amp; {global:network}</visible>
+      <zIndex>10040</zIndex>
+    </networkIcon>
+  </customView>
+  <customView name="Tiles">
+    <image name="logo,md_image,md_thumbnail,md_marquee,md_flag,md_manual,md_nomanual,md_savestate,md_nosavestate,md_cheevos,md_notcheevos,md_kidgame,md_notkidgame,md_hidden" />
+    <text name="logoText,md_name,md_description,md_developer,md_publisher,md_genre,md_players,md_playcount,md_gametime,md_lbl_rating,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_releasedate" />
+    <rating name="md_rating" />
+    <datetime name="md_releasedate,md_lastplayed" />
+    <video name="md_video" />
+    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoEx,top,top-shadow,topLine,topline,videobox">
+      <visible>false</visible>
+    </control>
+    <clock name="clock">
+      <visible>false</visible>
+      <color>00000000</color>
+      <opacity>0</opacity>
+    </clock>
+    <rectangle name="240p-shade" extra="true">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <color>00000060</color>
+      <zIndex>10000</zIndex>
+    </rectangle>
+    <text name="240p-title" extra="true">
+      <text>${system.fullName}</text>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pHeading}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10040</zIndex>
+      <pos>0.05 0.1</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.1</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+    </text>
+    <helpsystem name="help">
+      <pos>0.05 0.916666667</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pSmall}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>${help240pColor}</iconColor>
+      <glowSize>0</glowSize>
+      <iconStart>./art/buttons/240p-help-start.svg</iconStart>
+      <iconSelect>./art/buttons/240p-help-select.svg</iconSelect>
+      <iconA>${help240pA}</iconA>
+      <iconB>${help240pB}</iconB>
+      <iconX>${help240pX}</iconX>
+      <iconY>${help240pY}</iconY>
+      <iconUpDown>./art/buttons/240p-help-dpad-updown.svg</iconUpDown>
+      <iconLeftRight>./art/buttons/240p-help-dpad-leftright.svg</iconLeftRight>
+      <iconUpDownLeftRight>./art/buttons/240p-help-dpad-all.svg</iconUpDownLeftRight>
+    </helpsystem>
+    <clock name="240p-status-clock" extra="true">
+      <pos>0.05 0.025</pos>
+      <size>0.25 0.058333333</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pSmall}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <multiLine>false</multiLine>
+      <autoScroll>none</autoScroll>
+      <glowSize>0</glowSize>
+      <zIndex>10040</zIndex>
+    </clock>
+    <networkIcon name="240p-status-network" extra="true">
+      <pos>0.90625 0.041666667</pos>
+      <size>0.04375 0.058333333</size>
+      <origin>0 0</origin>
+      <path>./art/icons/240p-wifi.svg</path>
+      <networkIcon>./art/icons/240p-wifi.svg</networkIcon>
+      <color>FFFFFF</color>
+      <visible>{settings:ShowNetworkIndicator} &amp;&amp; {global:network}</visible>
+      <zIndex>10040</zIndex>
+    </networkIcon>
+  </customView>
+  <customView name="Icons">
+    <image name="logo,md_image,md_thumbnail,md_marquee,md_flag,md_manual,md_nomanual,md_savestate,md_nosavestate,md_cheevos,md_notcheevos,md_kidgame,md_notkidgame,md_hidden" />
+    <text name="logoText,md_name,md_description,md_developer,md_publisher,md_genre,md_players,md_playcount,md_gametime,md_lbl_rating,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_releasedate" />
+    <rating name="md_rating" />
+    <datetime name="md_releasedate,md_lastplayed" />
+    <video name="md_video" />
+    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoEx,top,top-shadow,topLine,topline,videobox">
+      <visible>false</visible>
+    </control>
+    <clock name="clock">
+      <visible>false</visible>
+      <color>00000000</color>
+      <opacity>0</opacity>
+    </clock>
+    <rectangle name="240p-shade" extra="true">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <color>00000060</color>
+      <zIndex>10000</zIndex>
+    </rectangle>
+    <text name="240p-title" extra="true">
+      <text>${system.fullName}</text>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pHeading}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10040</zIndex>
+      <pos>0.05 0.1</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.1</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+    </text>
+    <helpsystem name="help">
+      <pos>0.05 0.916666667</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pSmall}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>${help240pColor}</iconColor>
+      <glowSize>0</glowSize>
+      <iconStart>./art/buttons/240p-help-start.svg</iconStart>
+      <iconSelect>./art/buttons/240p-help-select.svg</iconSelect>
+      <iconA>${help240pA}</iconA>
+      <iconB>${help240pB}</iconB>
+      <iconX>${help240pX}</iconX>
+      <iconY>${help240pY}</iconY>
+      <iconUpDown>./art/buttons/240p-help-dpad-updown.svg</iconUpDown>
+      <iconLeftRight>./art/buttons/240p-help-dpad-leftright.svg</iconLeftRight>
+      <iconUpDownLeftRight>./art/buttons/240p-help-dpad-all.svg</iconUpDownLeftRight>
+    </helpsystem>
+    <clock name="240p-status-clock" extra="true">
+      <pos>0.05 0.025</pos>
+      <size>0.25 0.058333333</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pSmall}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <multiLine>false</multiLine>
+      <autoScroll>none</autoScroll>
+      <glowSize>0</glowSize>
+      <zIndex>10040</zIndex>
+    </clock>
+    <networkIcon name="240p-status-network" extra="true">
+      <pos>0.90625 0.041666667</pos>
+      <size>0.04375 0.058333333</size>
+      <origin>0 0</origin>
+      <path>./art/icons/240p-wifi.svg</path>
+      <networkIcon>./art/icons/240p-wifi.svg</networkIcon>
+      <color>FFFFFF</color>
+      <visible>{settings:ShowNetworkIndicator} &amp;&amp; {global:network}</visible>
+      <zIndex>10040</zIndex>
+    </networkIcon>
+  </customView>
+  <customView name="Content">
+    <image name="logo,md_image,md_thumbnail,md_marquee,md_flag,md_manual,md_nomanual,md_savestate,md_nosavestate,md_cheevos,md_notcheevos,md_kidgame,md_notkidgame,md_hidden" />
+    <text name="logoText,md_name,md_description,md_developer,md_publisher,md_genre,md_players,md_playcount,md_gametime,md_lbl_rating,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_releasedate" />
+    <rating name="md_rating" />
+    <datetime name="md_releasedate,md_lastplayed" />
+    <video name="md_video" />
+    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoEx,top,top-shadow,topLine,topline,videobox">
+      <visible>false</visible>
+    </control>
+    <clock name="clock">
+      <visible>false</visible>
+      <color>00000000</color>
+      <opacity>0</opacity>
+    </clock>
+    <rectangle name="240p-shade" extra="true">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <color>00000060</color>
+      <zIndex>10000</zIndex>
+    </rectangle>
+    <text name="240p-title" extra="true">
+      <text>${system.fullName}</text>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pHeading}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10040</zIndex>
+      <pos>0.05 0.1</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.1</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+    </text>
+    <helpsystem name="help">
+      <pos>0.05 0.916666667</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pSmall}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>${help240pColor}</iconColor>
+      <glowSize>0</glowSize>
+      <iconStart>./art/buttons/240p-help-start.svg</iconStart>
+      <iconSelect>./art/buttons/240p-help-select.svg</iconSelect>
+      <iconA>${help240pA}</iconA>
+      <iconB>${help240pB}</iconB>
+      <iconX>${help240pX}</iconX>
+      <iconY>${help240pY}</iconY>
+      <iconUpDown>./art/buttons/240p-help-dpad-updown.svg</iconUpDown>
+      <iconLeftRight>./art/buttons/240p-help-dpad-leftright.svg</iconLeftRight>
+      <iconUpDownLeftRight>./art/buttons/240p-help-dpad-all.svg</iconUpDownLeftRight>
+    </helpsystem>
+    <clock name="240p-status-clock" extra="true">
+      <pos>0.05 0.025</pos>
+      <size>0.25 0.058333333</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pSmall}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <multiLine>false</multiLine>
+      <autoScroll>none</autoScroll>
+      <glowSize>0</glowSize>
+      <zIndex>10040</zIndex>
+    </clock>
+    <networkIcon name="240p-status-network" extra="true">
+      <pos>0.90625 0.041666667</pos>
+      <size>0.04375 0.058333333</size>
+      <origin>0 0</origin>
+      <path>./art/icons/240p-wifi.svg</path>
+      <networkIcon>./art/icons/240p-wifi.svg</networkIcon>
+      <color>FFFFFF</color>
+      <visible>{settings:ShowNetworkIndicator} &amp;&amp; {global:network}</visible>
+      <zIndex>10040</zIndex>
+    </networkIcon>
+  </customView>
+  <view name="screen">
+    <control name="clock,controllerActivity,batteryIndicator,system-indicators,username,cheevosIcon">
+      <visible>false</visible>
+    </control>
+    <text name="clock">
+      <visible>false</visible>
+      <color>00000000</color>
+      <opacity>0</opacity>
+    </text>
+  </view>
+  <view name="menu">
+    <menuText name="menutitle">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pMenuHeading}</fontSize>
+      <color>FFFFFF</color>
+      <selectedColor>FFFFFF</selectedColor>
+    </menuText>
+    <menuText name="menutext">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pMenuBody}</fontSize>
+      <color>FFFFFF</color>
+      <selectedColor>FFFFFF</selectedColor>
+      <selectorColor>${selection240pColor}</selectorColor>
+      <selectorColorEnd>${gradientEndColor}</selectorColorEnd>
+    </menuText>
+    <menuText name="menufooter">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pMenuSmall}</fontSize>
+      <color>D0D0D0</color>
+      <selectedColor>FFFFFF</selectedColor>
+    </menuText>
+    <menuTextSmall name="menutextsmall">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pMenuSmall}</fontSize>
+      <color>${groupColor}</color>
+    </menuTextSmall>
+    <menuGroup name="menugroup">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pMenuBody}</fontSize>
+      <lineSpacing>1.2</lineSpacing>
+      <color>${groupColor}</color>
+    </menuGroup>
+    <menuBackground name="menubg">
+      <path>./art/240p-menu-background.svg</path>
+      <color>FFFFFFFF</color>
+      <centerColor>FFFFFFFF</centerColor>
+      <cornerSize>16 16</cornerSize>
+    </menuBackground>
+  </view>
+  <view name="basic">
+    <textlist name="gamelist">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.645833333</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.645833333</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+      <fontSize>${font240pList}</fontSize>
+      <lines>${rows240p}</lines>
+      <lineSpacing>1</lineSpacing>
+      <horizontalMargin>0.008</horizontalMargin>
+      <primaryColor>FFFFFF</primaryColor>
+      <secondaryColor>D0D0D0</secondaryColor>
+      <selectedColor>FFFFFF</selectedColor>
+      <selectorColor>${selection240pColor}</selectorColor>
+      <selectorImagePath>none</selectorImagePath>
+      <selectorHeight>0.645833333 / ${rows240p}</selectorHeight>
+      <selectorOffsetY>0</selectorOffsetY>
+      <glowSize>0</glowSize>
+      <scrollbarSize>0.00625</scrollbarSize>
+      <scrollbarColor>808080</scrollbarColor>
+      <zIndex>10020</zIndex>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <itemTemplate>
+        <container name="240p-row">
+          <size>1 1</size>
+          <padding>3 0</padding>
+          <clipChildren>true</clipChildren>
+          <image name="card-background">
+            <path>./art/white.png</path>
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <color>${backgroundColor}00</color>
+            <zIndex>1</zIndex>
+            <roundCorners>3</roundCorners>
+            <storyboard event="activate">
+              <animation property="color" to="${selection240pColor}" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="color" to="${backgroundColor}00" />
+            </storyboard>
+          </image>
+          <text name="name">
+            <text>{game:name}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pList}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>0</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <zIndex>3</zIndex>
+            <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+            <pos>0.02 0</pos>
+            <size>0.96 1</size>
+            <alignment>left</alignment>
+            <singleLineScroll>false</singleLineScroll>
+            <autoScrollDelay>4000</autoScrollDelay>
+            <extraTextColor>C8C8C8</extraTextColor>
+            <storyboard event="activate">
+              <animation property="singleLineScroll" to="true" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="singleLineScroll" to="false" />
+            </storyboard>
+          </text>
+        </container>
+      </itemTemplate>
+    </textlist>
+  </view>
+  <view name="detailed">
+    <textlist name="gamelist">
+      <pos>0.05 0.2</pos>
+      <size>0.5 0.645833333</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.5</w>
+      <h>0.645833333</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+      <fontSize>${font240pList}</fontSize>
+      <lines>${rows240p}</lines>
+      <lineSpacing>1</lineSpacing>
+      <horizontalMargin>0.008</horizontalMargin>
+      <primaryColor>FFFFFF</primaryColor>
+      <secondaryColor>D0D0D0</secondaryColor>
+      <selectedColor>FFFFFF</selectedColor>
+      <selectorColor>${selection240pColor}</selectorColor>
+      <selectorImagePath>none</selectorImagePath>
+      <selectorHeight>0.645833333 / ${rows240p}</selectorHeight>
+      <selectorOffsetY>0</selectorOffsetY>
+      <glowSize>0</glowSize>
+      <scrollbarSize>0.00625</scrollbarSize>
+      <scrollbarColor>808080</scrollbarColor>
+      <zIndex>10020</zIndex>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <itemTemplate>
+        <container name="240p-row">
+          <size>1 1</size>
+          <padding>3 0</padding>
+          <clipChildren>true</clipChildren>
+          <image name="card-background">
+            <path>./art/white.png</path>
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <color>${backgroundColor}00</color>
+            <zIndex>1</zIndex>
+            <roundCorners>3</roundCorners>
+            <storyboard event="activate">
+              <animation property="color" to="${selection240pColor}" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="color" to="${backgroundColor}00" />
+            </storyboard>
+          </image>
+          <text name="name">
+            <text>{game:name}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pList}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>0</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <zIndex>3</zIndex>
+            <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+            <pos>0.02 0</pos>
+            <size>0.96 1</size>
+            <alignment>left</alignment>
+            <singleLineScroll>false</singleLineScroll>
+            <autoScrollDelay>4000</autoScrollDelay>
+            <extraTextColor>C8C8C8</extraTextColor>
+            <storyboard event="activate">
+              <animation property="singleLineScroll" to="true" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="singleLineScroll" to="false" />
+            </storyboard>
+          </text>
+        </container>
+      </itemTemplate>
+    </textlist>
+    <video name="md_video">
+      <pos>0.765 0.405</pos>
+      <maxSize>0.37 0.39</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>true</visible>
+      <showSnapshotNoVideo>true</showSnapshotNoVideo>
+      <showSnapshotDelay>true</showSnapshotDelay>
+      <snapshotSource>image</snapshotSource>
+      <defaultSnapshot>./art/grid/defgame.png</defaultSnapshot>
+      <delay>1.4</delay>
+      <audio>false</audio>
+      <effect>none</effect>
+      <zIndex>10020</zIndex>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+    </video>
+    <text name="md_description">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pMetadata}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10020</zIndex>
+      <pos>0.58 0.625</pos>
+      <size>0.37 0.22</size>
+      <origin>0 0</origin>
+      <x>0.58</x>
+      <y>0.625</y>
+      <w>0.37</w>
+      <h>0.22</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <visible>true</visible>
+      <color>FFFFFF</color>
+      <multiLine>true</multiLine>
+      <lineSpacing>1.05</lineSpacing>
+      <autoScroll>vertical</autoScroll>
+      <autoScrollDelay>5000</autoScrollDelay>
+      <autoScrollSpeed>28</autoScrollSpeed>
+      <verticalAlignment>top</verticalAlignment>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+    </text>
+  </view>
+  <view name="video">
+    <textlist name="gamelist">
+      <pos>0.05 0.2</pos>
+      <size>0.5 0.645833333</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.5</w>
+      <h>0.645833333</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+      <fontSize>${font240pList}</fontSize>
+      <lines>${rows240p}</lines>
+      <lineSpacing>1</lineSpacing>
+      <horizontalMargin>0.008</horizontalMargin>
+      <primaryColor>FFFFFF</primaryColor>
+      <secondaryColor>D0D0D0</secondaryColor>
+      <selectedColor>FFFFFF</selectedColor>
+      <selectorColor>${selection240pColor}</selectorColor>
+      <selectorImagePath>none</selectorImagePath>
+      <selectorHeight>0.645833333 / ${rows240p}</selectorHeight>
+      <selectorOffsetY>0</selectorOffsetY>
+      <glowSize>0</glowSize>
+      <scrollbarSize>0.00625</scrollbarSize>
+      <scrollbarColor>808080</scrollbarColor>
+      <zIndex>10020</zIndex>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <itemTemplate>
+        <container name="240p-row">
+          <size>1 1</size>
+          <padding>3 0</padding>
+          <clipChildren>true</clipChildren>
+          <image name="card-background">
+            <path>./art/white.png</path>
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <color>${backgroundColor}00</color>
+            <zIndex>1</zIndex>
+            <roundCorners>3</roundCorners>
+            <storyboard event="activate">
+              <animation property="color" to="${selection240pColor}" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="color" to="${backgroundColor}00" />
+            </storyboard>
+          </image>
+          <text name="name">
+            <text>{game:name}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pList}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>0</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <zIndex>3</zIndex>
+            <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+            <pos>0.02 0</pos>
+            <size>0.96 1</size>
+            <alignment>left</alignment>
+            <singleLineScroll>false</singleLineScroll>
+            <autoScrollDelay>4000</autoScrollDelay>
+            <extraTextColor>C8C8C8</extraTextColor>
+            <storyboard event="activate">
+              <animation property="singleLineScroll" to="true" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="singleLineScroll" to="false" />
+            </storyboard>
+          </text>
+        </container>
+      </itemTemplate>
+    </textlist>
+    <video name="md_video">
+      <pos>0.765 0.405</pos>
+      <maxSize>0.37 0.39</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>true</visible>
+      <showSnapshotNoVideo>true</showSnapshotNoVideo>
+      <showSnapshotDelay>true</showSnapshotDelay>
+      <snapshotSource>image</snapshotSource>
+      <defaultSnapshot>./art/grid/defgame.png</defaultSnapshot>
+      <delay>1.4</delay>
+      <audio>false</audio>
+      <effect>none</effect>
+      <zIndex>10020</zIndex>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+    </video>
+    <text name="md_description">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pMetadata}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10020</zIndex>
+      <pos>0.58 0.625</pos>
+      <size>0.37 0.22</size>
+      <origin>0 0</origin>
+      <x>0.58</x>
+      <y>0.625</y>
+      <w>0.37</w>
+      <h>0.22</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <visible>true</visible>
+      <color>FFFFFF</color>
+      <multiLine>true</multiLine>
+      <lineSpacing>1.05</lineSpacing>
+      <autoScroll>vertical</autoScroll>
+      <autoScrollDelay>5000</autoScrollDelay>
+      <autoScrollSpeed>28</autoScrollSpeed>
+      <verticalAlignment>top</verticalAlignment>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+    </text>
+  </view>
+  <view name="gamecarousel">
+    <gamecarousel name="gamecarousel">
+      <pos>0.05 0.2</pos>
+      <size>0.5 0.645833333</size>
+      <origin>0 0</origin>
+      <type>vertical</type>
+      <logoSize>0.85 0.15</logoSize>
+      <logoScale>1.15</logoScale>
+      <maxLogoCount>5</maxLogoCount>
+      <color>00000000</color>
+      <zIndex>10020</zIndex>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <itemTemplate>
+        <container ifSubset="carouselimagesource:marquee">
+          <size>1 1</size>
+          <image name="game-media">
+            <path>{game:marquee}</path>
+            <pos>0.5 0.5</pos>
+            <maxSize>0.95 0.95</maxSize>
+            <origin>0.5 0.5</origin>
+            <linearSmooth>true</linearSmooth>
+          </image>
+          <text name="game-name">
+            <text>{game:name}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pCard}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>0</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <visible>!exists({game:marquee})</visible>
+            <size>1 1</size>
+            <alignment>center</alignment>
+            <autoScroll>horizontal</autoScroll>
+            <autoScrollDelay>4000</autoScrollDelay>
+          </text>
+        </container>
+        <container ifSubset="carouselimagesource:image">
+          <size>1 1</size>
+          <image name="game-media">
+            <path>{game:image}</path>
+            <pos>0.5 0.5</pos>
+            <maxSize>0.95 0.95</maxSize>
+            <origin>0.5 0.5</origin>
+            <linearSmooth>true</linearSmooth>
+          </image>
+          <text name="game-name">
+            <text>{game:name}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pCard}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>0</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <visible>!exists({game:image})</visible>
+            <size>1 1</size>
+            <alignment>center</alignment>
+            <autoScroll>horizontal</autoScroll>
+            <autoScrollDelay>4000</autoScrollDelay>
+          </text>
+        </container>
+        <container ifSubset="carouselimagesource:thumbnail">
+          <size>1 1</size>
+          <image name="game-media">
+            <path>{game:thumbnail}</path>
+            <pos>0.5 0.5</pos>
+            <maxSize>0.95 0.95</maxSize>
+            <origin>0.5 0.5</origin>
+            <linearSmooth>true</linearSmooth>
+          </image>
+          <text name="game-name">
+            <text>{game:name}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pCard}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>0</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <visible>!exists({game:thumbnail})</visible>
+            <size>1 1</size>
+            <alignment>center</alignment>
+            <autoScroll>horizontal</autoScroll>
+            <autoScrollDelay>4000</autoScrollDelay>
+          </text>
+        </container>
+        <text name="game-name" ifSubset="carouselimagesource:text">
+          <text>{game:name}</text>
+          <fontPath>:/ubuntu_condensed.ttf</fontPath>
+          <fontSize>${font240pCard}</fontSize>
+          <size>1 1</size>
+          <color>FFFFFF</color>
+          <alignment>center</alignment>
+          <verticalAlignment>center</verticalAlignment>
+          <multiLine>false</multiLine>
+          <autoScroll>horizontal</autoScroll>
+          <autoScrollDelay>4000</autoScrollDelay>
+        </text>
+      </itemTemplate>
+    </gamecarousel>
+    <video name="md_video">
+      <pos>0.765 0.405</pos>
+      <maxSize>0.37 0.39</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>true</visible>
+      <showSnapshotNoVideo>true</showSnapshotNoVideo>
+      <showSnapshotDelay>true</showSnapshotDelay>
+      <snapshotSource>image</snapshotSource>
+      <defaultSnapshot>./art/grid/defgame.png</defaultSnapshot>
+      <delay>1.4</delay>
+      <audio>false</audio>
+      <effect>none</effect>
+      <zIndex>10020</zIndex>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+    </video>
+    <text name="md_description">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pMetadata}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10020</zIndex>
+      <pos>0.58 0.625</pos>
+      <size>0.37 0.22</size>
+      <origin>0 0</origin>
+      <x>0.58</x>
+      <y>0.625</y>
+      <w>0.37</w>
+      <h>0.22</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <visible>true</visible>
+      <color>FFFFFF</color>
+      <multiLine>true</multiLine>
+      <lineSpacing>1.05</lineSpacing>
+      <autoScroll>vertical</autoScroll>
+      <autoScrollDelay>5000</autoScrollDelay>
+      <autoScrollSpeed>28</autoScrollSpeed>
+      <verticalAlignment>top</verticalAlignment>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+    </text>
+  </view>
+  <customView name="Boxes">
+    <imagegrid name="gamegrid">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.575</size>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <autoLayout>3 2</autoLayout>
+      <autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <padding>0 0</padding>
+      <margin>0.018 0.018</margin>
+      <centerSelection>false</centerSelection>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>vertical</scrollDirection>
+      <scrollLoop>false</scrollLoop>
+      <zIndex>10020</zIndex>
+      <scrollbarSize>0.00625</scrollbarSize>
+      <scrollbarColor>808080</scrollbarColor>
+      <gameImage>./art/grid/defgame.png</gameImage>
+      <folderImage>./art/grid/deffolder.png</folderImage>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <itemTemplate>
+        <container name="240p-card">
+          <size>1 1</size>
+          <padding>2 2</padding>
+          <clipChildren>true</clipChildren>
+          <image name="card-background">
+            <path>./art/white.png</path>
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <color>${backgroundColor}F0</color>
+            <zIndex>1</zIndex>
+            <roundCorners>3</roundCorners>
+            <storyboard event="activate">
+              <animation property="color" to="${selection240pColor}" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="color" to="${backgroundColor}F0" />
+            </storyboard>
+          </image>
+          <image name="game-image">
+            <path>{game:folder} ? "${themePath}/art/grid/deffolder.png" : firstfile({game:thumbnail}, {game:image}, "${themePath}/art/grid/defgame.png")</path>
+            <pos>0.5 0.38</pos>
+            <maxSize>0.92 0.70</maxSize>
+            <origin>0.5 0.5</origin>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>3</zIndex>
+          </image>
+          <video name="game-video" ifSubset="videoboxes:yes">
+            <path>{game:video}</path>
+            <pos>0.5 0.38</pos>
+            <origin>0.5 0.5</origin>
+            <maxSize>0.92 0.70</maxSize>
+            <visible>exists({game:video})</visible>
+            <enabled>false</enabled>
+            <audio>false</audio>
+            <zIndex>4</zIndex>
+            <storyboard event="activate">
+              <animation property="enabled" to="true" begin="1500" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="enabled" to="false" />
+            </storyboard>
+          </video>
+        </container>
+      </itemTemplate>
+    </imagegrid>
+    <text name="240p-selection" extra="true">
+      <text>{game:name}</text>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pCard}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10030</zIndex>
+      <pos>0.05 0.791666667</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.791666667</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <alignment>center</alignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+    </text>
+  </customView>
+  <customView name="Carousel">
+    <imagegrid name="gamegrid">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.575</size>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <autoLayout>3 1</autoLayout>
+      <autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <padding>0 0</padding>
+      <margin>0.018 0.018</margin>
+      <centerSelection>false</centerSelection>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>horizontal</scrollDirection>
+      <scrollLoop>true</scrollLoop>
+      <zIndex>10020</zIndex>
+      <scrollbarSize>0.00625</scrollbarSize>
+      <scrollbarColor>808080</scrollbarColor>
+      <gameImage>./art/grid/defgame.png</gameImage>
+      <folderImage>./art/grid/deffolder.png</folderImage>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <itemTemplate>
+        <container name="240p-card">
+          <size>1 1</size>
+          <padding>2 2</padding>
+          <clipChildren>true</clipChildren>
+          <image name="card-background">
+            <path>./art/white.png</path>
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <color>${backgroundColor}F0</color>
+            <zIndex>1</zIndex>
+            <roundCorners>3</roundCorners>
+            <storyboard event="activate">
+              <animation property="color" to="${selection240pColor}" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="color" to="${backgroundColor}F0" />
+            </storyboard>
+          </image>
+          <container name="240p-artwork">
+            <size>1 1</size>
+            <padding>0 0 0 18</padding>
+            <clipChildren>true</clipChildren>
+            <zIndex>3</zIndex>
+            <image name="game-image">
+              <path>{game:folder} ? "${themePath}/art/grid/deffolder.png" : firstfile({game:thumbnail}, {game:image}, "${themePath}/art/grid/defgame.png")</path>
+              <pos>0.5 0.5</pos>
+              <maxSize>0.92 0.96</maxSize>
+              <origin>0.5 0.5</origin>
+              <linearSmooth>true</linearSmooth>
+              <zIndex>3</zIndex>
+            </image>
+          </container>
+          <text name="game-title">
+            <text>{game:name}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pCard}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>0</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <zIndex>6</zIndex>
+            <pos>0.03 1</pos>
+            <size>0.94 0</size>
+            <origin>0 1</origin>
+            <alignment>center</alignment>
+            <multiLine>false</multiLine>
+            <singleLineScroll>false</singleLineScroll>
+            <autoScrollDelay>4000</autoScrollDelay>
+            <storyboard event="activate">
+              <animation property="singleLineScroll" to="true" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="singleLineScroll" to="false" />
+            </storyboard>
+          </text>
+        </container>
+      </itemTemplate>
+    </imagegrid>
+    <text name="240p-selection" extra="true">
+      <text>{game:name}</text>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pCard}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10030</zIndex>
+      <pos>0.05 0.791666667</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.791666667</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <alignment>center</alignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+    </text>
+  </customView>
+  <customView name="Tiles">
+    <imagegrid name="gamegrid">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.575</size>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <autoLayout>2 2</autoLayout>
+      <autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <padding>0 0</padding>
+      <margin>0.018 0.018</margin>
+      <centerSelection>false</centerSelection>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>vertical</scrollDirection>
+      <scrollLoop>false</scrollLoop>
+      <zIndex>10020</zIndex>
+      <scrollbarSize>0.00625</scrollbarSize>
+      <scrollbarColor>808080</scrollbarColor>
+      <gameImage>./art/grid/defgame.png</gameImage>
+      <folderImage>./art/grid/deffolder.png</folderImage>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <itemTemplate>
+        <container name="240p-card">
+          <size>1 1</size>
+          <padding>2 2</padding>
+          <clipChildren>true</clipChildren>
+          <image name="card-background">
+            <path>./art/white.png</path>
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <color>${backgroundColor}F0</color>
+            <zIndex>1</zIndex>
+            <roundCorners>3</roundCorners>
+            <storyboard event="activate">
+              <animation property="color" to="${selection240pColor}" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="color" to="${backgroundColor}F0" />
+            </storyboard>
+          </image>
+          <container name="240p-artwork">
+            <size>1 1</size>
+            <padding>0 0 0 18</padding>
+            <clipChildren>true</clipChildren>
+            <zIndex>3</zIndex>
+            <image name="game-image">
+              <path>{game:folder} ? "${themePath}/art/grid/deffolder.png" : firstfile({game:image}, {game:thumbnail}, "${themePath}/art/grid/defgame.png")</path>
+              <pos>0.5 0.5</pos>
+              <maxSize>0.92 0.96</maxSize>
+              <origin>0.5 0.5</origin>
+              <linearSmooth>true</linearSmooth>
+              <zIndex>3</zIndex>
+            </image>
+            <video name="game-video" ifSubset="videotiles:yes">
+              <path>{game:video}</path>
+              <pos>0.5 0.5</pos>
+              <origin>0.5 0.5</origin>
+              <maxSize>0.92 0.96</maxSize>
+              <visible>exists({game:video})</visible>
+              <enabled>false</enabled>
+              <audio>false</audio>
+              <zIndex>4</zIndex>
+              <storyboard event="activate">
+                <animation property="enabled" to="true" begin="1500" />
+              </storyboard>
+              <storyboard event="deactivate">
+                <animation property="enabled" to="false" />
+              </storyboard>
+            </video>
+            <image name="game-marquee" ifSubset="marqueetiles:yes">
+              <path>{game:marquee}</path>
+              <pos>0.5 0.60</pos>
+              <origin>0.5 0.5</origin>
+              <maxSize>0.8 0.22</maxSize>
+              <zIndex>5</zIndex>
+            </image>
+          </container>
+          <text name="game-title">
+            <text>{game:name}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pCard}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>0</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <zIndex>6</zIndex>
+            <pos>0.03 1</pos>
+            <size>0.94 0</size>
+            <origin>0 1</origin>
+            <alignment>center</alignment>
+            <multiLine>false</multiLine>
+            <singleLineScroll>false</singleLineScroll>
+            <autoScrollDelay>4000</autoScrollDelay>
+            <storyboard event="activate">
+              <animation property="singleLineScroll" to="true" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="singleLineScroll" to="false" />
+            </storyboard>
+          </text>
+        </container>
+      </itemTemplate>
+    </imagegrid>
+    <text name="240p-selection" extra="true">
+      <text>{game:name}</text>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pCard}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10030</zIndex>
+      <pos>0.05 0.791666667</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.791666667</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <alignment>center</alignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+    </text>
+  </customView>
+  <customView name="Icons">
+    <imagegrid name="gamegrid">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.575</size>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <autoLayout>2 1</autoLayout>
+      <autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <padding>0 0</padding>
+      <margin>0.018 0.018</margin>
+      <centerSelection>false</centerSelection>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>vertical</scrollDirection>
+      <scrollLoop>false</scrollLoop>
+      <zIndex>10020</zIndex>
+      <scrollbarSize>0.00625</scrollbarSize>
+      <scrollbarColor>808080</scrollbarColor>
+      <gameImage>./art/grid/defgame.png</gameImage>
+      <folderImage>./art/grid/deffolder.png</folderImage>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <itemTemplate>
+        <container name="240p-card">
+          <size>1 1</size>
+          <padding>2 2</padding>
+          <clipChildren>true</clipChildren>
+          <image name="card-background">
+            <path>./art/white.png</path>
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <color>${backgroundColor}F0</color>
+            <zIndex>1</zIndex>
+            <roundCorners>3</roundCorners>
+            <storyboard event="activate">
+              <animation property="color" to="${selection240pColor}" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="color" to="${backgroundColor}F0" />
+            </storyboard>
+          </image>
+          <container name="240p-artwork">
+            <size>1 1</size>
+            <padding>0 0 0 18</padding>
+            <clipChildren>true</clipChildren>
+            <zIndex>3</zIndex>
+            <image name="game-image">
+              <path>{game:folder} ? "${themePath}/art/grid/deffolder.png" : firstfile({game:image}, {game:thumbnail}, "${themePath}/art/grid/defgame.png")</path>
+              <pos>0.5 0.5</pos>
+              <maxSize>0.92 0.96</maxSize>
+              <origin>0.5 0.5</origin>
+              <linearSmooth>true</linearSmooth>
+              <zIndex>3</zIndex>
+            </image>
+            <video name="game-video" ifSubset="videotiles:yes">
+              <path>{game:video}</path>
+              <pos>0.5 0.5</pos>
+              <origin>0.5 0.5</origin>
+              <maxSize>0.92 0.96</maxSize>
+              <visible>exists({game:video})</visible>
+              <enabled>false</enabled>
+              <audio>false</audio>
+              <zIndex>4</zIndex>
+              <storyboard event="activate">
+                <animation property="enabled" to="true" begin="1500" />
+              </storyboard>
+              <storyboard event="deactivate">
+                <animation property="enabled" to="false" />
+              </storyboard>
+            </video>
+          </container>
+          <text name="game-title">
+            <text>{game:name}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pCard}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>0</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <zIndex>6</zIndex>
+            <pos>0.03 1</pos>
+            <size>0.94 0</size>
+            <origin>0 1</origin>
+            <alignment>center</alignment>
+            <multiLine>false</multiLine>
+            <singleLineScroll>false</singleLineScroll>
+            <autoScrollDelay>4000</autoScrollDelay>
+            <storyboard event="activate">
+              <animation property="singleLineScroll" to="true" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="singleLineScroll" to="false" />
+            </storyboard>
+          </text>
+        </container>
+      </itemTemplate>
+    </imagegrid>
+    <text name="240p-selection" extra="true">
+      <text>{game:name}</text>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pCard}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10030</zIndex>
+      <pos>0.05 0.791666667</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.791666667</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <alignment>center</alignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+    </text>
+  </customView>
+  <customView name="Content">
+    <imagegrid name="gamegrid">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.575</size>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <autoLayout>1 3</autoLayout>
+      <autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <padding>0 0</padding>
+      <margin>0.018 0.018</margin>
+      <centerSelection>false</centerSelection>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>vertical</scrollDirection>
+      <scrollLoop>false</scrollLoop>
+      <zIndex>10020</zIndex>
+      <scrollbarSize>0.00625</scrollbarSize>
+      <scrollbarColor>808080</scrollbarColor>
+      <gameImage>./art/grid/defgame.png</gameImage>
+      <folderImage>./art/grid/deffolder.png</folderImage>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <itemTemplate>
+        <container name="240p-card">
+          <size>1 1</size>
+          <padding>2 2</padding>
+          <clipChildren>true</clipChildren>
+          <image name="card-background">
+            <path>./art/white.png</path>
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <color>${backgroundColor}F0</color>
+            <zIndex>1</zIndex>
+            <roundCorners>3</roundCorners>
+            <storyboard event="activate">
+              <animation property="color" to="${selection240pColor}" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="color" to="${backgroundColor}F0" />
+            </storyboard>
+          </image>
+          <image name="card-fanart" ifSubset="contentBack:thumb">
+            <path>{game:thumbnail}</path>
+            <pos>0.5 0.5</pos>
+            <origin>0.5 0.5</origin>
+            <minSize>1 1</minSize>
+            <opacity>0.12</opacity>
+            <zIndex>2</zIndex>
+          </image>
+          <image name="card-fanart" ifSubset="contentBack:fanart">
+            <path>{game:fanart}</path>
+            <pos>0.5 0.5</pos>
+            <origin>0.5 0.5</origin>
+            <minSize>1 1</minSize>
+            <opacity>0.12</opacity>
+            <zIndex>2</zIndex>
+          </image>
+          <image name="game-image">
+            <path>{game:folder} ? "${themePath}/art/grid/deffolder.png" : firstfile({game:image}, {game:thumbnail}, "${themePath}/art/grid/defgame.png")</path>
+            <pos>0.12 0.5</pos>
+            <maxSize>0.22 0.86</maxSize>
+            <origin>0.5 0.5</origin>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>3</zIndex>
+          </image>
+          <text name="game-title">
+            <text>{game:name}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pCard}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>0</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <zIndex>6</zIndex>
+            <pos>0.27 0.02</pos>
+            <size>0.70 0.43</size>
+            <origin>0 0</origin>
+            <alignment>left</alignment>
+            <multiLine>false</multiLine>
+            <singleLineScroll>false</singleLineScroll>
+            <autoScrollDelay>4000</autoScrollDelay>
+            <storyboard event="activate">
+              <animation property="singleLineScroll" to="true" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="singleLineScroll" to="false" />
+            </storyboard>
+          </text>
+          <text name="game-description">
+            <text>{game:desc}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pMetadata}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>0</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <zIndex>6</zIndex>
+            <pos>0.27 0.49</pos>
+            <size>0.70 0.45</size>
+            <autoScroll>horizontal</autoScroll>
+            <autoScrollDelay>5000</autoScrollDelay>
+          </text>
+          <video name="game-video" ifSubset="videotiles:yes">
+            <path>{game:video}</path>
+            <pos>0.12 0.5</pos>
+            <origin>0.5 0.5</origin>
+            <maxSize>0.22 0.86</maxSize>
+            <visible>exists({game:video})</visible>
+            <enabled>false</enabled>
+            <audio>false</audio>
+            <zIndex>4</zIndex>
+            <storyboard event="activate">
+              <animation property="enabled" to="true" begin="1500" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="enabled" to="false" />
+            </storyboard>
+          </video>
+        </container>
+      </itemTemplate>
+    </imagegrid>
+    <text name="240p-selection" extra="true">
+      <text>{game:name}</text>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pCard}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10030</zIndex>
+      <pos>0.05 0.791666667</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.791666667</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <alignment>center</alignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+    </text>
+  </customView>
+  <view name="grid">
+    <imagegrid name="gamegrid">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.575</size>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <autoLayout>2 2</autoLayout>
+      <autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <padding>0 0</padding>
+      <margin>0.018 0.018</margin>
+      <centerSelection>false</centerSelection>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>vertical</scrollDirection>
+      <scrollLoop>false</scrollLoop>
+      <zIndex>10020</zIndex>
+      <scrollbarSize>0.00625</scrollbarSize>
+      <scrollbarColor>808080</scrollbarColor>
+      <gameImage>./art/grid/defgame.png</gameImage>
+      <folderImage>./art/grid/deffolder.png</folderImage>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <itemTemplate>
+        <container name="240p-card">
+          <size>1 1</size>
+          <padding>2 2</padding>
+          <clipChildren>true</clipChildren>
+          <image name="card-background">
+            <path>./art/white.png</path>
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <color>${backgroundColor}F0</color>
+            <zIndex>1</zIndex>
+            <roundCorners>3</roundCorners>
+            <storyboard event="activate">
+              <animation property="color" to="${selection240pColor}" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="color" to="${backgroundColor}F0" />
+            </storyboard>
+          </image>
+          <container name="240p-artwork">
+            <size>1 1</size>
+            <padding>0 0 0 18</padding>
+            <clipChildren>true</clipChildren>
+            <zIndex>3</zIndex>
+            <image name="game-image">
+              <path>{game:folder} ? "${themePath}/art/grid/deffolder.png" : firstfile({game:image}, {game:thumbnail}, "${themePath}/art/grid/defgame.png")</path>
+              <pos>0.5 0.5</pos>
+              <maxSize>0.92 0.96</maxSize>
+              <origin>0.5 0.5</origin>
+              <linearSmooth>true</linearSmooth>
+              <zIndex>3</zIndex>
+            </image>
+            <video name="game-video" ifSubset="videoboxes:yes">
+              <path>{game:video}</path>
+              <pos>0.5 0.5</pos>
+              <origin>0.5 0.5</origin>
+              <maxSize>0.92 0.96</maxSize>
+              <visible>exists({game:video})</visible>
+              <enabled>false</enabled>
+              <audio>false</audio>
+              <zIndex>4</zIndex>
+              <storyboard event="activate">
+                <animation property="enabled" to="true" begin="1500" />
+              </storyboard>
+              <storyboard event="deactivate">
+                <animation property="enabled" to="false" />
+              </storyboard>
+            </video>
+          </container>
+          <text name="game-title">
+            <text>{game:name}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pCard}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>0</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <zIndex>6</zIndex>
+            <pos>0.03 1</pos>
+            <size>0.94 0</size>
+            <origin>0 1</origin>
+            <alignment>center</alignment>
+            <multiLine>false</multiLine>
+            <singleLineScroll>false</singleLineScroll>
+            <autoScrollDelay>4000</autoScrollDelay>
+            <storyboard event="activate">
+              <animation property="singleLineScroll" to="true" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="singleLineScroll" to="false" />
+            </storyboard>
+          </text>
+        </container>
+      </itemTemplate>
+    </imagegrid>
+    <text name="240p-selection" extra="true">
+      <text>{game:name}</text>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pCard}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10030</zIndex>
+      <pos>0.05 0.791666667</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.791666667</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <alignment>center</alignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+    </text>
+  </view>
+  <customView name="Boxes">
+    <imagegrid name="gamegrid">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.575</size>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <autoLayout>3 2</autoLayout>
+      <autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <padding>0 0</padding>
+      <margin>0.018 0.018</margin>
+      <centerSelection>false</centerSelection>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>vertical</scrollDirection>
+      <scrollLoop>false</scrollLoop>
+      <zIndex>10020</zIndex>
+      <scrollbarSize>0.00625</scrollbarSize>
+      <scrollbarColor>808080</scrollbarColor>
+      <gameImage>./art/grid/defgame.png</gameImage>
+      <folderImage>./art/grid/deffolder.png</folderImage>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+    </imagegrid>
+  </customView>
+  <customView name="Carousel">
+    <imagegrid name="gamegrid">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.575</size>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <autoLayout>3 1</autoLayout>
+      <autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <padding>0 0</padding>
+      <margin>0.018 0.018</margin>
+      <centerSelection>false</centerSelection>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>horizontal</scrollDirection>
+      <scrollLoop>true</scrollLoop>
+      <zIndex>10020</zIndex>
+      <scrollbarSize>0.00625</scrollbarSize>
+      <scrollbarColor>808080</scrollbarColor>
+      <gameImage>./art/grid/defgame.png</gameImage>
+      <folderImage>./art/grid/deffolder.png</folderImage>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+    </imagegrid>
+  </customView>
+  <customView name="Tiles">
+    <imagegrid name="gamegrid">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.575</size>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <autoLayout>2 2</autoLayout>
+      <autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <padding>0 0</padding>
+      <margin>0.018 0.018</margin>
+      <centerSelection>false</centerSelection>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>vertical</scrollDirection>
+      <scrollLoop>false</scrollLoop>
+      <zIndex>10020</zIndex>
+      <scrollbarSize>0.00625</scrollbarSize>
+      <scrollbarColor>808080</scrollbarColor>
+      <gameImage>./art/grid/defgame.png</gameImage>
+      <folderImage>./art/grid/deffolder.png</folderImage>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+    </imagegrid>
+  </customView>
+  <customView name="Icons">
+    <imagegrid name="gamegrid">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.575</size>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <autoLayout>2 1</autoLayout>
+      <autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <padding>0 0</padding>
+      <margin>0.018 0.018</margin>
+      <centerSelection>false</centerSelection>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>vertical</scrollDirection>
+      <scrollLoop>false</scrollLoop>
+      <zIndex>10020</zIndex>
+      <scrollbarSize>0.00625</scrollbarSize>
+      <scrollbarColor>808080</scrollbarColor>
+      <gameImage>./art/grid/defgame.png</gameImage>
+      <folderImage>./art/grid/deffolder.png</folderImage>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+    </imagegrid>
+  </customView>
+  <customView name="Content">
+    <imagegrid name="gamegrid">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.575</size>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <autoLayout>1 3</autoLayout>
+      <autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <padding>0 0</padding>
+      <margin>0.018 0.018</margin>
+      <centerSelection>false</centerSelection>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>vertical</scrollDirection>
+      <scrollLoop>false</scrollLoop>
+      <zIndex>10020</zIndex>
+      <scrollbarSize>0.00625</scrollbarSize>
+      <scrollbarColor>808080</scrollbarColor>
+      <gameImage>./art/grid/defgame.png</gameImage>
+      <folderImage>./art/grid/deffolder.png</folderImage>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+    </imagegrid>
+  </customView>
+  <view name="system">
+    <image name="logo,md_image,md_thumbnail,md_marquee,md_flag,md_manual,md_nomanual,md_savestate,md_nosavestate,md_cheevos,md_notcheevos,md_kidgame,md_notkidgame,md_hidden" />
+    <text name="logoText,md_name,md_description,md_developer,md_publisher,md_genre,md_players,md_playcount,md_gametime,md_lbl_rating,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_releasedate" />
+    <rating name="md_rating" />
+    <datetime name="md_releasedate,md_lastplayed" />
+    <video name="md_video" />
+    <control name="BottomBar,BottomBar-shadow,CenterFade2,animBk,backgroundEraser,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundOpaque,blur,bottom,bottom-shadow,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,releaseYyear,selected,splash,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoEx,top,top-shadow,topLine,topline">
+      <visible>false</visible>
+    </control>
+    <clock name="clock">
+      <visible>false</visible>
+      <color>00000000</color>
+      <opacity>0</opacity>
+    </clock>
+    <rectangle name="240p-shade" extra="static">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <color>00000010</color>
+      <zIndex>10000</zIndex>
+    </rectangle>
+    <text name="240p-title" extra="static">
+      <text>${system.fullName}</text>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pHeading}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10040</zIndex>
+      <pos>0.05 0.1</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.1</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+    </text>
+    <helpsystem name="help">
+      <pos>0.05 0.916666667</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pSystemHelp}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>${help240pColor}</iconColor>
+      <glowSize>0</glowSize>
+      <iconStart>./art/buttons/240p-help-start.svg</iconStart>
+      <iconSelect>./art/buttons/240p-help-select.svg</iconSelect>
+      <iconA>${help240pA}</iconA>
+      <iconB>${help240pB}</iconB>
+      <iconX>${help240pX}</iconX>
+      <iconY>${help240pY}</iconY>
+      <iconUpDown>./art/buttons/240p-help-dpad-updown.svg</iconUpDown>
+      <iconLeftRight>./art/buttons/240p-help-dpad-leftright.svg</iconLeftRight>
+      <iconUpDownLeftRight>./art/buttons/240p-help-dpad-all.svg</iconUpDownLeftRight>
+    </helpsystem>
+    <clock name="240p-status-clock" extra="static">
+      <pos>0.05 0.025</pos>
+      <size>0.25 0.058333333</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pSmall}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <multiLine>false</multiLine>
+      <autoScroll>none</autoScroll>
+      <glowSize>0</glowSize>
+      <zIndex>10040</zIndex>
+    </clock>
+    <networkIcon name="240p-status-network" extra="static">
+      <pos>0.90625 0.041666667</pos>
+      <size>0.04375 0.058333333</size>
+      <origin>0 0</origin>
+      <path>./art/icons/240p-wifi.svg</path>
+      <networkIcon>./art/icons/240p-wifi.svg</networkIcon>
+      <color>FFFFFF</color>
+      <visible>{settings:ShowNetworkIndicator} &amp;&amp; {global:network}</visible>
+      <zIndex>10040</zIndex>
+    </networkIcon>
+    <image name="background">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <origin>0 0</origin>
+      <x>0</x>
+      <y>0</y>
+      <w>1</w>
+      <h>1</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <zIndex>10</zIndex>
+    </image>
+    <image name="backgroundMachines">
+      <pos>0.5 0.5</pos>
+      <origin>0.5 0.5</origin>
+      <minSize>1 1</minSize>
+      <opacity>1</opacity>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <color>FFFFFFE0</color>
+      <zIndex>11</zIndex>
+      <default>./art/bg.png</default>
+      <default>./art/background/collections/${system.theme}.jpg</default>
+      <default>./art/background/${system.theme}.jpg</default>
+      <default>./art/background/${region}/${system.theme}.jpg</default>
+    </image>
+    <image name="randomImage">
+      <pos>0.5 0.5</pos>
+      <origin>0.5 0.5</origin>
+      <minSize>1 1</minSize>
+      <opacity>1</opacity>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <color>FFFFFFE0</color>
+      <zIndex>11</zIndex>
+      <default>./art/bg.png</default>
+      <default>./art/background/collections/${system.theme}.jpg</default>
+      <default>./art/background/${system.theme}.jpg</default>
+      <default>./art/background/${region}/${system.theme}.jpg</default>
+    </image>
+    <image name="CenterFade">
+      <opacity>0.25</opacity>
+    </image>
+    <text name="systemInfo">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pCard}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>1</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>10030</zIndex>
+      <pos>0.05 0.791666667</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.791666667</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <visible>true</visible>
+      <alignment>center</alignment>
+      <backgroundColor>00000000</backgroundColor>
+      <visible ifSubset="subsetSystemInfo:none">false</visible>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <glowColor>000000FF</glowColor>
+      <glowOffset>0 0</glowOffset>
+    </text>
+  </view>
+  <view name="system" ifSubset="systembackground:carbon legacy">
+    <rectangle name="240p-legacy-base" extra="static">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <color>606060</color>
+      <zIndex>8</zIndex>
+    </rectangle>
+    <image name="background">
+      <color>FFFFFFB0</color>
+    </image>
+    <rectangle name="240p-shade">
+      <color>00000000</color>
+    </rectangle>
+    <image name="ControllerOverlay">
+      <pos>0.5 0.49</pos>
+      <maxSize>0.9 0.55</maxSize>
+      <origin>0.5 0.5</origin>
+      <opacity>0.45</opacity>
+      <visible>true</visible>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <zIndex>20</zIndex>
+    </image>
+  </view>
+  <view name="system" ifSubset="systembackground:consoles">
+    <image name="backgroundMachines">
+      <visible>true</visible>
+    </image>
+  </view>
+  <view name="system" ifSubset="systembackground:carbon controllers|mini-consoles|simple|mini random image|mini random box|mini random video">
+    <image name="staticBackground">
+      <pos>0.5 0.5</pos>
+      <size>1.3 1.733333333</size>
+      <origin>0.5 0.5</origin>
+      <x>0.5</x>
+      <y>0.5</y>
+      <w>1.3</w>
+      <h>1.733333333</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <color>${baseColor}70</color>
+      <visible>true</visible>
+      <zIndex>19</zIndex>
+    </image>
+  </view>
+  <view name="system" ifSubset="systembackground:random video">
+    <video name="backgroundvideo">
+      <showSnapshotNoVideo>true</showSnapshotNoVideo>
+      <showSnapshotDelay>true</showSnapshotDelay>
+      <defaultSnapshot>./art/bg.png</defaultSnapshot>
+      <defaultSnapshot>./art/background/collections/${system.theme}.jpg</defaultSnapshot>
+      <defaultSnapshot>./art/background/${system.theme}.jpg</defaultSnapshot>
+    </video>
+  </view>
+  <view name="system" ifSubset="systembackground:mini random video">
+    <video name="videobox">
+      <showSnapshotNoVideo>true</showSnapshotNoVideo>
+      <showSnapshotDelay>true</showSnapshotDelay>
+      <defaultSnapshot>./art/bg.png</defaultSnapshot>
+      <defaultSnapshot>./art/background/collections/${system.theme}.jpg</defaultSnapshot>
+      <defaultSnapshot>./art/background/${system.theme}.jpg</defaultSnapshot>
+    </video>
+  </view>
+  <view name="system" ifSubset="systemview:darkened|horizontal|legacy|transparent">
+    <carousel name="systemcarousel">
+      <pos>0.05 0.23</pos>
+      <size>0.9 0.5</size>
+      <origin>0 0</origin>
+      <type>horizontal</type>
+      <logoSize>0.78 0.40</logoSize>
+      <logoScale>1</logoScale>
+      <maxLogoCount>1</maxLogoCount>
+      <minLogoOpacity>0.6</minLogoOpacity>
+      <color>00000000</color>
+      <colorEnd>00000000</colorEnd>
+      <logoRotation>0</logoRotation>
+      <logoRotationOrigin>-1 0.5</logoRotationOrigin>
+      <logoPos>-1 -1</logoPos>
+      <logoAlignment>center</logoAlignment>
+      <zIndex>10020</zIndex>
+      <systemInfoCountOnly>false</systemInfoCountOnly>
+      <systemInfoDelay>0</systemInfoDelay>
+      <defaultTransition>slide</defaultTransition>
+      <transitionSpeed>200</transitionSpeed>
+      <itemTemplate>
+        <image name="system-logo-shadow">
+          <path>{system:logo}</path>
+          <pos>0.5 0.5</pos>
+          <maxSize>0.94 0.94</maxSize>
+          <origin>0.5 0.5</origin>
+          <linearSmooth>true</linearSmooth>
+          <color>000000C0</color>
+          <padding>1 1 -1 -1</padding>
+          <zIndex>1</zIndex>
+        </image>
+        <image name="system-logo">
+          <path>{system:logo}</path>
+          <pos>0.5 0.5</pos>
+          <maxSize>0.94 0.94</maxSize>
+          <origin>0.5 0.5</origin>
+          <linearSmooth>true</linearSmooth>
+          <zIndex>2</zIndex>
+        </image>
+        <text name="system-fallback">
+          <text>{system:fullName}</text>
+          <fontPath>:/ubuntu_condensed.ttf</fontPath>
+          <fontSize>${font240pCard}</fontSize>
+          <color>FFFFFF</color>
+          <glowSize>1</glowSize>
+          <multiLine>false</multiLine>
+          <verticalAlignment>center</verticalAlignment>
+          <visible>!exists({system:logo})</visible>
+          <zIndex>3</zIndex>
+          <pos>0 0</pos>
+          <size>1 1</size>
+          <alignment>center</alignment>
+          <multiLine>true</multiLine>
+          <backgroundColor>00000000</backgroundColor>
+          <glowColor>000000FF</glowColor>
+          <glowOffset>0 0</glowOffset>
+        </text>
+      </itemTemplate>
+    </carousel>
+  </view>
+  <view name="system" ifSubset="systemview:simple">
+    <carousel name="systemcarousel">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.55</size>
+      <origin>0 0</origin>
+      <type>horizontal</type>
+      <logoSize>0.78 0.43</logoSize>
+      <logoScale>1</logoScale>
+      <maxLogoCount>1</maxLogoCount>
+      <minLogoOpacity>0.6</minLogoOpacity>
+      <color>00000000</color>
+      <colorEnd>00000000</colorEnd>
+      <logoRotation>0</logoRotation>
+      <logoRotationOrigin>-1 0.5</logoRotationOrigin>
+      <logoPos>-1 -1</logoPos>
+      <logoAlignment>center</logoAlignment>
+      <zIndex>10020</zIndex>
+      <systemInfoCountOnly>false</systemInfoCountOnly>
+      <systemInfoDelay>0</systemInfoDelay>
+      <defaultTransition>slide</defaultTransition>
+      <transitionSpeed>200</transitionSpeed>
+      <itemTemplate>
+        <image name="system-logo-shadow">
+          <path>{system:logo}</path>
+          <pos>0.5 0.5</pos>
+          <maxSize>0.94 0.94</maxSize>
+          <origin>0.5 0.5</origin>
+          <linearSmooth>true</linearSmooth>
+          <color>000000C0</color>
+          <padding>1 1 -1 -1</padding>
+          <zIndex>1</zIndex>
+        </image>
+        <image name="system-logo">
+          <path>{system:logo}</path>
+          <pos>0.5 0.5</pos>
+          <maxSize>0.94 0.94</maxSize>
+          <origin>0.5 0.5</origin>
+          <linearSmooth>true</linearSmooth>
+          <zIndex>2</zIndex>
+        </image>
+        <text name="system-fallback">
+          <text>{system:fullName}</text>
+          <fontPath>:/ubuntu_condensed.ttf</fontPath>
+          <fontSize>${font240pCard}</fontSize>
+          <color>FFFFFF</color>
+          <glowSize>1</glowSize>
+          <multiLine>false</multiLine>
+          <verticalAlignment>center</verticalAlignment>
+          <visible>!exists({system:logo})</visible>
+          <zIndex>3</zIndex>
+          <pos>0 0</pos>
+          <size>1 1</size>
+          <alignment>center</alignment>
+          <multiLine>true</multiLine>
+          <backgroundColor>00000000</backgroundColor>
+          <glowColor>000000FF</glowColor>
+          <glowOffset>0 0</glowOffset>
+        </text>
+      </itemTemplate>
+    </carousel>
+  </view>
+  <view name="system" ifSubset="systemview:vertical">
+    <carousel name="systemcarousel">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.55</size>
+      <origin>0 0</origin>
+      <type>vertical</type>
+      <logoSize>0.50 0.12</logoSize>
+      <logoScale>1.4</logoScale>
+      <maxLogoCount>3</maxLogoCount>
+      <minLogoOpacity>0.6</minLogoOpacity>
+      <color>00000000</color>
+      <colorEnd>00000000</colorEnd>
+      <logoRotation>0</logoRotation>
+      <logoRotationOrigin>-1 0.5</logoRotationOrigin>
+      <logoPos>-1 -1</logoPos>
+      <logoAlignment>center</logoAlignment>
+      <zIndex>10020</zIndex>
+      <systemInfoCountOnly>false</systemInfoCountOnly>
+      <systemInfoDelay>0</systemInfoDelay>
+      <defaultTransition>slide</defaultTransition>
+      <transitionSpeed>200</transitionSpeed>
+      <itemTemplate>
+        <image name="system-logo-shadow">
+          <path>{system:logo}</path>
+          <pos>0.5 0.5</pos>
+          <maxSize>0.94 0.94</maxSize>
+          <origin>0.5 0.5</origin>
+          <linearSmooth>true</linearSmooth>
+          <color>000000C0</color>
+          <padding>1 1 -1 -1</padding>
+          <zIndex>1</zIndex>
+        </image>
+        <image name="system-logo">
+          <path>{system:logo}</path>
+          <pos>0.5 0.5</pos>
+          <maxSize>0.94 0.94</maxSize>
+          <origin>0.5 0.5</origin>
+          <linearSmooth>true</linearSmooth>
+          <zIndex>2</zIndex>
+        </image>
+        <text name="system-fallback">
+          <text>{system:fullName}</text>
+          <fontPath>:/ubuntu_condensed.ttf</fontPath>
+          <fontSize>${font240pCard}</fontSize>
+          <color>FFFFFF</color>
+          <glowSize>1</glowSize>
+          <multiLine>false</multiLine>
+          <verticalAlignment>center</verticalAlignment>
+          <visible>!exists({system:logo})</visible>
+          <zIndex>3</zIndex>
+          <pos>0 0</pos>
+          <size>1 1</size>
+          <alignment>center</alignment>
+          <multiLine>true</multiLine>
+          <backgroundColor>00000000</backgroundColor>
+          <glowColor>000000FF</glowColor>
+          <glowOffset>0 0</glowOffset>
+        </text>
+      </itemTemplate>
+    </carousel>
+  </view>
+  <view name="system" ifSubset="systemview:wheel">
+    <carousel name="systemcarousel">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.55</size>
+      <origin>0 0</origin>
+      <type>vertical_wheel</type>
+      <logoSize>0.50 0.12</logoSize>
+      <logoScale>1.4</logoScale>
+      <maxLogoCount>3</maxLogoCount>
+      <minLogoOpacity>0.6</minLogoOpacity>
+      <color>00000000</color>
+      <colorEnd>00000000</colorEnd>
+      <logoRotation>9</logoRotation>
+      <logoRotationOrigin>-1 0.5</logoRotationOrigin>
+      <logoPos>-1 -1</logoPos>
+      <logoAlignment>center</logoAlignment>
+      <zIndex>10020</zIndex>
+      <systemInfoCountOnly>false</systemInfoCountOnly>
+      <systemInfoDelay>0</systemInfoDelay>
+      <defaultTransition>slide</defaultTransition>
+      <transitionSpeed>200</transitionSpeed>
+      <itemTemplate>
+        <image name="system-logo-shadow">
+          <path>{system:logo}</path>
+          <pos>0.5 0.5</pos>
+          <maxSize>0.94 0.94</maxSize>
+          <origin>0.5 0.5</origin>
+          <linearSmooth>true</linearSmooth>
+          <color>000000C0</color>
+          <padding>1 1 -1 -1</padding>
+          <zIndex>1</zIndex>
+        </image>
+        <image name="system-logo">
+          <path>{system:logo}</path>
+          <pos>0.5 0.5</pos>
+          <maxSize>0.94 0.94</maxSize>
+          <origin>0.5 0.5</origin>
+          <linearSmooth>true</linearSmooth>
+          <zIndex>2</zIndex>
+        </image>
+        <text name="system-fallback">
+          <text>{system:fullName}</text>
+          <fontPath>:/ubuntu_condensed.ttf</fontPath>
+          <fontSize>${font240pCard}</fontSize>
+          <color>FFFFFF</color>
+          <glowSize>1</glowSize>
+          <multiLine>false</multiLine>
+          <verticalAlignment>center</verticalAlignment>
+          <visible>!exists({system:logo})</visible>
+          <zIndex>3</zIndex>
+          <pos>0 0</pos>
+          <size>1 1</size>
+          <alignment>center</alignment>
+          <multiLine>true</multiLine>
+          <backgroundColor>00000000</backgroundColor>
+          <glowColor>000000FF</glowColor>
+          <glowOffset>0 0</glowOffset>
+        </text>
+      </itemTemplate>
+    </carousel>
+  </view>
+  <view name="system" ifSubset="systemview:imagegrid">
+    <imagegrid name="imagegrid">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.575</size>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <autoLayout>2 1</autoLayout>
+      <autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <padding>0 0</padding>
+      <margin>0.025 0.02</margin>
+      <animateSelection>false</animateSelection>
+      <centerSelection>false</centerSelection>
+      <zIndex>10020</zIndex>
+      <groupHeight>0.075</groupHeight>
+      <groupBands>1</groupBands>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <itemTemplate>
+        <container name="240p-system-card">
+          <size>1 1</size>
+          <image name="system-background" ifSubset="systembackground:consoles">
+            <path>firstfile("${themePath}/art/background/${region}/" + {system:theme} + ".jpg", "${themePath}/art/background/" + {system:theme} + ".jpg", "${themePath}/art/background/collections/" + {system:theme} + ".jpg", {system:random:fanart}, "${themePath}/art/bg.png")</path>
+            <pos>0.5 0.5</pos>
+            <origin>0.5 0.5</origin>
+            <minSize>1 1</minSize>
+            <opacity>0.8</opacity>
+            <shared>false</shared>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>2</zIndex>
+          </image>
+          <padding>4 4</padding>
+          <clipChildren>true</clipChildren>
+          <image name="card-background">
+            <path>./art/white.png</path>
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <color>${backgroundColor}A0</color>
+            <zIndex>1</zIndex>
+            <roundCorners>3</roundCorners>
+            <storyboard event="activate">
+              <animation property="color" to="${selection240pColor}B0" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="color" to="${backgroundColor}A0" />
+            </storyboard>
+          </image>
+          <image name="system-logo-shadow">
+            <path>{system:logo}</path>
+            <pos>0.5 0.5</pos>
+            <maxSize>0.92 0.80</maxSize>
+            <origin>0.5 0.5</origin>
+            <linearSmooth>true</linearSmooth>
+            <color>000000C0</color>
+            <padding>1 1 -1 -1</padding>
+            <zIndex>3</zIndex>
+          </image>
+          <image name="system-logo">
+            <path>{system:logo}</path>
+            <pos>0.5 0.5</pos>
+            <maxSize>0.92 0.80</maxSize>
+            <origin>0.5 0.5</origin>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>4</zIndex>
+          </image>
+          <text name="system-fallback">
+            <text>{system:fullName}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pCard}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>1</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <visible>!exists({system:logo})</visible>
+            <zIndex>5</zIndex>
+            <pos>0.03 0.1</pos>
+            <size>0.94 0.8</size>
+            <alignment>center</alignment>
+            <multiLine>true</multiLine>
+            <backgroundColor>00000000</backgroundColor>
+            <glowColor>000000FF</glowColor>
+            <glowOffset>0 0</glowOffset>
+          </text>
+        </container>
+      </itemTemplate>
+    </imagegrid>
+    <text name="gridgroup">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pCard}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <visible>true</visible>
+      <verticalAlignment>center</verticalAlignment>
+      <forceUppercase>false</forceUppercase>
+      <backgroundColor>000000B0</backgroundColor>
+    </text>
+  </view>
+  <view name="system" ifSubset="systemview:groupimagegrid">
+    <imagegrid name="imagegrid">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.575</size>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <autoLayout>2 1</autoLayout>
+      <autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <padding>0 0</padding>
+      <margin>0.025 0.02</margin>
+      <animateSelection>false</animateSelection>
+      <centerSelection>false</centerSelection>
+      <zIndex>10020</zIndex>
+      <groupHeight>0.075</groupHeight>
+      <groupBands>1</groupBands>
+      <storyboard />
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <itemTemplate>
+        <container name="240p-system-card">
+          <size>1 1</size>
+          <image name="system-background" ifSubset="systembackground:consoles">
+            <path>firstfile("${themePath}/art/background/${region}/" + {system:theme} + ".jpg", "${themePath}/art/background/" + {system:theme} + ".jpg", "${themePath}/art/background/collections/" + {system:theme} + ".jpg", {system:random:fanart}, "${themePath}/art/bg.png")</path>
+            <pos>0.5 0.5</pos>
+            <origin>0.5 0.5</origin>
+            <minSize>1 1</minSize>
+            <opacity>0.8</opacity>
+            <shared>false</shared>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>2</zIndex>
+          </image>
+          <padding>4 4</padding>
+          <clipChildren>true</clipChildren>
+          <image name="card-background">
+            <path>./art/white.png</path>
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <color>${backgroundColor}A0</color>
+            <zIndex>1</zIndex>
+            <roundCorners>3</roundCorners>
+            <storyboard event="activate">
+              <animation property="color" to="${selection240pColor}B0" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="color" to="${backgroundColor}A0" />
+            </storyboard>
+          </image>
+          <image name="system-logo-shadow">
+            <path>{system:logo}</path>
+            <pos>0.5 0.5</pos>
+            <maxSize>0.92 0.80</maxSize>
+            <origin>0.5 0.5</origin>
+            <linearSmooth>true</linearSmooth>
+            <color>000000C0</color>
+            <padding>1 1 -1 -1</padding>
+            <zIndex>3</zIndex>
+          </image>
+          <image name="system-logo">
+            <path>{system:logo}</path>
+            <pos>0.5 0.5</pos>
+            <maxSize>0.92 0.80</maxSize>
+            <origin>0.5 0.5</origin>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>4</zIndex>
+          </image>
+          <text name="system-fallback">
+            <text>{system:fullName}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pCard}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>1</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <visible>!exists({system:logo})</visible>
+            <zIndex>5</zIndex>
+            <pos>0.03 0.1</pos>
+            <size>0.94 0.8</size>
+            <alignment>center</alignment>
+            <multiLine>true</multiLine>
+            <backgroundColor>00000000</backgroundColor>
+            <glowColor>000000FF</glowColor>
+            <glowOffset>0 0</glowOffset>
+          </text>
+        </container>
+      </itemTemplate>
+    </imagegrid>
+    <text name="gridgroup">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${font240pCard}</fontSize>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <visible>true</visible>
+      <verticalAlignment>center</verticalAlignment>
+      <forceUppercase>false</forceUppercase>
+      <backgroundColor>000000B0</backgroundColor>
+    </text>
+  </view>
+  <view name="system" ifSubset="systemview:textlist">
+    <textlist name="textlist">
+      <pos>0.05 0.2</pos>
+      <size>0.9 0.575</size>
+      <origin>0 0</origin>
+      <x>0.05</x>
+      <y>0.2</y>
+      <w>0.9</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <lines>6</lines>
+      <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+      <fontSize>${font240pHeading}</fontSize>
+      <selectorColor>${selection240pColor}</selectorColor>
+      <primaryColor>FFFFFF</primaryColor>
+      <selectedColor>FFFFFF</selectedColor>
+      <zIndex>10020</zIndex>
+      <itemTemplate>
+        <container name="240p-row">
+          <size>1 1</size>
+          <padding>3 0</padding>
+          <clipChildren>true</clipChildren>
+          <image name="card-background">
+            <path>./art/white.png</path>
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <color>${backgroundColor}A0</color>
+            <zIndex>1</zIndex>
+            <roundCorners>3</roundCorners>
+            <storyboard event="activate">
+              <animation property="color" to="${selection240pColor}" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="color" to="${backgroundColor}A0" />
+            </storyboard>
+          </image>
+          <text name="name">
+            <text>{system:fullName}</text>
+            <fontPath>:/ubuntu_condensed.ttf</fontPath>
+            <fontSize>${font240pHeading}</fontSize>
+            <color>FFFFFF</color>
+            <glowSize>0</glowSize>
+            <multiLine>false</multiLine>
+            <verticalAlignment>center</verticalAlignment>
+            <zIndex>3</zIndex>
+            <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+            <pos>0.02 0</pos>
+            <size>0.96 1</size>
+            <alignment>left</alignment>
+            <singleLineScroll>false</singleLineScroll>
+            <autoScrollDelay>4000</autoScrollDelay>
+            <extraTextColor>C8C8C8</extraTextColor>
+            <storyboard event="activate">
+              <animation property="singleLineScroll" to="true" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="singleLineScroll" to="false" />
+            </storyboard>
+          </text>
+        </container>
+      </itemTemplate>
+    </textlist>
+  </view>
+  <view name="system" ifSubset="systembackground:carbon controllers|mini-consoles|mini random image|mini random box|mini random video,systemview:darkened|horizontal|legacy|transparent|simple">
+    <image name="ControllerOverlay" ifSubset="systembackground:carbon controllers|mini-consoles">
+      <pos>0.5 0.305</pos>
+      <maxSize>0.35 0.20</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <zIndex>20</zIndex>
+    </image>
+    <image name="box" ifSubset="systembackground:mini random image|mini random box">
+      <pos>0.5 0.305</pos>
+      <maxSize>0.35 0.20</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <zIndex>20</zIndex>
+    </image>
+    <video name="videobox" ifSubset="systembackground:mini random video">
+      <pos>0.5 0.305</pos>
+      <maxSize>0.35 0.20</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <zIndex>20</zIndex>
+    </video>
+    <carousel name="systemcarousel">
+      <pos>0.05 0.43</pos>
+      <size>0.9 0.33</size>
+      <origin>0 0</origin>
+      <logoSize>0.78 0.25</logoSize>
+    </carousel>
+  </view>
+  <view name="system" ifSubset="systembackground:carbon controllers|mini-consoles|mini random image|mini random box|mini random video,systemview:vertical|wheel|textlist|imagegrid|groupimagegrid">
+    <image name="ControllerOverlay" ifSubset="systembackground:carbon controllers|mini-consoles">
+      <pos>0.20 0.49</pos>
+      <maxSize>0.34 0.53</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <zIndex>20</zIndex>
+    </image>
+    <image name="box" ifSubset="systembackground:mini random image|mini random box">
+      <pos>0.20 0.49</pos>
+      <maxSize>0.34 0.53</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <zIndex>20</zIndex>
+    </image>
+    <video name="videobox" ifSubset="systembackground:mini random video">
+      <pos>0.20 0.49</pos>
+      <maxSize>0.34 0.53</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <zIndex>20</zIndex>
+    </video>
+    <carousel name="systemcarousel" ifSubset="systemview:vertical|wheel">
+      <pos>0.42 0.2</pos>
+      <size>0.53 0.55</size>
+      <origin>0 0</origin>
+      <logoSize>0.36 0.12</logoSize>
+      <logoScale>1.3</logoScale>
+      <logoRotation ifSubset="systemview:wheel">14</logoRotation>
+    </carousel>
+    <imagegrid name="imagegrid" ifSubset="systemview:imagegrid|groupimagegrid">
+      <pos>0.42 0.2</pos>
+      <size>0.53 0.575</size>
+      <x>0.42</x>
+      <y>0.2</y>
+      <w>0.53</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <autoLayout>1 2</autoLayout>
+    </imagegrid>
+    <textlist name="textlist" ifSubset="systemview:textlist">
+      <pos>0.42 0.2</pos>
+      <size>0.53 0.575</size>
+      <origin>0 0</origin>
+      <x>0.42</x>
+      <y>0.2</y>
+      <w>0.53</w>
+      <h>0.575</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+    </textlist>
+  </view>
+</theme>

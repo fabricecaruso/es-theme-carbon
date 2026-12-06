@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <layout240pEnabled>0</layout240pEnabled>
+    <layout240pEnabled if="(${screen.width} == 320 || ${screen.width} == 321) &amp;&amp; ${screen.height} == 240">1</layout240pEnabled>
+    <layout240pEnabled ifSubset="240p:on">1</layout240pEnabled>
+  </variables>
+</theme>
