@@ -39,7 +39,7 @@
     </clock>
     <image name="ControllerOverlay" extra="true">
       <pos>0.5 0.25</pos>
-      <size>0.4 0</size>
+      <size if="${layout240pEnabled} == 0">0.4 0</size>
     </image>
     <image name="carousel-shadow" extra="true">
       <visible>false</visible>

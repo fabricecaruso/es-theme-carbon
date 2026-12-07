@@ -9,6 +9,9 @@ languages and missing systems (batocera v36): by maioni
 -->
 <theme defaultView="Icons">
   <formatVersion>7</formatVersion>
+  <!-- Dedicated compact layout; original views remain selected at other resolutions. -->
+  <include>./240p-layout.xml</include>
+
   <variables>
     <!-- Example evaluated variables, usable in if="" conditions -->
     <wideScreen>${screen.ratio} == "16/9" || ${screen.ratio} == "16/10" || ${screen.ratio} == "16/15" || ${screen.ratio} == "21/9"</wideScreen>
@@ -122,7 +125,9 @@ languages and missing systems (batocera v36): by maioni
     <include name="groupimagegrid" displayName="${systemview.groupGridName}">./subsets/systemview/groupgrid.xml</include>
     <include name="horizontal" displayName="${systemview.horizontal}">./subsets/systemview/horizontal.xml</include>
     <include name="legacy" displayName="${systemview.legacy}" tinyScreen="false">./subsets/systemview/legacy.xml</include>
+    <include name="legacy" displayName="${systemview.legacy}" tinyScreen="true" if="${layout240pEnabled} == 1">./subsets/systemview/legacy.xml</include>
     <include name="transparent" displayName="${systemview.transparent}" tinyScreen="false">./subsets/systemview/transparent.xml</include>
+    <include name="transparent" displayName="${systemview.transparent}" tinyScreen="true" if="${layout240pEnabled} == 1">./subsets/systemview/transparent.xml</include>
     <include name="simple" displayName="${systemview.simple}">./subsets/systemview/verticalone.xml</include>
     <include name="vertical"  displayName="${systemview.vertical}">./subsets/systemview/vertical.xml</include>
     <include name="wheel" displayName="${systemview.wheel}">./subsets/systemview/wheel.xml</include>
@@ -192,6 +197,13 @@ languages and missing systems (batocera v36): by maioni
   <include>./layouts/${system.theme}.xml</include>
   <!-- Layout when help is disabled -->
   <include ifHelpPrompts="false">./layouts/nohelp.xml</include>
+
+  <!-- Screen layout, after Carbon's primary appearance options. -->
+  <subset name="240p" displayName="Screen layout">
+    <include name="auto" displayName="Automatic" />
+    <include name="standard" displayName="${standard}" />
+    <include name="on" displayName="240p" />
+  </subset>
 
   <!-- add game info bar -->
   <subset name="gameBar" displayName="${gameBar}" appliesTo="detailed,grid,Tiles,Icons,Carousel,Boxes">
@@ -269,4 +281,5 @@ languages and missing systems (batocera v36): by maioni
   <!-- Add content view at end as it requires the subsets to be loaded -->
   <include>./views/content.xml</include>  
   <include>./layouts/${system.theme}_2.xml</include>
+  <include if="${layout240pEnabled} == 1">./240p-320x240.xml</include>
 </theme>

@@ -16,7 +16,7 @@
       <minLogoOpacity>0.6</minLogoOpacity>
       <logoSize verticalScreen="true">0.35 0.1</logoSize>
       <maxLogoCount verticalScreen="true">1</maxLogoCount>
-      <itemTemplate>
+      <itemTemplate if="${layout240pEnabled} == 0">
         <!-- Redefines how the carousel logo is rendered. Here we add a drop shadow to the logo -->
         <image name="logoDropShadow" pos="0.5" origin="0.5" maxSize="1" linearSmooth="true">
           <path>{system:logo}</path>
