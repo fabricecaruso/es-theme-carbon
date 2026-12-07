@@ -1,103 +1,325 @@
 {
-  "sourceCommit": "f58038ef7797d87904fea1ca2d8bdf5c52721a0b",
-  "testedPackageRevision": 9,
-  "testedPackageSha256": "4ddccb5818c28c4f03fd528ca95b5aac782b4bd2f8519bf100c1206ed4edb8ae",
-  "testedFromCleanExtractedZip": true,
-  "method": "Native checks of description timing, optional video playback, artwork and HD equivalence; includes five baseline reference cases",
-  "environment": "Batocera EmulationStation v39; Xvfb; llvmpipe; synthetic test entries and media",
-  "userTesting": {
-    "testedBy": "Redemp",
-    "batoceraVersions": [
-      "v44",
-      "v45"
-    ],
-    "source": "Confirmed by Redemp"
-  },
-  "resolutions": [
-    "320x240",
-    "321x240"
-  ],
-  "configurations": 54,
-  "captures": 211,
+  "sourceCommit": "65bbd5a0fc8bb7c65de029a7f676635c2caaebd3",
+  "testedPackageRevision": 10,
+  "testedPackageSha256": "bb028df753512e023e7e508b79bd52812379fd25edcbf2fbe6f4611bc0d68c3a",
+  "testedRuntimeMatchesPackage": true,
+  "environment": "EmulationStation; Xvfb; llvmpipe; synthetic test entries",
+  "configurations": 44,
+  "captures": 94,
   "issues": [],
-  "originalFiles": 2330,
+  "originalFiles": 2342,
   "originalArtworkUnchanged": true,
   "originalNon240pXmlSemanticsPreserved": true,
   "modifiedRuntimeFiles": 13,
   "addedRuntimeFiles": 33,
-  "rootSvgFiles": 0,
-  "previousBaselineValidation": [
-    {
-      "revision": 7,
-      "configurations": 38,
-      "captures": 226
-    },
-    {
-      "revision": 8,
-      "configurations": 18,
-      "captures": 108
-    }
-  ],
-  "candidateCases": 49,
-  "referenceCases": 5,
-  "hdComparisons": [
-    {
-      "width": 1280,
-      "height": 720,
-      "view": "detailed",
-      "differentPixels": 0
-    },
-    {
-      "width": 1280,
-      "height": 720,
-      "view": "Content",
-      "differentPixels": 0
-    },
-    {
-      "width": 1920,
-      "height": 1080,
-      "view": "detailed",
-      "differentPixels": 0
-    },
-    {
-      "width": 1920,
-      "height": 1080,
-      "view": "Content",
-      "differentPixels": 0
-    }
-  ],
-  "hdComparisonMethod": "Identical private removal of storyboards, text scrolling, selected-card zoom and border colour animation in before/after HD fixtures; shipped files unchanged",
-  "forced1080pLayoutChecked": true,
-  "metadataFontReductionPercent": 6.805111821086262,
-  "verticalScrollReductionPercent": 35.71428571428571,
-  "screenshotNativeResolution": [
-    320,
-    240
-  ],
-  "screenshotPublishedResolution": [
-    640,
-    480
-  ],
-  "screenshotScaling": "2x nearest-neighbour",
-  "screenshotsUseBundledCarbonArtwork": true,
-  "additionalDeepReview": {
-    "configurations": 64,
-    "captures": 1059,
+  "compactProfileUnchangedFromRevision9": true,
+  "reviewFollowup": {
+    "expectedCases": 44,
+    "completedCases": 44,
+    "captures": 94,
     "issues": [],
-    "caseKinds": {
-      "motion": 20,
-      "edges": 10,
-      "toggle": 11,
-      "manual": 6,
-      "activation": 10,
-      "menu": 3,
-      "status": 4
+    "comparisons": [
+      {
+        "label": "No saved preference uses Automatic at 320",
+        "before": "carbon240p-r10-after-activation-320-unset-snes-darkened",
+        "after": "carbon240p-r10-after-activation-320-auto-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      },
+      {
+        "label": "Automatic selects the expected layout at 320",
+        "before": "carbon240p-r10-after-activation-320-auto-snes-darkened",
+        "after": "carbon240p-r10-after-activation-320-on-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      },
+      {
+        "label": "Standard and 240p differ at 320",
+        "before": "carbon240p-r10-after-activation-320-standard-snes-darkened",
+        "after": "carbon240p-r10-after-activation-320-on-snes-darkened",
+        "differentPixels": 76223,
+        "expectedEqual": false,
+        "region": "full frame"
+      },
+      {
+        "label": "No saved preference uses Automatic at 321",
+        "before": "carbon240p-r10-after-activation-321-unset-snes-darkened",
+        "after": "carbon240p-r10-after-activation-321-auto-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      },
+      {
+        "label": "Automatic selects the expected layout at 321",
+        "before": "carbon240p-r10-after-activation-321-auto-snes-darkened",
+        "after": "carbon240p-r10-after-activation-321-on-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      },
+      {
+        "label": "Standard and 240p differ at 321",
+        "before": "carbon240p-r10-after-activation-321-standard-snes-darkened",
+        "after": "carbon240p-r10-after-activation-321-on-snes-darkened",
+        "differentPixels": 76452,
+        "expectedEqual": false,
+        "region": "full frame"
+      },
+      {
+        "label": "No saved preference uses Automatic at 1280",
+        "before": "carbon240p-r10-after-activation-1280-unset-snes-darkened",
+        "after": "carbon240p-r10-after-activation-1280-auto-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      },
+      {
+        "label": "Automatic selects the expected layout at 1280",
+        "before": "carbon240p-r10-after-activation-1280-auto-snes-darkened",
+        "after": "carbon240p-r10-after-activation-1280-standard-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      },
+      {
+        "label": "Standard and 240p differ at 1280",
+        "before": "carbon240p-r10-after-activation-1280-standard-snes-darkened",
+        "after": "carbon240p-r10-after-activation-1280-on-snes-darkened",
+        "differentPixels": 921291,
+        "expectedEqual": false,
+        "region": "full frame"
+      },
+      {
+        "label": "No saved preference uses Automatic at 1920",
+        "before": "carbon240p-r10-after-activation-1920-unset-snes-darkened",
+        "after": "carbon240p-r10-after-activation-1920-auto-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      },
+      {
+        "label": "Automatic selects the expected layout at 1920",
+        "before": "carbon240p-r10-after-activation-1920-auto-snes-darkened",
+        "after": "carbon240p-r10-after-activation-1920-standard-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      },
+      {
+        "label": "Standard and 240p differ at 1920",
+        "before": "carbon240p-r10-after-activation-1920-standard-snes-darkened",
+        "after": "carbon240p-r10-after-activation-1920-on-snes-darkened",
+        "differentPixels": 2072853,
+        "expectedEqual": false,
+        "region": "full frame"
+      },
+      {
+        "label": "Existing layout unchanged at 320 auto",
+        "before": "carbon240p-r10-before-reference-320-auto-snes-darkened",
+        "after": "carbon240p-r10-after-activation-320-auto-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      },
+      {
+        "label": "Existing layout unchanged at 321 auto",
+        "before": "carbon240p-r10-before-reference-321-auto-snes-darkened",
+        "after": "carbon240p-r10-after-activation-321-auto-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      },
+      {
+        "label": "Existing layout unchanged at 1280 auto",
+        "before": "carbon240p-r10-before-reference-1280-auto-snes-darkened",
+        "after": "carbon240p-r10-after-activation-1280-auto-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      },
+      {
+        "label": "Existing layout unchanged at 1920 auto",
+        "before": "carbon240p-r10-before-reference-1920-auto-snes-darkened",
+        "after": "carbon240p-r10-after-activation-1920-auto-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      },
+      {
+        "label": "Existing layout unchanged at 1920 on",
+        "before": "carbon240p-r10-before-reference-1920-on-snes-darkened",
+        "after": "carbon240p-r10-after-activation-1920-on-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      },
+      {
+        "label": "Per-system standard overrides global on",
+        "before": "carbon240p-r10-after-per-system-320-on-snes-darkened",
+        "after": "carbon240p-r10-after-activation-320-standard-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "view content between stock header and status strips"
+      },
+      {
+        "label": "Per-system on overrides global standard",
+        "before": "carbon240p-r10-after-per-system-1280-standard-snes-darkened",
+        "after": "carbon240p-r10-after-activation-1280-on-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "view content between stock header and status strips"
+      },
+      {
+        "label": "Standard equals original upstream at 320",
+        "before": "carbon240p-r10-original-reference-320-standard-snes-darkened",
+        "after": "carbon240p-r10-after-activation-320-standard-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      },
+      {
+        "label": "Standard equals original upstream at 1280",
+        "before": "carbon240p-r10-original-reference-1280-standard-snes-darkened",
+        "after": "carbon240p-r10-after-activation-1280-standard-snes-darkened",
+        "differentPixels": 0,
+        "expectedEqual": true,
+        "region": "full frame"
+      }
+    ],
+    "originalXmlSemanticsVerified": [
+      "layouts/gpicase.xml",
+      "layouts/itemtemplate_boxes.xml",
+      "layouts/itemtemplate_details.xml",
+      "layouts/itemtemplate_icons.xml",
+      "layouts/itemtemplate_items.xml",
+      "subsets/systemview/horizontaldark.xml",
+      "subsets/systemview/imagegrid.xml",
+      "subsets/systemview/textlist.xml",
+      "subsets/systemview/wheel.xml",
+      "theme.xml",
+      "views/basic.xml",
+      "views/content.xml",
+      "views/icons.xml"
+    ],
+    "originalFiles": 2342,
+    "upstream": "65bbd5a0fc8bb7c65de029a7f676635c2caaebd3",
+    "upstreamArtworkExact": true,
+    "compactProfileUnchanged": true,
+    "packageSha256": "bb028df753512e023e7e508b79bd52812379fd25edcbf2fbe6f4611bc0d68c3a",
+    "testedRuntimeMatchesPackage": true,
+    "menuChoices": [
+      "Automatic",
+      "Standard",
+      "240p"
+    ],
+    "previousSavedChoicesPreserved": true,
+    "knownLimitations": [
+      "The frontend applies screen-level clock/network widgets globally. Mixing per-system layouts can change status visibility or duplicate a status widget; use a consistent global Screen layout for consistent status placement."
+    ]
+  },
+  "previousRevision9Validation": {
+    "sourceCommit": "f58038ef7797d87904fea1ca2d8bdf5c52721a0b",
+    "testedPackageRevision": 9,
+    "testedPackageSha256": "4ddccb5818c28c4f03fd528ca95b5aac782b4bd2f8519bf100c1206ed4edb8ae",
+    "testedFromCleanExtractedZip": true,
+    "method": "Native checks of description timing, optional video playback, artwork and HD equivalence; includes five baseline reference cases",
+    "environment": "Batocera EmulationStation v39; Xvfb; llvmpipe; synthetic test entries and media",
+    "userTesting": {
+      "testedBy": "Redemp",
+      "batoceraVersions": [
+        "v44",
+        "v45"
+      ],
+      "source": "Confirmed by Redemp"
     },
-    "runtimeUnchanged": true,
-    "method": "Current packaged theme; independent video switches, rapid/held system navigation, media/metadata edge cases, manual grids, resolution boundaries, menus and status visibility",
-    "activationMethod": "Private marker inside the unchanged conditional 240p include; production files and resolution predicate unmodified",
-    "originalXmlSemanticsChecked": 13,
-    "literalAssetReferencesChecked": 124,
-    "generatorReproducesPublishedTheme": true
+    "resolutions": [
+      "320x240",
+      "321x240"
+    ],
+    "configurations": 54,
+    "captures": 211,
+    "issues": [],
+    "originalFiles": 2330,
+    "originalArtworkUnchanged": true,
+    "originalNon240pXmlSemanticsPreserved": true,
+    "modifiedRuntimeFiles": 13,
+    "addedRuntimeFiles": 33,
+    "rootSvgFiles": 0,
+    "previousBaselineValidation": [
+      {
+        "revision": 7,
+        "configurations": 38,
+        "captures": 226
+      },
+      {
+        "revision": 8,
+        "configurations": 18,
+        "captures": 108
+      }
+    ],
+    "candidateCases": 49,
+    "referenceCases": 5,
+    "hdComparisons": [
+      {
+        "width": 1280,
+        "height": 720,
+        "view": "detailed",
+        "differentPixels": 0
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "view": "Content",
+        "differentPixels": 0
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "view": "detailed",
+        "differentPixels": 0
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "view": "Content",
+        "differentPixels": 0
+      }
+    ],
+    "hdComparisonMethod": "Identical private removal of storyboards, text scrolling, selected-card zoom and border colour animation in before/after HD fixtures; shipped files unchanged",
+    "forced1080pLayoutChecked": true,
+    "metadataFontReductionPercent": 6.805111821086262,
+    "verticalScrollReductionPercent": 35.71428571428571,
+    "screenshotNativeResolution": [
+      320,
+      240
+    ],
+    "screenshotPublishedResolution": [
+      640,
+      480
+    ],
+    "screenshotScaling": "2x nearest-neighbour",
+    "screenshotsUseBundledCarbonArtwork": true,
+    "additionalDeepReview": {
+      "configurations": 64,
+      "captures": 1059,
+      "issues": [],
+      "caseKinds": {
+        "motion": 20,
+        "edges": 10,
+        "toggle": 11,
+        "manual": 6,
+        "activation": 10,
+        "menu": 3,
+        "status": 4
+      },
+      "runtimeUnchanged": true,
+      "method": "Current packaged theme; independent video switches, rapid/held system navigation, media/metadata edge cases, manual grids, resolution boundaries, menus and status visibility",
+      "activationMethod": "Private marker inside the unchanged conditional 240p include; production files and resolution predicate unmodified",
+      "originalXmlSemanticsChecked": 13,
+      "literalAssetReferencesChecked": 124,
+      "generatorReproducesPublishedTheme": true
+    }
   }
 }

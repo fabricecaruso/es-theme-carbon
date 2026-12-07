@@ -1,9 +1,9 @@
-Carbon 240p additions - revision 9
+Carbon 240p additions - revision 10
 ================================
 
 Adds a dedicated 240p layout to Batocera's stock Carbon theme.
 Based on fabricecaruso/es-theme-carbon commit
-f58038ef7797d87904fea1ca2d8bdf5c52721a0b (including Color TV-Game artwork).
+65bbd5a0fc8bb7c65de029a7f676635c2caaebd3 (including updated arcade and Amstrad PCW artwork).
 
 INSTALLATION
 
@@ -11,9 +11,14 @@ Extract the complete es-theme-carbon-240p folder into:
   /userdata/themes/
 
 Select es-theme-carbon-240p in EmulationStation's User Interface Settings.
-In Theme Configuration, the 240p option has two choices:
-  Automatic - activates at 320x240.
-  Enabled   - forces the compact layout at the current resolution.
+In Theme Configuration, Screen layout appears after the primary
+appearance options, with three choices:
+  Automatic - activates at 320x240 (default).
+  Standard  - uses the original Carbon layout at any resolution.
+  240p      - forces the compact layout at the current resolution.
+
+Existing Automatic and Enabled selections are retained; Enabled now
+appears as 240p. This also applies to per-system layout selections.
 
 Automatic keeps the original Carbon layouts outside 240p.
 Changing the option does not change the display's video mode.

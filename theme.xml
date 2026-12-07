@@ -10,10 +10,6 @@ languages and missing systems (batocera v36): by maioni
 <theme defaultView="Icons">
   <formatVersion>7</formatVersion>
   <!-- Dedicated compact layout; original views remain selected at other resolutions. -->
-  <subset name="240p" displayName="240p">
-    <include name="auto" displayName="Automatic" />
-    <include name="on" displayName="Enabled" />
-  </subset>
   <include>./240p-layout.xml</include>
 
   <variables>
@@ -201,6 +197,13 @@ languages and missing systems (batocera v36): by maioni
   <include>./layouts/${system.theme}.xml</include>
   <!-- Layout when help is disabled -->
   <include ifHelpPrompts="false">./layouts/nohelp.xml</include>
+
+  <!-- Screen layout, after Carbon's primary appearance options. -->
+  <subset name="240p" displayName="Screen layout">
+    <include name="auto" displayName="Automatic" />
+    <include name="standard" displayName="${standard}" />
+    <include name="on" displayName="240p" />
+  </subset>
 
   <!-- add game info bar -->
   <subset name="gameBar" displayName="${gameBar}" appliesTo="detailed,grid,Tiles,Icons,Carousel,Boxes">
