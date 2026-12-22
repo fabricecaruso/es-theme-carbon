@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <theme>
   <formatVersion>7</formatVersion>
   <variables>
@@ -126,6 +126,13 @@
             <storyboard event="deactivate">
               <animation property="color" to="FFFFFF90" duration="250" mode="easeOut"/>
             </storyboard>
+       <!--
+            <shader>
+              <path>:/shaders/border.glsl</path>
+              <cornerRadius>0.03</cornerRadius>
+              <borderSize>1</borderSize>
+              <borderColor>FFFFFF10</borderColor>
+            </shader>-->
           </image>
           <container padding="0.1">
             <!-- Redefines how the carousel logo is rendered. Here we add a drop shadow to the logo -->
@@ -173,6 +180,8 @@
       <color>00000001</color>
       <colorEnd>FFFFFF80</colorEnd>
       <zIndex>12</zIndex>
+      <color>00000020</color>
+      <colorEnd>FFFFFF20</colorEnd>
     </image>
     <control name="ControllerOverlay" extra="true" pos="0.5 0.11" maxSize="0.33 0.19"/>
     <control name="backgroundMachines" extra="true" visible="false"/>
@@ -258,10 +267,13 @@
     </text>
     <text name="manufacturerName" extra="static">
       <pos>0.029 0.016</pos>
+      <fontPath>${themePath}/art/fonts/Cabin-Bold.ttf</fontPath>
     </text>
     <text name="fullName" extra="true">
       <pos>0.03 0.095</pos>
       <text>{system:fullName}+({system:releaseYear}.empty()?"":" ("+{system:releaseYear}+")")</text>
+      <color>9096A6FF</color>
+      <fontSize>0.018</fontSize>
     </text>
     <text name="releaseYyear" extra="true" visible="false"/>
     <image name="backgroundEraser" extra="static">
@@ -277,5 +289,36 @@
       <pos>0.005 0.16</pos>
       <size>0.99 0.84</size>
     </imagegrid>
+    <text name="systemInfoEx" extra="true">
+      <color>9096A6FF</color>
+      <fontSize>0.018</fontSize>
+      <emptyTextDefaults>0</emptyTextDefaults>
+      <text>toString({binding:total}) + " GAMES • " + toString({binding:favorites}) + " FAVORITES • " + toString({binding:gamesPlayed}) + " PLAYED
+Most played : " + (empty({binding:mostPlayed})?"None": {binding:mostPlayed}) + " • Last played : " + (empty({binding:lastPlayedDate})?"Never": {binding:lastPlayedDate})</text>
+      <text lang="fr">toString({binding:total}) + " JEUX • " + toString({binding:favorites}) + " FAVORIS • " + toString({binding:gamesPlayed}) + " JOUÉS
+Le plus joué : " + (empty({binding:mostPlayed})?"Aucun": {binding:mostPlayed}) + " • Dernière partie : " + (empty({binding:lastPlayedDate})?"Jamais": {binding:lastPlayedDate})</text>
+      <text lang="de">toString({binding:total}) + " SPIELE • " + toString({binding:favorites}) + " FAVORITEN • " + toString({binding:gamesPlayed}) + " GESPIELT
+Am meisten gespielt: " + (empty({binding:mostPlayed})?"Keines": {binding:mostPlayed}) + " • Zuletzt gespielt: " + (empty({binding:lastPlayedDate})?"Nie": {binding:lastPlayedDate})</text>
+      <text lang="es">toString({binding:total}) + " JUEGOS • " + toString({binding:favorites}) + " FAVORITOS • " + toString({binding:gamesPlayed}) + " JUGADOS
+Más jugado: " + (empty({binding:mostPlayed})?"Ninguno": {binding:mostPlayed}) + " • Última partida: " + (empty({binding:lastPlayedDate})?"Nunca": {binding:lastPlayedDate})</text>
+      <text lang="pl">toString({binding:total}) + " GRY • " + toString({binding:favorites}) + " ULUBIONE • " + toString({binding:gamesPlayed}) + " ROZEGRANE
+Najczęściej grane: " + (empty({binding:mostPlayed})?"Brak": {binding:mostPlayed}) + " • Ostatnia gra: " + (empty({binding:lastPlayedDate})?"Nigdy": {binding:lastPlayedDate})</text>
+      <text lang="nl">toString({binding:total}) + " SPELLEN • " + toString({binding:favorites}) + " FAVORIETEN • " + toString({binding:gamesPlayed}) + " GESPEELD
+Meest gespeeld: " + (empty({binding:mostPlayed})?"Geen": {binding:mostPlayed}) + " • Laatst gespeeld: " + (empty({binding:lastPlayedDate})?"Nooit": {binding:lastPlayedDate})</text>
+      <text lang="ko">toString({binding:total}) + " 게임 • " + toString({binding:favorites}) + " 즐겨찾기 • " + toString({binding:gamesPlayed}) + " 플레이함
+가장 많이 플레이: " + (empty({binding:mostPlayed})?"없음": {binding:mostPlayed}) + " • 마지막 플레이: " + (empty({binding:lastPlayedDate})?"없음": {binding:lastPlayedDate})</text>
+      <text lang="jp">toString({binding:total}) + " ゲーム • " + toString({binding:favorites}) + " お気に入り • " + toString({binding:gamesPlayed}) + " プレイ済み
+よく遊ぶゲーム: " + (empty({binding:mostPlayed})?"なし": {binding:mostPlayed}) + " • 最終プレイ: " + (empty({binding:lastPlayedDate})?"なし": {binding:lastPlayedDate})</text>
+      <text lang="pt_BR">toString({binding:total}) + " JOGOS • " + toString({binding:favorites}) + " FAVORITOS • " + toString({binding:gamesPlayed}) + " JOGADOS
+Mais jogado: " + (empty({binding:mostPlayed})?"Nenhum": {binding:mostPlayed}) + " • Última vez jogado: " + (empty({binding:lastPlayedDate})?"Nunca": {binding:lastPlayedDate})</text>
+      <text lang="br">toString({binding:total}) + " C'HOARIOÙ • " + toString({binding:favorites}) + " KARET • " + toString({binding:gamesPlayed}) + " C'HOARIET
+Ar muiañ c'hoariet : " + (empty({binding:mostPlayed})?"Hini ebet": {binding:mostPlayed}) + " • C'hoariet da ziwezhañ : " + (empty({binding:lastPlayedDate})?"Morse": {binding:lastPlayedDate})</text>
+      <text lang="ro_RO">toString({binding:total}) + " JOCURI • " + toString({binding:favorites}) + " FAVORITE • " + toString({binding:gamesPlayed}) + " JUCATE
+Cel mai jucat: " + (empty({binding:mostPlayed})?"Niciunul": {binding:mostPlayed}) + " • Ultima dată jucat: " + (empty({binding:lastPlayedDate})?"Niciodată": {binding:lastPlayedDate})</text>
+      <text lang="ru">toString({binding:total}) + " ИГР • " + toString({binding:favorites}) + " ИЗБРАННОЕ • " + toString({binding:gamesPlayed}) + " СЫГРАНО
+Чаще всего: " + (empty({binding:mostPlayed})?"Нет": {binding:mostPlayed}) + " • Последний запуск: " + (empty({binding:lastPlayedDate})?"Никогда": {binding:lastPlayedDate})</text>
+      <text lang="ar">toString({binding:total}) + " ألعاب • " + toString({binding:favorites}) + " المفضلة • " + toString({binding:gamesPlayed}) + " تم لعبها
+الأكثر لعباً: " + (empty({binding:mostPlayed})?"لا يوجد": {binding:mostPlayed}) + " • آخر لعب: " + (empty({binding:lastPlayedDate})?"أبداً": {binding:lastPlayedDate})</text>
+    </text>
   </view>
 </theme>

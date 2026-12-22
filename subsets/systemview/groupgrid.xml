@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <theme>
   <formatVersion>7</formatVersion>
   <include>./imagegrid.xml</include>
@@ -24,13 +24,68 @@
       <groupsAtEnd ifSubset="collectiongrouporder:end">collections;custom collection;custom collections;auto collection;misc. system;system;retrobat</groupsAtEnd>
       <groupsAtStart ifSubset="collectiongrouporder:customatstart">custom collection;custom collections</groupsAtStart>
       <groupsAtEnd ifSubset="collectiongrouporder:customatstart">collections;auto collection;misc. system;system;retrobat</groupsAtEnd>
+      <groupTemplate>
+        <stackpanel pos="0 0" size="1 1" orientation="horizontal">
+          <text>
+            <text>{group:name}</text>
+            <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
+            <fontSize>0.018</fontSize>
+            <color>FFFFFFFF</color>
+            <forceUppercase>true</forceUppercase>
+            <verticalAlignment>top</verticalAlignment>
+          </text>
+          <image>
+            <path>${themePath}/art/white.png</path>
+            <color>00000000</color>
+            <size>0.003 1</size>
+          </image>
+          <text>
+            <verticalAlignment>top</verticalAlignment>
+            <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
+            <fontSize>0.018</fontSize>
+            <color>9096A6B0</color>
+            <text>" • " + {group:count} + " SYSTEMS"</text>
+            <text lang="fr">" • " + {group:count} + " SYSTÈMES"</text>
+            <text lang="de">" • " + {group:count} + " SYSTEME"</text>
+            <text lang="es">" • " + {group:count} + " SISTEMAS"</text>
+            <text lang="pl">" • " + {group:count} + " SYSTEMY"</text>
+            <text lang="nl">" • " + {group:count} + " SYSTEMEN"</text>
+            <text lang="ko">" • " + {group:count} + " 시스템"</text>
+            <text lang="jp">" • " + {group:count} + " システム"</text>
+            <text lang="pt_BR">" • " + {group:count} + " SISTEMAS"</text>
+            <text lang="br">" • " + {group:count} + " REIZHIADOÙ"</text>
+            <text lang="ro_RO">" • " + {group:count} + " SISTEME"</text>
+            <text lang="ru">" • " + {group:count} + " СИСТЕМ"</text>
+            <text lang="ar">" • " + {group:count} + " أنظمة"</text>
+          </text>
+          <image>
+            <path>${themePath}/art/white.png</path>
+            <color>00000000</color>
+            <size>0.006 1</size>
+          </image>
+          <stackpanel pos="0 0" size="1 1" orientation="vertical">
+            <image>
+              <path>${themePath}/art/white.png</path>
+              <color>00000000</color>
+              <size>1 0.40</size>
+              <origin>0 0</origin>
+            </image>
+            <image>
+              <path>${themePath}/art/white.png</path>
+              <color>9096A650</color>
+              <size>1 0.01</size>
+              <origin>0 0</origin>
+            </image>
+          </stackpanel>
+        </stackpanel>
+      </groupTemplate>
       <!--    <sortBy>lastPlayedDateTime</sortBy>
       <sortDescending>1</sortDescending>-->
     </imagegrid>
     <text name="gridgroup">
       <color>FFFFFFFF</color>
       <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
-      <fontSize>0.022</fontSize>
+      <fontSize>0.018</fontSize>
       <verticalAlignment>top</verticalAlignment>
       <forceUppercase>1</forceUppercase>
     </text>
