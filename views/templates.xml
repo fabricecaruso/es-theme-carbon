@@ -1,6 +1,91 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <theme>
   <formatVersion>7</formatVersion>
+  <template name="systemInfoTemplate" type="text">
+    <alignment>center</alignment>
+    <verticalAlignment>center</verticalAlignment>
+    <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
+    <fontSize>0.020</fontSize>
+    <zIndex>100</zIndex>
+    <color>D0D0D0FF</color>
+    <glowColor>000000A0</glowColor>
+    <glowSize>1</glowSize>
+    <emptyTextDefaults>0</emptyTextDefaults>
+    <text>toString({binding:total}) + ({binding:total} == 1 ? " GAME • " : " GAMES • ") + toString({binding:favorites}) + ({binding:favorites} == 1 ? " FAVORITE • " : " FAVORITES • ") + toString({binding:gamesPlayed}) + " PLAYED"</text>
+    <text lang="ar">toString({binding:total}) + ({binding:total} &gt; 2 &amp;&amp; {binding:total} &lt; 11 ? " ألعاب • " : " لعبة • ") + toString({binding:favorites}) + " المفضلة • " + toString({binding:gamesPlayed}) + " تم لعبها"</text>
+    <text lang="br">toString({binding:total}) + " C'HOARI • " + toString({binding:favorites}) + " KARET • " + toString({binding:gamesPlayed}) + " C'HOARIET"</text>
+    <text lang="ca">toString({binding:total}) + ({binding:total} == 1 ? " JOC • " : " JOCS • ") + toString({binding:favorites}) + ({binding:favorites} == 1 ? " PREFERIT • " : " PREFERITS • ") + toString({binding:gamesPlayed}) + ({binding:gamesPlayed} == 1 ? " JUGAT" : " JUGATS")</text>
+    <text lang="de">toString({binding:total}) + ({binding:total} == 1 ? " SPIEL • " : " SPIELE • ") + toString({binding:favorites}) + ({binding:favorites} == 1 ? " FAVORIT • " : " FAVORITEN • ") + toString({binding:gamesPlayed}) + " GESPIELT"</text>
+    <text lang="el">toString({binding:total}) + ({binding:total} == 1 ? " ΠΑΙΧΝΙΔΙ • " : " ΠΑΙΧΝΙΔΙΑ • ") + toString({binding:favorites}) + ({binding:favorites} == 1 ? " ΑΓΑΠΗΜΕΝΟ • " : " ΑΓΑΠΗΜΕΝΑ • ") + toString({binding:gamesPlayed}) + ({binding:gamesPlayed} == 1 ? " ΠΑΙΓΜΕΝΟ" : " ΠΑΙΓΜΕΝΑ")</text>
+    <text lang="en">toString({binding:total}) + ({binding:total} == 1 ? " GAME • " : " GAMES • ") + toString({binding:favorites}) + ({binding:favorites} == 1 ? " FAVORITE • " : " FAVORITES • ") + toString({binding:gamesPlayed}) + " PLAYED"</text>
+    <text lang="en_GB">toString({binding:total}) + ({binding:total} == 1 ? " GAME • " : " GAMES • ") + toString({binding:favorites}) + ({binding:favorites} == 1 ? " FAVOURITE • " : " FAVOURITES • ") + toString({binding:gamesPlayed}) + " PLAYED"</text>
+    <text lang="es">toString({binding:total}) + ({binding:total} == 1 ? " JUEGO • " : " JUEGOS • ") + toString({binding:favorites}) + ({binding:favorites} == 1 ? " FAVORITO • " : " FAVORITOS • ") + toString({binding:gamesPlayed}) + ({binding:gamesPlayed} == 1 ? " JUGADO" : " JUGADOS")</text>
+    <text lang="fr">toString({binding:total}) + ({binding:total} &lt; 2 ? " JEU • " : " JEUX • ") + toString({binding:favorites}) + ({binding:favorites} &lt; 2 ? " FAVORI • " : " FAVORIS • ") + toString({binding:gamesPlayed}) + ({binding:gamesPlayed} &lt; 2 ? " JOUÉ" : " JOUÉS")</text>
+    <text lang="hu">toString({binding:total}) + " JÁTÉK • " + toString({binding:favorites}) + " KEDVENC • " + toString({binding:gamesPlayed}) + " JÁTSZOTT"</text>
+    <text lang="it">toString({binding:total}) + ({binding:total} == 1 ? " GIOCO • " : " GIOCHI • ") + toString({binding:favorites}) + ({binding:favorites} == 1 ? " PREFERITO • " : " PREFERITI • ") + toString({binding:gamesPlayed}) + ({binding:gamesPlayed} == 1 ? " GIOCATO" : " GIOCATI")</text>
+    <text lang="jp">toString({binding:total}) + " ゲーム • " + toString({binding:favorites}) + " お気に入り • " + toString({binding:gamesPlayed}) + " プレイ済み"</text>
+    <text lang="ko">toString({binding:total}) + " 게임 • " + toString({binding:favorites}) + " 즐겨찾기 • " + toString({binding:gamesPlayed}) + " 플레이함"</text>
+    <text lang="nl">toString({binding:total}) + ({binding:total} == 1 ? " SPEL • " : " SPELLEN • ") + toString({binding:favorites}) + ({binding:favorites} == 1 ? " FAVORIET • " : " FAVORIETEN • ") + toString({binding:gamesPlayed}) + " GESPEELD"</text>
+    <text lang="pl">"GRY: " + toString({binding:total}) + " • ULUBIONE: " + toString({binding:favorites}) + " • ROZEGRANE: " + toString({binding:gamesPlayed})</text>
+    <text lang="pt">toString({binding:total}) + ({binding:total} == 1 ? " JOGO • " : " JOGOS • ") + toString({binding:favorites}) + ({binding:favorites} == 1 ? " FAVORITO • " : " FAVORITOS • ") + toString({binding:gamesPlayed}) + ({binding:gamesPlayed} == 1 ? " JOGADO" : " JOGADOS")</text>
+    <text lang="pt_BR">toString({binding:total}) + ({binding:total} &lt; 2 ? " JOGO • " : " JOGOS • ") + toString({binding:favorites}) + ({binding:favorites} &lt; 2 ? " FAVORITO • " : " FAVORITOS • ") + toString({binding:gamesPlayed}) + ({binding:gamesPlayed} &lt; 2 ? " JOGADO" : " JOGADOS")</text>
+    <text lang="ro_RO">"JOCURI: " + toString({binding:total}) + " • FAVORITE: " + toString({binding:favorites}) + " • JUCATE: " + toString({binding:gamesPlayed})</text>
+    <text lang="ru">"ИГРЫ: " + toString({binding:total}) + " • ИЗБРАННОЕ: " + toString({binding:favorites}) + " • СЫГРАНО: " + toString({binding:gamesPlayed})</text>
+    <text lang="sv">toString({binding:total}) + " SPEL • " + toString({binding:favorites}) + ({binding:favorites} == 1 ? " FAVORIT • " : " FAVORITER • ") + toString({binding:gamesPlayed}) + ({binding:gamesPlayed} == 1 ? " SPELAT" : " SPELADE")</text>
+    <text lang="tr">toString({binding:total}) + " OYUN • " + toString({binding:favorites}) + " FAVORİ • " + toString({binding:gamesPlayed}) + " OYNANAN"</text>
+    <text lang="uk">"ІГРИ: " + toString({binding:total}) + " • УЛЮБЛЕНІ: " + toString({binding:favorites}) + " • ЗІГРАНО: " + toString({binding:gamesPlayed})</text>
+    <text lang="zh">toString({binding:total}) + " 游戏 • " + toString({binding:favorites}) + " 收藏 • " + toString({binding:gamesPlayed}) + " 已玩"</text>
+    <!-- Collections -->
+    <text if="{system.name} == 'collections'">COLLECTIONS : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="ar">عدد المجموعات : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" region="br">NÚMERO DE COLEÇÕES : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="ca">NOMBRE DE COLLECCIONS : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="de">ANZAHL DER SAMMLUNGEN : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="el">ΑΡΙΘΜΟΣ ΣΥΛΛΟΓΩΝ : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="en">NUMBER OF COLLECTIONS : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="en_GB">NUMBER OF COLLECTIONS : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="es">NÚMERO DE COLECCIONES : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="fr">NOMBRE DE COLLECTIONS : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="hu">GYŰJTEMÉNYEK SZÁMA : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="it">NUMERO DI RACCOLTE : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="jp">コレクション数 : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="ko">컬렉션 개수 : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="nl">AANTAL VERZAMELINGEN : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="pl">LICZBA KOLEKCJI : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="pt">NÚMERO DE COLEÇÕES : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="pt_BR">NÚMERO DE COLEÇÕES : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="ro_RO">NUMĂRUL DE COLECȚII : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="ru">КОЛИЧЕСТВО КОЛЛЕКЦИЙ : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="sv">ANTAL SAMLINGAR : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="tr">KOLEKSİYON SAYISI : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="uk">КІЛЬКІСТЬ КОЛЕКЦІЙ : {binding:subSystems}</text>
+    <text if="{system.name} == 'collections'" lang="zh">收集的数量 : {binding:subSystems}</text>
+    <!-- library and screenshots -->
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'">ITEMS : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="ar">عدد العناصر : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" region="br">NÚMERO DE ELEMENTOS : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="ca">NOMBRE D'ELEMENTS : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="de">ANZAHL DER GEGENSTÄNDE : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="el">ΑΡΙΘΜΟΣ ΣΤΟΙΧΕΙΩΝ : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="en">NUMBER OF ITEMS : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="en_GB">NUMBER OF ITEMS : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="es">NÚMERO DE ELEMENTOS: {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="fr">NOMBRE D'ÉLEMENTS : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="hu">ELEMEK SZÁMA : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="it">NUMERO DI ELEMENTI : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="jp">要素数 : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="ko">요소 수 : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="nl">AANTAL ELEMENTEN : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="pl">LICZBA ELEMENTÓW : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="pt">NÚMERO DE ELEMENTOS : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="pt_BR">NÚMERO DE ELEMENTOS : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="ro_RO">NUMĂRUL DE ELEMENTE : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="ru">КОЛИЧЕСТВО ЭЛЕМЕНТОВ : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="sv">ANTAL POSTER : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="tr">GİRİŞ SAYISI : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="uk">КІЛЬКІСТЬ ЕЛЕМЕНТІВ : {binding:total}</text>
+    <text if="{system.name} == 'library' || {system.name} == 'screenshots'" lang="zh">元素的数量 : {binding:total}</text>
+  </template>
   <template name="modernRoundBlock">
     <zIndex>10</zIndex>
     <container padding="-8" zIndex="1">
@@ -58,10 +143,8 @@
       <path>${themePath}/art/white.png</path>
       <pos>0 0</pos>
       <size>1 1</size>
-
       <color>AAAAF020</color>
       <zIndex>10</zIndex>
-    
       <image name="shade">
         <path>${themePath}/art/bg.png</path>
         <pos>0 0</pos>

@@ -1,85 +1,11 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <theme>
-  <formatVersion>7</formatVersion>  
+  <formatVersion>7</formatVersion>
   <view name="system">
     <text name="systemInfo" visible="false"/>
-    <text name="systemInfoEx" extra="true">
-      <alignment>center</alignment>
-      <verticalAlignment>center</verticalAlignment>
-      <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
-      <fontSize>0.020</fontSize>
+    <import template="systemInfoTemplate" name="systemInfoEx" extra="true">
       <pos>0.03 0.64</pos>
       <size>0.94 0.28</size>
-      <zIndex>100</zIndex>
-      <color>D0D0D0FF</color>
-      <glowColor>000000A0</glowColor>
-      <glowSize>1</glowSize>
-      <emptyTextDefaults>0</emptyTextDefaults>
-      <text>toString({binding:total}) + " GAMES • " + toString({binding:favorites}) + " FAVORITES • " + toString({binding:gamesPlayed}) + " PLAYED"</text>
-      <text lang="fr">toString({binding:total}) + " JEUX • " + toString({binding:favorites}) + " FAVORIS • " + toString({binding:gamesPlayed}) + " JOUÉS"</text>
-      <text lang="de">toString({binding:total}) + " SPIELE • " + toString({binding:favorites}) + " FAVORITEN • " + toString({binding:gamesPlayed}) + " GESPIELT"</text>
-      <text lang="es">toString({binding:total}) + " JUEGOS • " + toString({binding:favorites}) + " FAVORITOS • " + toString({binding:gamesPlayed}) + " JUGADOS"</text>
-      <text lang="pl">toString({binding:total}) + " GRY • " + toString({binding:favorites}) + " ULUBIONE • " + toString({binding:gamesPlayed}) + " ROZEGRANE"</text>
-      <text lang="nl">toString({binding:total}) + " SPELLEN • " + toString({binding:favorites}) + " FAVORIETEN • " + toString({binding:gamesPlayed}) + " GESPEELD"</text>
-      <text lang="ko">toString({binding:total}) + " 게임 • " + toString({binding:favorites}) + " 즐겨찾기 • " + toString({binding:gamesPlayed}) + " 플레이함"</text>
-      <text lang="jp">toString({binding:total}) + " ゲーム • " + toString({binding:favorites}) + " お気に入り • " + toString({binding:gamesPlayed}) + " プレイ済み"</text>
-      <text lang="pt_BR">toString({binding:total}) + " JOGOS • " + toString({binding:favorites}) + " FAVORITOS • " + toString({binding:gamesPlayed}) + " JOGADOS"</text>
-      <text lang="br">toString({binding:total}) + " C'HOARIOÙ • " + toString({binding:favorites}) + " KARET • " + toString({binding:gamesPlayed}) + " C'HOARIET"</text>
-      <text lang="ro_RO">toString({binding:total}) + " JOCURI • " + toString({binding:favorites}) + " FAVORITE • " + toString({binding:gamesPlayed}) + " JUCATE"</text>
-      <text lang="ru">toString({binding:total}) + " ИГР • " + toString({binding:favorites}) + " ИЗБРАННОЕ • " + toString({binding:gamesPlayed}) + " СЫГРАНО"</text>
-      <text lang="ar">toString({binding:total}) + " ألعاب • " + toString({binding:favorites}) + " المفضلة • " + toString({binding:gamesPlayed}) + " تم لعبها"</text>
-    </text>
-    <text name="systemInfoEx" extra="true" if="{system.name} == 'collections'">
-      <text>COLLECTIONS : {binding:subSystems}</text>
-      <text lang="ar">عدد المجموعات : {binding:subSystems}</text>
-      <text region="br">NÚMERO DE COLEÇÕES : {binding:subSystems}</text>
-      <text lang="ca">NOMBRE DE COLLECCIONS : {binding:subSystems}</text>
-      <text lang="de">ANZAHL DER SAMMLUNGEN : {binding:subSystems}</text>
-      <text lang="el">ΑΡΙΘΜΟΣ ΣΥΛΛΟΓΩΝ : {binding:subSystems}</text>
-      <text lang="en">NUMBER OF COLLECTIONS : {binding:subSystems}</text>
-      <text lang="en_GB">NUMBER OF COLLECTIONS : {binding:subSystems}</text>
-      <text lang="es">NÚMERO DE COLECCIONES : {binding:subSystems}</text>
-      <text lang="fr">NOMBRE DE COLLECTIONS : {binding:subSystems}</text>
-      <text lang="hu">GYŰJTEMÉNYEK SZÁMA : {binding:subSystems}</text>
-      <text lang="it">NUMERO DI RACCOLTE : {binding:subSystems}</text>
-      <text lang="jp">コレクション数 : {binding:subSystems}</text>
-      <text lang="ko">컬렉션 개수 : {binding:subSystems}</text>
-      <text lang="nl">AANTAL VERZAMELINGEN : {binding:subSystems}</text>
-      <text lang="pl">LICZBA KOLEKCJI : {binding:subSystems}</text>
-      <text lang="pt">NÚMERO DE COLEÇÕES : {binding:subSystems}</text>
-      <text lang="pt_BR">NÚMERO DE COLEÇÕES : {binding:subSystems}</text>
-      <text lang="ro_RO">NUMĂRUL DE COLECȚII : {binding:subSystems}</text>
-      <text lang="ru">КОЛИЧЕСТВО КОЛЛЕКЦИЙ : {binding:subSystems}</text>
-      <text lang="sv">ANTAL SAMLINGAR : {binding:subSystems}</text>
-      <text lang="tr">KOLEKSİYON SAYISI : {binding:subSystems}</text>
-      <text lang="uk">КІЛЬКІСТЬ КОЛЕКЦІЙ : {binding:subSystems}</text>
-      <text lang="zh">收集的数量 : {binding:subSystems}</text>
-    </text>
-    <text name="systemInfoEx" extra="true" if="{system.name} == 'library' || {system.name} == 'screenshots'">
-      <text>ITEMS : {binding:total}</text>
-      <text lang="ar">عدد العناصر : {binding:total}</text>
-      <text region="br">NÚMERO DE ELEMENTOS : {binding:total}</text>
-      <text lang="ca">NOMBRE D'ELEMENTS : {binding:total}</text>
-      <text lang="de">ANZAHL DER GEGENSTÄNDE : {binding:total}</text>
-      <text lang="el">ΑΡΙΘΜΟΣ ΣΤΟΙΧΕΙΩΝ : {binding:total}</text>
-      <text lang="en">NUMBER OF ITEMS : {binding:total}</text>
-      <text lang="en_GB">NUMBER OF ITEMS : {binding:total}</text>
-      <text lang="es">NÚMERO DE ELEMENTOS: {binding:total}</text>
-      <text lang="fr">NOMBRE D'ÉLEMENTS : {binding:total}</text>
-      <text lang="hu">ELEMEK SZÁMA : {binding:total}</text>
-      <text lang="it">NUMERO DI ELEMENTI : {binding:total}</text>
-      <text lang="jp">要素数 : {binding:total}</text>
-      <text lang="ko">요소 수 : {binding:total}</text>
-      <text lang="nl">AANTAL ELEMENTEN : {binding:total}</text>
-      <text lang="pl">LICZBA ELEMENTÓW : {binding:total}</text>
-      <text lang="pt">NÚMERO DE ELEMENTOS : {binding:total}</text>
-      <text lang="pt_BR">NÚMERO DE ELEMENTOS : {binding:total}</text>
-      <text lang="ro_RO">NUMĂRUL DE ELEMENTE : {binding:total}</text>
-      <text lang="ru">КОЛИЧЕСТВО ЭЛЕМЕНТОВ : {binding:total}</text>
-      <text lang="sv">ANTAL POSTER : {binding:total}</text>
-      <text lang="tr">GİRİŞ SAYISI : {binding:total}</text>
-      <text lang="uk">КІЛЬКІСТЬ ЕЛЕМЕНТІВ : {binding:total}</text>
-      <text lang="zh">元素的数量 : {binding:total}</text>
-    </text>
+    </import>
   </view>
 </theme>
