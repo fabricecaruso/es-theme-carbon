@@ -136,7 +136,7 @@
       <autoLayout ifSubset="previewbar:yes">2 4</autoLayout>
       <autoLayout if="!${wideScreen}" ifSubset="previewbar:yes">1 4</autoLayout>
       <margin>0.006 0.010</margin>
-      <itemTemplate>
+      <itemTemplate if="${layout240pEnabled} == 0">
         <container name="contentRoot">
           <pos>0 0</pos>
           <size>1 1</size>

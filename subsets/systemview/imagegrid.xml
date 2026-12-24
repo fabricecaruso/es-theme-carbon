@@ -27,7 +27,7 @@
       <scrollbarCorner>0.49</scrollbarCorner>
       <scrollbarSize>0.005</scrollbarSize>
       <scrollbarAlignment>right</scrollbarAlignment>
-      <itemTemplate>
+      <itemTemplate if="${layout240pEnabled} == 0">
         <!--
         <text>
           <pos>0 0.8</pos>

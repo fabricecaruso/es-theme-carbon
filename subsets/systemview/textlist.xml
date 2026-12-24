@@ -43,7 +43,7 @@
       <padding>0.03 0.2 0.03 0.1</padding>-->
 
 
-      <itemTemplate>
+      <itemTemplate if="${layout240pEnabled} == 0">
         <image name="selectionBackground">
           <path>${themePath}/art/white.png</path>
           <color>transparent</color>          
