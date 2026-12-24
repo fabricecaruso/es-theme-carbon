@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <include>./animatedbackgroundsubset.xml</include>
+  <include>./animatedcoverssubset.xml</include>
+  <view name="system">
+    <image name="ControllerOverlay" extra="true">
+      <linearSmooth>true</linearSmooth>
+      <pos>0.5 0.18</pos>
+      <maxSize>0.25 0.20</maxSize>
+      <pos verticalScreen="true">0.5 0.22</pos>
+      <maxSize verticalScreen="true">0.33 0.33</maxSize>
+      <zIndex>21</zIndex>
+      <pos ifSubset="systemview:imagegrid">0.5 0.08</pos>
+      <pos ifSubset="systemview:groupimagegrid">0.5 0.08</pos>
+      <maxSize ifSubset="systemview:imagegrid">0.33 0.13</maxSize>
+      <maxSize ifSubset="systemview:groupimagegrid">0.33 0.13</maxSize>
+    </image>
+  </view>
+</theme>

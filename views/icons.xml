@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <theme>
   <formatVersion>7</formatVersion>
   <variables>
@@ -23,7 +23,7 @@
           <size>1 1</size>
           <opacity>1</opacity>
           <container name="inside">
-            <padding>5 5</padding>
+            <padding>1 1</padding>
             <container name="selection" padding="-8 -7 -8 -10" zIndex="1">
               <ninepatch>
                 <pos>0 0</pos>
@@ -97,14 +97,28 @@
               <zIndex>4</zIndex>
               <storyboard event="activate">
                 <animation property="color" to="white"/>
+                <animation property="shader.borderSize" to="0"/>
               </storyboard>
               <storyboard event="deactivate">
                 <animation property="color" to="FFFFFFB0" duration="150"/>
+                <animation property="shader.borderSize" to="1"/>
               </storyboard>
+              <!--
               <shader name="shaderOfGame">
                 <enabled>inlist({game:tags}, 'NOT WORKING') || inlist({game:tags}, 'BUGGY') || inlist({game:tags}, 'SLOW')</enabled>
                 <path>:/shaders/grayscale.glsl</path>
                 <colorize>(inlist({game:tags}, 'BUGGY') || inlist({game:tags}, 'SLOW')) ? FFA040FF : FF4040FF</colorize>
+              </shader>
+-->
+
+
+              <shader if="${modern}">
+                <path>:/shaders/border.glsl</path>
+                <cornerRadius>0.035</cornerRadius>
+                <borderSize>1</borderSize>
+                <borderColor>${modernLine}</borderColor>
+                <innerShadowSize>1</innerShadowSize>
+                <innerShadowColor>FFFFFF10</innerShadowColor>
               </shader>
             </image>
             <video name="videoOfGame" ifSubset="videotiles:yes,previewbar:no">
@@ -139,7 +153,7 @@
               <backgroundColor>inlist({game:tags}, 'NOT WORKING') ? FF4040A0 : inlist({game:tags}, 'BUGGY') || inlist({game:tags}, 'SLOW') ? FFA040A0 : A0A0A0A0</backgroundColor>
               <text>{game:tags}.translatelist()</text>
               <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
-              <fontSize>0.022</fontSize>
+              <fontSize>0.018</fontSize>
               <alignment>center</alignment>
               <verticalAlignment>center</verticalAlignment>
               <multiLine>false</multiLine>

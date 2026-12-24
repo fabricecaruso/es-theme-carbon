@@ -1,0 +1,200 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="system">
+    <text name="systemInfo" visible="false"/>
+    <text name="systemInfoEx" extra="true">
+      <!-- possible bindings are :
+{binding:total}, {binding:played}, {binding:favorites}, {binding:hidden}, {binding:gamesPlayed}
+{binding:mostPlayed}, {binding:lastPlayedDate}
+-->
+      <text>Games : {binding:total}
+Favorites : {binding:favorites}
+Games played : {binding:gamesPlayed}
+Most played : {binding:mostPlayed}
+Last played : {binding:lastPlayedDate}</text>
+      <text lang="ar">ألعاب : {binding:total}
+المفضلة : {binding:favorites}
+تم لعب المباريات : {binding:gamesPlayed}
+الأكثر لعبا : {binding:mostPlayed}
+اخر لعبه : {binding:lastPlayedDate}</text>
+      <text region="br">Número de jogos : {binding:total}
+Favoritos : {binding:favorites}
+Jogos Jogados : {binding:gamesPlayed}
+Mais jogados : {binding:mostPlayed}
+Última jogada : {binding:lastPlayedDate}</text>
+      <text lang="ca">Nombre de jocs : {binding:total}
+Preferits : {binding:favorites}
+Jocs jugats : {binding:gamesPlayed}
+Més jugats : {binding:mostPlayed}
+Últim moviment : {binding:lastPlayedDate}</text>
+      <text lang="de">Anzahl von Spielen : {binding:total}
+Favoriten : {binding:favorites}
+Spiele gespielt : {binding:gamesPlayed}
+Meist gespielt : {binding:mostPlayed}
+Letzter Zug : {binding:lastPlayedDate}</text>
+      <text lang="en">Games : {binding:total}
+Favorites : {binding:favorites}
+Games played : {binding:gamesPlayed}
+Most played : {binding:mostPlayed}
+Last played : {binding:lastPlayedDate}</text>
+      <text lang="en_GB">Games : {binding:total}
+Favorites : {binding:favorites}
+Games played : {binding:gamesPlayed}
+Most played : {binding:mostPlayed}
+Last played : {binding:lastPlayedDate}</text>
+      <text lang="es">Número de juegos : {binding:total}
+Favoritos : {binding:favorites}
+Jugados : {binding:gamesPlayed}
+El más jugado : {binding:mostPlayed}
+Última partida : {binding:lastPlayedDate}</text>
+      <text lang="fr">Nombre de jeux : {binding:total}
+Favoris : {binding:favorites}
+Jeux joués : {binding:gamesPlayed}
+Le plus joué : {binding:mostPlayed}
+Dernière partie : {binding:lastPlayedDate}</text>
+      <text lang="el">Αριθμός παιχνιδιών : {binding:total}
+Αγαπημένα : {binding:favorites}
+Παιχνίδια που παίχτηκαν : {binding:gamesPlayed}
+Περισσότερα παίχτηκαν : {binding:mostPlayed}
+Τελευταία κίνηση : {binding:lastPlayedDate}</text>
+      <text lang="hu">Játékok : {binding:total}
+Kedvencek : {binding:favorites}
+Játszottak : {binding:gamesPlayed}
+Gyakran játszott : {binding:mostPlayed}
+Utoljára játszott : {binding:lastPlayedDate}</text>
+      <text lang="it">Numero di giochi : {binding:total}
+Preferiti : {binding:favorites}
+Giochi giocati : {binding:gamesPlayed}
+Più giocati : {binding:mostPlayed}
+Ultimo giocato : {binding:lastPlayedDate}</text>
+      <text lang="jp">ゲーム数 : {binding:total}
+お気に入り : {binding:favorites}
+プレイしたゲーム : {binding:gamesPlayed}
+最もプレイされた : {binding:mostPlayed}
+最後の動き : {binding:lastPlayedDate}</text>
+      <text lang="ko">게임 수 : {binding:total}
+즐겨찾기 : {binding:favorites}
+플레이한 게임 : {binding:gamesPlayed}
+가장 많이 플레이한 것 : {binding:mostPlayed}
+마지막 플레이 {binding:lastPlayedDate}</text>
+      <text lang="nl">Aantal spellen : {binding:total}
+Favorieten : {binding:favorites}
+Spellen gespeeld : {binding:gamesPlayed}
+Meest gespeeld : {binding:mostPlayed}
+Laatste zet : {binding:lastPlayedDate}</text>
+      <text lang="pl">Liczba gier : {binding:total}
+Ulubione : {binding:favorites}
+Rozegrane gry : {binding:gamesPlayed}
+Najczęściej grane : {binding:mostPlayed}
+Ostatnio grane : {binding:lastPlayedDate}</text>
+      <text lang="pt">Número de jogos : {binding:total}
+Favoritos : {binding:favorites}
+Jogos jogados : {binding:gamesPlayed}
+Mais jogados : {binding:mostPlayed}
+Recém jogado : {binding:lastPlayedDate}</text>
+      <text lang="pt_BR">Número de jogos : {binding:total}
+Favoritos : {binding:favorites}
+Jogos Jogados : {binding:gamesPlayed}
+Mais jogados : {binding:mostPlayed}
+Última jogada : {binding:lastPlayedDate}</text>
+      <text lang="ptbr">Número de jogos : {binding:total}
+Favoritos : {binding:favorites}
+Jogos Jogados : {binding:gamesPlayed}
+Mais jogados : {binding:mostPlayed}
+Última jogada : {binding:lastPlayedDate}</text>
+      <text lang="ro_RO">Număr de jocuri : {binding:total}
+Favorite : {binding:favorites}
+Jocuri jucate : {binding:gamesPlayed}
+Cele mai jucate : {binding:mostPlayed}
+Ultima rulare : {binding:lastPlayedDate}</text>
+      <text lang="ru">Количество игр : {binding:total}
+Избранное : {binding:favorites}
+Игр сыграно : {binding:gamesPlayed}
+Часто запускаемое : {binding:mostPlayed}
+Последний запуск : {binding:lastPlayedDate}</text>
+      <text lang="sv">Antal spel : {binding:total}
+Favoriter : {binding:favorites}
+Spel spelade : {binding:gamesPlayed}
+Mest spelat : {binding:mostPlayed}
+Senast spelat : {binding:lastPlayedDate}</text>
+      <text lang="tr">Oyun sayısı : {binding:total}
+Favoriler : {binding:favorites}
+Oynanan oyunlar : {binding:gamesPlayed}
+Son oynanan : {binding:mostPlayed}
+Son oynanma : {binding:lastPlayedDate}</text>
+      <text lang="uk">Кількість ігор : {binding:total}
+Вибране : {binding:favorites}
+Зіграні ігри : {binding:gamesPlayed}
+Більше грав : {binding:mostPlayed}
+Останній хід : {binding:lastPlayedDate}</text>
+      <text lang="zh">游戏数量 : {binding:total}
+最爱的游戏 : {binding:favorites}
+玩过的游戏 : {binding:gamesPlayed}
+常玩的游戏 : {binding:mostPlayed}
+最后游玩 : {binding:lastPlayedDate}</text>
+      <alignment>center</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+      <fontSize>0.024</fontSize>
+      <pos>0.03 0.64</pos>
+      <size>0.94 0.28</size>
+      <zIndex>100</zIndex>
+      <color>D0D0D0FF</color>
+      <glowColor>000000A0</glowColor>
+      <glowSize>1</glowSize>
+    </text>  
+    <text name="systemInfoEx" extra="true" if="{system.name} == 'collections'">
+      <text>Collections : {binding:subSystems}</text>
+      <text lang="ar">عدد المجموعات : {binding:subSystems}</text>
+      <text region="br">Número de coleções : {binding:subSystems}</text>
+      <text lang="ca">Nombre de col·leccions : {binding:subSystems}</text>
+      <text lang="de">Anzahl der Sammlungen : {binding:subSystems}</text>
+      <text lang="el">Αριθμός συλλογών : {binding:subSystems}</text>
+      <text lang="en">Number of collections : {binding:subSystems}</text>
+      <text lang="en_GB">Number of collections : {binding:subSystems}</text>
+      <text lang="es">Número de colecciones : {binding:subSystems}</text>
+      <text lang="fr">Nombre de collections : {binding:subSystems}</text>
+      <text lang="hu">Gyűjtemények száma : {binding:subSystems}</text>
+      <text lang="it">Numero di raccolte : {binding:subSystems}</text>
+      <text lang="jp">コレクション数 : {binding:subSystems}</text>
+      <text lang="ko">컬렉션 개수 : {binding:subSystems}</text>
+      <text lang="nl">Aantal verzamelingen : {binding:subSystems}</text>
+      <text lang="pl">Liczba kolekcji : {binding:subSystems}</text>
+      <text lang="pt">Número de coleções : {binding:subSystems}</text>
+      <text lang="pt_BR">Número de coleções : {binding:subSystems}</text>
+      <text lang="ro_RO">Numărul de colecții : {binding:subSystems}</text>
+      <text lang="ru">Количество коллекций : {binding:subSystems}</text>
+      <text lang="sv">Antal samlingar : {binding:subSystems}</text>
+      <text lang="tr">Koleksiyon sayısı : {binding:subSystems}</text>
+      <text lang="uk">Кількість колекцій : {binding:subSystems}</text>
+      <text lang="zh">收集的数量 : {binding:subSystems}</text>
+    </text>
+    <text name="systemInfoEx" extra="true" if="{system.name} == 'library' || {system.name} == 'screenshots'">
+      <text>Items : {binding:total}</text>
+      <text lang="ar">عدد العناصر : {binding:total}</text>
+      <text region="br">Número de elementos : {binding:total}</text>
+      <text lang="ca">Nombre d'elements : {binding:total}</text>
+      <text lang="de">Anzahl der Gegenstände : {binding:total}</text>
+      <text lang="el">Αριθµός στοιχείων : {binding:total}</text>
+      <text lang="en">Number of items : {binding:total}</text>
+      <text lang="en_GB">Number of items : {binding:total}</text>
+      <text lang="es">Número de elementos: {binding:total}</text>
+      <text lang="fr">Nombre d'élements : {binding:total}</text>
+      <text lang="hu">Elemek száma : {binding:total}</text>
+      <text lang="it">Numero di elementi : {binding:total}</text>
+      <text lang="jp">要素数 : {binding:total}</text>
+      <text lang="ko">요소 수 : {binding:total}</text>
+      <text lang="nl">Aantal elementen : {binding:total}</text>
+      <text lang="pl">Liczba elementów : {binding:total}</text>
+      <text lang="pt">Número de elementos : {binding:total}</text>
+      <text lang="pt_BR">Número de elementos : {binding:total}</text>
+      <text lang="ro_RO">Numărul de elemente : {binding:total}</text>
+      <text lang="ru">Количество элементов : {binding:total}</text>
+      <text lang="sv">Antal poster : {binding:total}</text>
+      <text lang="tr">Giriş sayısı : {binding:total}</text>
+      <text lang="uk">Кількість елементів : {binding:total}</text>
+      <text lang="zh">元素的数量 : {binding:total}</text>
+    </text>
+  </view>
+</theme>

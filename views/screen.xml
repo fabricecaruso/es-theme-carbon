@@ -20,6 +20,8 @@ originally based on: "simple" by nils bonenberger
       <color verticalScreen="true">FFFFFFA0</color>
       <alignment>right</alignment>
       <verticalAlignment>center</verticalAlignment>
+      <fontSize if="${modern}">0.028</fontSize>
+      <color if="${modern}">${modernLightText}</color>
     </text>
     <controllerActivity name="controllerActivity">
       <pos>0.01 0.012</pos>

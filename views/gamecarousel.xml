@@ -120,6 +120,7 @@
       <linearSmooth>true</linearSmooth>
       <autoFade>false</autoFade>
       <zIndex>9</zIndex>
+      <visible if="${modern}">false</visible>
     </image>
     <image name="detailsBk" extra="true">
       <path>./../art/white.png</path>

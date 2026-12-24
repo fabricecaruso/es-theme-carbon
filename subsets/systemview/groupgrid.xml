@@ -24,7 +24,7 @@
       <groupsAtEnd ifSubset="collectiongrouporder:end">collections;custom collection;custom collections;auto collection;misc. system;system;retrobat</groupsAtEnd>
       <groupsAtStart ifSubset="collectiongrouporder:customatstart">custom collection;custom collections</groupsAtStart>
       <groupsAtEnd ifSubset="collectiongrouporder:customatstart">collections;auto collection;misc. system;system;retrobat</groupsAtEnd>
-      <groupTemplate>
+      <groupTemplate if="${modern}">
         <stackpanel pos="0 0" size="1 1" orientation="horizontal">
           <text>
             <text>{group:name}</text>
@@ -43,7 +43,7 @@
             <verticalAlignment>top</verticalAlignment>
             <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
             <fontSize>0.018</fontSize>
-            <color>9096A6B0</color>
+            <color>${modernLightText}</color>
             <text>" • " + {group:count} + " SYSTEMS"</text>
             <text lang="fr">" • " + {group:count} + " SYSTÈMES"</text>
             <text lang="de">" • " + {group:count} + " SYSTEME"</text>
@@ -72,7 +72,7 @@
             </image>
             <image>
               <path>${themePath}/art/white.png</path>
-              <color>9096A650</color>
+              <color>9096A630</color>
               <size>1 0.01</size>
               <origin>0 0</origin>
             </image>

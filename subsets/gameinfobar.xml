@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <theme>
   <formatVersion>7</formatVersion>
   <view name="grid,detailed,gamecarousel">
@@ -21,6 +21,12 @@
       <pos>0.95 0.16</pos>
       <size>0.003 0.80</size>
       <zIndex>14</zIndex>
+    </image>
+    <image name="iconsLine" extra="true" if="${modern}">
+      <color>${modernLine}</color>
+      <colorEnd>${modernLine}</colorEnd>
+      <pos>0.952 0.15</pos>
+      <size>0.0005 0.80</size>
     </image>
     <rating name="md_rating">
       <origin>0.5 0</origin>
@@ -55,7 +61,7 @@
       <color>FFFFFFFF</color>
     </text>
 -->
-<!--
+    <!--
     <stackpanel name="stack" extra="true">
       <pos>0.67 0.05</pos>
       <size>0.30 0.035</size>
@@ -191,7 +197,7 @@
         <color>ff0000</color>
       </image>
     </stackpanel>
--->    
+-->
     <text name="md_players">
       <origin>0.5 0.5</origin>
       <fontPath>./../art/fonts/players.ttf</fontPath>
@@ -275,7 +281,7 @@
     </image>
   </view>
   <!-- DETAILED -->
-  <view name="detailed,gamecarousel">
+  <view name="detailed,gamecarousel" if="!${modern}">
     <video name="md_video">
       <pos>0.74 0.39</pos>
       <maxSize>0.39 0.4</maxSize>
@@ -312,13 +318,11 @@
 			<zIndex>100</zIndex>
 		</image>
 	-->
-
     <text name="md_genre">
       <pos>0.75 0.88</pos>
       <size>0.18 0.035</size>
       <alignment>right</alignment>
     </text>
-
     <!--
 		<image name="releaseDateImage" extra="true">
 			<visible>false</visible>
@@ -330,8 +334,6 @@
     <text name="md_lbl_players">
       <visible>false</visible>
     </text>
-  </view>
-  <view name="detailed,gamecarousel">
     <video name="md_video">
       <pos>0.74 0.45</pos>
       <maxSize>0.39 0.55</maxSize>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <!--
 Theme: es-theme-carbon
 author: Fabrice CARUSO
@@ -60,6 +60,7 @@ languages and missing systems (batocera v36): by maioni
     <xboxbuttons>Xbox buttons</xboxbuttons>
     <psxbuttons>Playstation buttons</psxbuttons>
     <buttons6>6 Buttons</buttons6>
+    <modern>0</modern>
 	<buttons8>8 Buttons</buttons8>
     <marquee>marquee</marquee>
     <image>image</image>
@@ -94,6 +95,7 @@ languages and missing systems (batocera v36): by maioni
 
   <!-- Colorsets  -->
   <subset name="colorset" displayName="${subset.colorset}">
+    <include name="modern" displayName="Modern blue">./subsets/colorsets/modern.xml</include>
     <include name="blue" displayName="${blue}">./subsets/colorsets/blue.xml</include>
     <include name="red" displayName="${red}">./subsets/colorsets/red.xml</include>
     <include name="green" displayName="${green}">./subsets/colorsets/green.xml</include>
@@ -105,6 +107,7 @@ languages and missing systems (batocera v36): by maioni
   </subset>
 
   <!-- Common views  -->
+  <include>./views/templates.xml</include>
   <include>./views/menu.xml</include>
   <include>./views/screen.xml</include>
   <include>./views/system.xml</include>
@@ -112,14 +115,15 @@ languages and missing systems (batocera v36): by maioni
   <!-- Subset option for System information -->
   <subset name="subsetSystemInfo" displayName="${systemViewInfo}">
     <include name="extended" displayName="${extended}" tinyScreen="false">./subsets/extendedinfo.xml</include>
+    <include name="full" displayName="${full}" tinyScreen="false">./subsets/fullinfo.xml</include>
     <include name="standard" displayName="${standard}"/>
     <include name="none" displayName="${none}">./subsets/noinfo.xml</include>
   </subset>
   <!-- Subset options for screen -->
   <subset name="systemview" displayName="${systemViewName}">
     <include name="darkened" displayName="${systemview.darkened}">./subsets/systemview/horizontaldark.xml</include>
-    <include name="imagegrid" displayName="${systemview.gridName}">./subsets/systemview/imagegrid.xml</include>
     <include name="groupimagegrid" displayName="${systemview.groupGridName}">./subsets/systemview/groupgrid.xml</include>
+    <include name="imagegrid" displayName="${systemview.gridName}">./subsets/systemview/imagegrid.xml</include>
     <include name="horizontal" displayName="${systemview.horizontal}">./subsets/systemview/horizontal.xml</include>
     <include name="legacy" displayName="${systemview.legacy}" tinyScreen="false">./subsets/systemview/legacy.xml</include>
     <include name="transparent" displayName="${systemview.transparent}" tinyScreen="false">./subsets/systemview/transparent.xml</include>
@@ -132,9 +136,9 @@ languages and missing systems (batocera v36): by maioni
   <subset name="systembackground" displayName="${systemBackgroundName}">
     <!--<include tinyScreen="false" name="mini-consoles" displayName="${systembackground.miniconsoles}">./subsets/systembackground/consoles.xml</include>-->
     <!-- change default for small screens -->
-    <include name="consoles" displayName="${systembackground.consoles}">./subsets/systembackground/batomachines.xml</include>
     <include name="mini-consoles" displayName="${systembackground.miniconsoles}">./subsets/systembackground/consoles.xml</include> <!-- tinyScreen="true" -->
-    <include name="carbon controllers" displayName="${systembackground.carboncontrollers}">./subsets/systembackground/animatedbackgroundsubset.xml</include>
+    <include name="consoles" displayName="${systembackground.consoles}">./subsets/systembackground/batomachines.xml</include>
+    <include name="carbon controllers" displayName="${systembackground.carboncontrollers}">./subsets/systembackground/carboncontrollers.xml</include>
     <include name="carbon legacy" displayName="${systembackground.carbonlegacy}">./subsets/systembackground/carbon.xml</include>
     <include name="simple" displayName="${systembackground.simple}">./subsets/systembackground/simple.xml</include>
     <include name="random video" displayName="${systembackground.randomvideo}">./subsets/systembackground/video.xml</include>

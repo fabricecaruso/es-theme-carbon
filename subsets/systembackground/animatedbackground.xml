@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <theme>
   <formatVersion>7</formatVersion>
-  <view name="system">
+  <view name="system" if="!${modern}">
     <image name="staticBackground">
       <pos>0.5 0.5</pos>
       <size>1.2 2.37</size>
       <origin>0.5 0.5</origin>
-      <path>./../../art/background.jpg</path>
+      <path>${themePath}/art/background.jpg</path>
       <color>A0A0A028</color>
       <zIndex>19</zIndex>
       <storyboard>
@@ -18,7 +18,7 @@
       <pos>0.5 0.5</pos>
       <size>1.23 3</size>
       <origin>0.5 0.5</origin>
-      <path>./../../art/background.jpg</path>
+      <path>${themePath}/art/background.jpg</path>
       <color>A0A0A009</color>
       <zIndex>19</zIndex>
       <storyboard>
@@ -26,12 +26,12 @@
       </storyboard>
     </image> -->
   </view>
-  <view name="basic, grid">
+  <view name="basic, grid" if="!${modern}">
     <image name="animBk" extra="true">
       <pos>0.5 0.5</pos>
       <size>1.2 2.38</size>
       <origin>0.5 0.5</origin>
-      <path>./../../art/background.jpg</path>
+      <path>${themePath}/art/background.jpg</path>
       <color>A0A0A028</color>
       <zIndex>19</zIndex>
       <storyboard>
@@ -39,12 +39,12 @@
       </storyboard>
     </image>
   </view>
-  <view name="detailed">
+  <view name="detailed" if="!${modern}">
     <image name="animBk" extra="true">
       <pos>0.75 0.5</pos>
       <size>2.38 2.38</size>
       <origin>0.5 0.5</origin>
-      <path>./../../art/background.jpg</path>
+      <path>${themePath}/art/background.jpg</path>
       <color>A0A0A00A</color>
       <zIndex>19</zIndex>
       <storyboard>
@@ -52,12 +52,12 @@
       </storyboard>
     </image>
   </view>
-  <view name="detailed">
+  <view name="detailed" if="!${modern}">
     <image name="animBk" extra="true">
       <color>A0A0A018</color>
     </image>
   </view>
-  <view name="grid">
+  <view name="grid" if="!${modern}">
     <image name="animBk" extra="true">
       <zIndex>11</zIndex>
     </image>
