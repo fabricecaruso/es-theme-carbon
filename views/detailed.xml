@@ -331,7 +331,7 @@ originally based on: "simple" by nils bonenberger
     <text name="md_hidden" ifSubset="gameBar:no" visible="false"/>
     <text name="md_manual" ifSubset="gameBar:no" visible="false"/>
     <container name="gameblock" extra="true" pos="0 0" size="1 1">
-    <!--
+      <!--
       <stackpanel orientation="vertical">
         <pos>0.14 0.2</pos>
         <size>0.25 0.39</size>
@@ -371,14 +371,36 @@ originally based on: "simple" by nils bonenberger
         <size>0.39 0.001</size>
         <size ifSubset="gameBar:no">0.43 0.001</size>
       </image>
+      <image name="videoBk" extra="true">
+        <path>${themePath}/art/bg.png</path>
+        <color>101010A0</color>
+        <pos>0.54 0.295</pos>
+        <size>0.39 0.39</size>
+        <zIndex>20</zIndex>
+        <shader>
+          <path>:/shaders/border.glsl</path>
+          <cornerRadius>0.03</cornerRadius>
+          <borderSize>1</borderSize>
+          <borderColor>${modernLine}</borderColor>
+        </shader>
+      
+      </image>
     </container>
     <video name="md_video">
       <pos>0.735 0.49</pos>
       <pos ifSubset="gameBar:no">0.76 0.49</pos>
-      <maxSize>0.35 0.39</maxSize>
+      <maxSize>0.39 0.39</maxSize>
+      <shader>
+        <path>:/shaders/border.glsl</path>
+        <cornerRadius>0</cornerRadius>
+        <borderSize>1</borderSize>
+        <borderColor>00000000</borderColor>
+        <outerShadowSize>0</outerShadowSize>
+        <outerShadowColor>00000050</outerShadowColor>
+      </shader>
     </video>
     <text name="md_description">
-      <pos>0.54 0.69</pos>
+      <pos>0.54 0.692</pos>
       <size>0.39 0.202</size>
       <fontSize>0.018</fontSize>
     </text>
