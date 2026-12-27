@@ -22,7 +22,7 @@ originally based on: "simple" by nils bonenberger
       <color>FFFFFF90</color>
       <pos>0 0.16</pos>
       <origin>0 0</origin>
-      <size>1 0.04</size>
+      <size>1 0.022</size>
       <zIndex>14</zIndex>
     </image>
     <!-- gamelist 'onclick' actions are : back, options, gameoptions, launch, search, savestates, favorite & random -->

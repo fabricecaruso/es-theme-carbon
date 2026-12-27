@@ -6,15 +6,58 @@ license: creative commons CC-BY-NC-SA
 originally based on: "Carbon" by Eric Hettervik (Rookervik)
 originally based on: "simple" by nils bonenberger
 -->
-<theme defaultView="Icons">
+<theme>
   <formatVersion>7</formatVersion>
+
+  <subset name="groupfavorites" displayName="Group Favorites" appliesTo="detailed">
+    <include name="no" displayName="No"/>
+    <include name="yes" displayName="Yes"/>
+  </subset>
+
   <view name="detailed">
     <!-- Sample per-game customisation path definition
     <gameextras name="gameextras">
       <path>./../games/${system.theme}</path>
     </gameextras>
       -->
-    <textlist name="gamelist">
+    <textlist name="gamelist">    
+      <groupBy ifSubset="groupfavorites:yes">translate({game:favorite}?"FAVORITES":"GAMES")</groupBy>
+      <groupTemplate if="${modern}">
+        <stackpanel pos="0 0" size="1 1" orientation="horizontal">
+          <text>
+            <text>empty({group:name})?translate("Unknown"):{group:name}</text>
+            <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
+            <fontSize>0.018</fontSize>
+            <color>${groupColor}</color>
+            <forceUppercase>true</forceUppercase>
+          </text>
+          <image>
+            <path>${themePath}/art/white.png</path>
+            <color>00000000</color>
+            <size>0.003 1</size>
+          </image>
+          <image>
+            <path>${themePath}/art/white.png</path>
+            <color>00000000</color>
+            <size>0.006 1</size>
+          </image>
+          <stackpanel pos="0 0" size="1 1" orientation="vertical">
+            <image>
+              <path>${themePath}/art/white.png</path>
+              <color>00000000</color>
+              <size>1 0.50</size>
+              <origin>0 0</origin>
+            </image>
+            <image>
+              <path>${themePath}/art/white.png</path>
+              <color>9096A630</color>
+              <size>1 0.01</size>
+              <origin>0 0</origin>
+            </image>
+          </stackpanel>
+        </stackpanel>
+      </groupTemplate>
+      -->
       <lines>17</lines>
       <lines ifSubset="optimizesmallscreens:yes">12</lines>
       <primaryColor>C0C0C0</primaryColor>
@@ -373,7 +416,8 @@ originally based on: "simple" by nils bonenberger
       <pos>0.735 0.49</pos>
       <pos ifSubset="gameBar:no">0.76 0.49</pos>
       <maxSize>0.39 0.39</maxSize>
-      <roundCorners>-0.02</roundCorners> <!-- Negative value : rounding applies to the 'external' shape -->
+      <roundCorners>-0.02</roundCorners>
+      <!-- Negative value : rounding applies to the 'external' shape -->
       <shader>
         <path>:/shaders/border.glsl</path>
         <cornerRadius>0</cornerRadius>
