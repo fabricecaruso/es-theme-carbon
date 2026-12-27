@@ -4,8 +4,6 @@
   <include>./animatedbackgroundsubset.xml</include>
   <include>./animatedcoverssubset.xml</include>
   <view name="system">
-    <image name="ControllerOverlay" extra="true">
-      <visible>false</visible>
-    </image>
+    <image name="ControllerOverlay" extra="true" visible="false" path="none"/>
   </view>
 </theme>

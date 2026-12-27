@@ -2,7 +2,7 @@
 <theme>
   <formatVersion>7</formatVersion>
   <view name="grid,detailed,gamecarousel">
-    <control name="pergame1, md_fanart, md_name, md_image, md_video, md_description, md_genre, md_developer, md_publisher, md_lastplayed, md_lbl_developer, md_lbl_publisher, md_lbl_lastplayed, md_lbl_playcount, md_lbl_players, md_lbl_releasedate">
+    <control name="gameblock, pergame1, md_fanart, md_name, md_image, md_video, md_description, md_genre, md_developer, md_publisher, md_lastplayed, md_lbl_developer, md_lbl_publisher, md_lbl_lastplayed, md_lbl_playcount, md_lbl_players, md_lbl_releasedate">
       <clipRect>0 0.16 1 0.78</clipRect>
       <storyboard event="open">
         <animation property="opacity" from="0" to="1" duration="400" mode="easeIn"/>
@@ -48,8 +48,13 @@
     </image>
     -->
   </view>
+  <view name="detailed">
+    <control name="gameblock, pergame1, md_fanart, md_name, md_image, md_video, md_description, md_genre, md_developer, md_publisher, md_lastplayed, md_lbl_developer, md_lbl_publisher, md_lbl_lastplayed, md_lbl_playcount, md_lbl_players, md_lbl_releasedate">
+      <clipRect>0 0.19 1 0.72</clipRect>
+    </control>
+  </view>
   <view name="gamecarousel">
-    <control name="md_fanart">      
+    <control name="md_fanart">
       <clipRect>0 0.16 1 0.84</clipRect>
       <storyboard event="open">
         <animation property="opacity" from="0" to="1" duration="400" mode="easeIn"/>
@@ -62,10 +67,10 @@
         <animation property="offsetY" from="-0.2" to="0" duration="400" mode="easeOut"/>
         <animation property="opacity" from="0.98" to="1" duration="300" mode="easeOut"/>
       </storyboard>
-      <storyboard event="deactivateNext">        
+      <storyboard event="deactivateNext">
         <animation property="opacity" to="0" duration="400" mode="easeIn"/>
       </storyboard>
-      <storyboard event="deactivatePrev">     
+      <storyboard event="deactivatePrev">
         <animation property="opacity" to="0" duration="400" mode="easeIn"/>
       </storyboard>
     </control>

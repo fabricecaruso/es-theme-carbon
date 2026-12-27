@@ -2,13 +2,25 @@
 <theme>
   <formatVersion>7</formatVersion>
   <view name="system">
-    <image name="background" extra="true">
+    <image name="background" extra="static">
       <tile>true</tile>
       <size>1 1</size>
       <pos>0 0</pos>
       <origin>0 0</origin>
-      <path>./../../art/carbon_fiber.png</path>
-      <color>FFFFFF</color>
+      <path>${themePath}/art/carbon_fiber.png</path>
+      <color>FFFFFF50</color>
+    </image>
+    <image name="ControllerOverlay" extra="true">
+      <linearSmooth>true</linearSmooth>
+      <pos>0.5 0.18</pos>
+      <maxSize>0.25 0.20</maxSize>
+      <pos verticalScreen="true">0.5 0.22</pos>
+      <maxSize verticalScreen="true">0.33 0.33</maxSize>
+      <zIndex>21</zIndex>
+      <pos ifSubset="systemview:imagegrid">0.5 0.08</pos>
+      <pos ifSubset="systemview:groupimagegrid">0.5 0.08</pos>
+      <maxSize ifSubset="systemview:imagegrid">0.33 0.13</maxSize>
+      <maxSize ifSubset="systemview:groupimagegrid">0.33 0.13</maxSize>
     </image>
   </view>
 </theme>

@@ -5,12 +5,11 @@
   <customView name="system,basic,detailed,gamecarousel,grid,Carousel,Tiles,Boxes,Icons,Content">
     <helpsystem name="help">
       <iconColor>${baseColor}</iconColor>
-
+      <iconColor if="${modern}">${modernHelp}</iconColor>
       <iconA>:/help/buttons_east.svg</iconA>
       <iconB>:/help/buttons_south.svg</iconB>
       <iconX>:/help/buttons_north.svg</iconX>
       <iconY>:/help/buttons_west.svg</iconY>
-
       <!-- XBox layout
       <iconA>:/help/buttons_south.svg</iconA>
       <iconB>:/help/buttons_east.svg</iconB>
