@@ -83,7 +83,7 @@
       <sortDescending>1</sortDescending>-->
     </imagegrid>
     <text name="gridgroup">
-      <color>FFFFFFFF</color>
+      <color>${groupColor}</color>
       <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
       <fontSize>0.018</fontSize>
       <verticalAlignment>top</verticalAlignment>

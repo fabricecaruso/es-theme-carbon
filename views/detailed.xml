@@ -8,19 +8,17 @@ originally based on: "simple" by nils bonenberger
 -->
 <theme>
   <formatVersion>7</formatVersion>
-
   <subset name="groupfavorites" displayName="Group Favorites" appliesTo="detailed">
     <include name="no" displayName="No"/>
     <include name="yes" displayName="Yes"/>
   </subset>
-
   <view name="detailed">
     <!-- Sample per-game customisation path definition
     <gameextras name="gameextras">
       <path>./../games/${system.theme}</path>
     </gameextras>
       -->
-    <textlist name="gamelist">    
+    <textlist name="gamelist">
       <groupBy ifSubset="groupfavorites:yes">translate({game:favorite}?"FAVORITES":"GAMES")</groupBy>
       <groupTemplate if="${modern}">
         <stackpanel pos="0 0" size="1 1" orientation="horizontal">
@@ -57,7 +55,6 @@ originally based on: "simple" by nils bonenberger
           </stackpanel>
         </stackpanel>
       </groupTemplate>
-      -->
       <lines>17</lines>
       <lines ifSubset="optimizesmallscreens:yes">12</lines>
       <primaryColor>C0C0C0</primaryColor>
@@ -84,6 +81,13 @@ originally based on: "simple" by nils bonenberger
       <glowColor>000000A0</glowColor>
       <glowSize ifArch="windows,x86,x86_64,odroidc4,odroidxu4">1</glowSize>
     </textlist>
+    <text name="gridgroup">
+      <color>${groupColor}</color>
+      <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
+      <fontSize>0.018</fontSize>
+      <verticalAlignment>top</verticalAlignment>
+      <forceUppercase>1</forceUppercase>
+    </text>
     <video name="md_video">
       <pos>0.76 0.408</pos>
       <maxSize>0.46 0.436</maxSize>
@@ -295,9 +299,10 @@ originally based on: "simple" by nils bonenberger
             <animation property="color" to="transparent"/>
           </storyboard>
           <container>
-            <padding>6 0</padding>
+            <padding>8 0</padding>
             <text name="nameId" pos="0 0" size="0.61 1">
               <text>{grid:label}</text>
+              <text ifSubset="groupfavorites:yes">{grid:labelNoFavorite}</text>
               <extraTextColor>606060</extraTextColor>
               <verticalAlignment>center</verticalAlignment>
               <fontPath>./../art/fonts/Cabin-Regular.ttf</fontPath>
