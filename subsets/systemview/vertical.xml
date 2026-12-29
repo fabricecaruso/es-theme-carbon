@@ -93,11 +93,6 @@
       <color>${centerFadeColor}</color>
       <visible>false</visible>
     </image>
-    <image name="ControllerOverlay" extra="true">
-      <tile>false</tile>
-      <pos>0.675 0.40</pos>
-      <maxSize>0.4 0.4</maxSize>      
-    </image>
 
    <image name="darkwheel" extra="static" tinyScreen="false">
       <tile>false</tile>

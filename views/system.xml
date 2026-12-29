@@ -82,19 +82,6 @@ originally based on: "simple" by nils bonenberger
       <color>${modernLine}</color>
       <zIndex>52</zIndex>
     </image>
-    <image name="ControllerOverlay" extra="true">
-      <tile>false</tile>
-      <pos>0.5 0.19</pos>
-      <origin>0.5 0.5</origin>
-      <maxSize>0.3 0.3</maxSize>
-      <path>./../art/controllers/default.svg</path>
-      <path>./../art/controllers/${system.theme}.svg</path>
-      <color>${baseColor}</color>
-      <zIndex>19</zIndex>
-      <linearSmooth>true</linearSmooth>
-      <pos ifSubset="systemview:imagegrid|systemview:groupimagegrid">0.5 0.08</pos>
-      <maxSize ifSubset="systemview:imagegrid|systemview:groupimagegrid">0.33 0.13</maxSize>
-    </image>
   </view>
   <feature supported="manufacturer">
     <view name="system">

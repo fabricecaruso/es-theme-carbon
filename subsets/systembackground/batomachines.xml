@@ -34,6 +34,5 @@
     <text name="systemInfo" glowColor="00000022" zIndex="12"/>
     <image name="CenterFade" extra="true" color="000000B0" zIndex="12"/>
     <image name="background" extra="true" visible="false" path="none"/>
-    <image name="ControllerOverlay" extra="true" visible="false" path="none"/>
   </view>
 </theme>

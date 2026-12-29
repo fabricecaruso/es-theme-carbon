@@ -14,6 +14,16 @@
       <maxSize>0.24 0.24</maxSize>
       <zIndex>12</zIndex>
       <visible>true</visible>
+      <pos ifSubset="systemview:imagegrid">0.5 0.08</pos>
+      <maxSize ifSubset="systemview:imagegrid">0.33 0.13</maxSize>
+      <pos ifSubset="systemview:groupimagegrid">0.5 0.08</pos>
+      <maxSize ifSubset="systemview:groupimagegrid">0.33 0.13</maxSize>
+      <pos ifSubset="systemview:vertical">0.675 0.40</pos>
+      <maxSize ifSubset="systemview:vertical">0.4 0.4</maxSize>
+      <pos ifSubset="systemview:simple">0.675 0.40</pos>
+      <maxSize ifSubset="systemview:simple">0.4 0.4</maxSize>
+      <pos ifSubset="systemview:wheel">0.675 0.40</pos>
+      <maxSize ifSubset="systemview:wheel">0.4 0.5</maxSize>
     </video>
     <video name="videobox" extra="true" ifSubset="systemview:vertical">
       <pos>0.675 0.40</pos>
@@ -23,8 +33,5 @@
       <pos>0.675 0.40</pos>
       <maxSize>0.40 0.55</maxSize>
     </video>
-    <image name="ControllerOverlay" extra="true">
-      <visible>false</visible>
-    </image>
   </view>
 </theme>

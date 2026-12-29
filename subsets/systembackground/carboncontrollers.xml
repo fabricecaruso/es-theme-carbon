@@ -5,16 +5,26 @@
   <include>./animatedcoverssubset.xml</include>
   <view name="system">
     <image name="ControllerOverlay" extra="true">
-      <linearSmooth>true</linearSmooth>
-      <pos>0.5 0.18</pos>
+      <pos>0.5 0.19</pos>
+      <origin>0.5 0.5</origin>
       <maxSize>0.25 0.20</maxSize>
+      <path>${themePath}/art/controllers/default.svg</path>
+      <path>${themePath}/art/controllers/${system.theme}.svg</path>
+      <color>${baseColor}</color>
+      <linearSmooth>true</linearSmooth>
+      <zIndex>21</zIndex>
       <pos verticalScreen="true">0.5 0.22</pos>
       <maxSize verticalScreen="true">0.33 0.33</maxSize>
-      <zIndex>21</zIndex>
       <pos ifSubset="systemview:imagegrid">0.5 0.08</pos>
-      <pos ifSubset="systemview:groupimagegrid">0.5 0.08</pos>
       <maxSize ifSubset="systemview:imagegrid">0.33 0.13</maxSize>
+      <pos ifSubset="systemview:groupimagegrid">0.5 0.08</pos>
       <maxSize ifSubset="systemview:groupimagegrid">0.33 0.13</maxSize>
+      <pos ifSubset="systemview:vertical">0.675 0.40</pos>
+      <maxSize ifSubset="systemview:vertical">0.4 0.4</maxSize>
+      <pos ifSubset="systemview:simple">0.675 0.40</pos>
+      <maxSize ifSubset="systemview:simple">0.4 0.4</maxSize>
+      <pos ifSubset="systemview:wheel">0.675 0.40</pos>
+      <maxSize ifSubset="systemview:wheel">0.4 0.5</maxSize>
     </image>
   </view>
 </theme>
