@@ -16,7 +16,7 @@ originally based on: "simple" by nils bonenberger
     </control>
     <imagegrid name="gamegrid">
       <autoLayout>3 5</autoLayout>
-      <itemTemplate>
+      <itemTemplate if="${layout240pEnabled} == 0">
         <container>
           <pos>0 0</pos>
           <size>1 1</size>

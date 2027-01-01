@@ -56,7 +56,7 @@ originally based on: "simple" by nils bonenberger
   <customView name="Icons">
     <imagegrid name="gamegrid">
       <autoLayout>6 2</autoLayout>
-      <itemTemplate>
+      <itemTemplate if="${layout240pEnabled} == 0">
         <container>
           <pos>0 0</pos>
           <size>1 0.82</size>

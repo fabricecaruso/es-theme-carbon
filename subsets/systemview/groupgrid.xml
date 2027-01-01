@@ -24,7 +24,7 @@
       <groupsAtEnd ifSubset="collectiongrouporder:end">collections;custom collection;custom collections;auto collection;misc. system;system;retrobat</groupsAtEnd>
       <groupsAtStart ifSubset="collectiongrouporder:customatstart">custom collection;custom collections</groupsAtStart>
       <groupsAtEnd ifSubset="collectiongrouporder:customatstart">collections;auto collection;misc. system;system;retrobat</groupsAtEnd>
-      <groupTemplate if="${modern}">
+      <groupTemplate if="(${modern}) &amp;&amp; ${layout240pEnabled} == 0">
         <stackpanel pos="0 0" size="1 1" orientation="horizontal">
           <text>
             <text>{group:name}</text>

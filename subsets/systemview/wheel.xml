@@ -36,7 +36,7 @@
       <maxLogoCount>5</maxLogoCount>
       <systemInfoDelay>0.1</systemInfoDelay>
       <zIndex>13</zIndex>
-      <itemTemplate>
+      <itemTemplate if="${layout240pEnabled} == 0">
         <container>
           <!-- Redefines how the carousel logo is rendered. Here we add a drop shadow to the logo -->
           <image name="logoDropShadow" pos="0.5" origin="0.5" maxSize="1" linearSmooth="true">

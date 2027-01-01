@@ -27,7 +27,7 @@
       <scrollbarCorner>0.49</scrollbarCorner>
       <scrollbarSize>0.005</scrollbarSize>
       <scrollbarAlignment>right</scrollbarAlignment>
-      <itemTemplate>
+      <itemTemplate if="${layout240pEnabled} == 0">
         <container>
           <scale>1</scale>
           <storyboard event="activate">
@@ -93,7 +93,7 @@
               <innerShadowColor>FFFFFF10</innerShadowColor>
             </shader>
           </image>
-          <image name="systemBack" extra="true" ifSubset="systembackground:consoles|randomimage|randomfanart|randombox">
+          <image name="systemBack" extra="true" ifSubset="systembackground:consoles|randomimage|random image|randomfanart|random fanart|randombox|random box">
             <!-- Don't share the image if we have consoles background, or the images will be stored and sized fullscreen-->
             <shared ifSubset="systembackground:consoles">false</shared>
             <path>firstfile(
@@ -102,9 +102,9 @@
               "${themePath}/art/background/collections/${region}/" + {system:theme} + ".jpg", 
               "${themePath}/art/background/collections/" + {system:theme} + ".jpg", 
               {system:ascollection:random:fanart})</path>
-            <path ifSubset="systembackground:randomimage">{system:random:image}</path>
-            <path ifSubset="systembackground:randomfanart">{system:random:fanart}</path>
-            <path ifSubset="systembackground:randombox">{system:random:thumbnail}</path>
+            <path ifSubset="systembackground:randomimage|random image">{system:random:image}</path>
+            <path ifSubset="systembackground:randomfanart|random fanart">{system:random:fanart}</path>
+            <path ifSubset="systembackground:randombox|random box">{system:random:thumbnail}</path>
             <pos>0.5</pos>
             <origin>0.5</origin>
             <minSize>1 1</minSize>

@@ -20,7 +20,7 @@ originally based on: "simple" by nils bonenberger
       -->
     <textlist name="gamelist">
       <groupBy ifSubset="groupfavorites:yes">translate({game:favorite}?"FAVORITES":"GAMES")</groupBy>
-      <groupTemplate if="${modern}">
+      <groupTemplate if="(${modern}) &amp;&amp; ${layout240pEnabled} == 0">
         <stackpanel pos="0 0" size="1 1" orientation="horizontal">
           <text>
             <text>empty({group:name})?translate("Unknown"):{group:name}</text>
@@ -283,7 +283,7 @@ originally based on: "simple" by nils bonenberger
       <fontSize>0.022</fontSize>
       <pos>0.022 0.20</pos>
       <size>0.482 0.695</size>
-      <itemTemplate>
+      <itemTemplate if="${layout240pEnabled} == 0">
         <image name="selectionBackground">
           <shader>
             <path>:/shaders/border.glsl</path>

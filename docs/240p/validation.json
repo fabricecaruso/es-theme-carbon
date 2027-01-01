@@ -1,0 +1,621 @@
+{
+  "sourceCommit": "619342cb5992754c3a76a4baa0ffc434c7411013",
+  "testedPackageRevision": 11,
+  "testedPackageSha256": "1191f249384ae33ed68e8940a1924fe647169680b64224e015202e637438de24",
+  "testedRuntimeMatchesPackage": true,
+  "environment": "EmulationStation; Xvfb; llvmpipe; synthetic test entries",
+  "configurations": 76,
+  "captures": 156,
+  "issues": [],
+  "originalFiles": 2346,
+  "originalArtworkUnchanged": true,
+  "originalNon240pXmlSemanticsPreserved": true,
+  "modifiedRuntimeFiles": 16,
+  "addedRuntimeFiles": 33,
+  "compactGeometryTypographyTimingAndButtonMappingPreserved": true,
+  "reviewFollowup": {
+    "upstream": "619342cb5992754c3a76a4baa0ffc434c7411013",
+    "expectedCases": 76,
+    "completedCases": 76,
+    "captures": 156,
+    "issues": [],
+    "comparisons": [
+      {
+        "label": "Latest upstream hd-1280-720-detailed-darkened-mini-consoles-modern-auto",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-original-hd-1280-720-detailed-darkened-mini-consoles-modern-auto",
+        "after": "carbon240p-r11-after-hd-1280-720-detailed-darkened-mini-consoles-modern-auto"
+      },
+      {
+        "label": "Latest upstream hd-1280-720-detailed-darkened-mini-consoles-modern-auto",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-original-hd-1280-720-detailed-darkened-mini-consoles-modern-auto",
+        "after": "carbon240p-r11-after-hd-1280-720-detailed-darkened-mini-consoles-modern-auto"
+      },
+      {
+        "label": "Latest upstream hd-1280-720-grid-darkened-mini-consoles-modern-auto",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-original-hd-1280-720-grid-darkened-mini-consoles-modern-auto",
+        "after": "carbon240p-r11-after-hd-1280-720-grid-darkened-mini-consoles-modern-auto"
+      },
+      {
+        "label": "Latest upstream hd-1280-720-grid-darkened-mini-consoles-modern-auto",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-original-hd-1280-720-grid-darkened-mini-consoles-modern-auto",
+        "after": "carbon240p-r11-after-hd-1280-720-grid-darkened-mini-consoles-modern-auto"
+      },
+      {
+        "label": "Latest upstream hd-1280-720-Icons-darkened-mini-consoles-modern-auto",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-original-hd-1280-720-Icons-darkened-mini-consoles-modern-auto",
+        "after": "carbon240p-r11-after-hd-1280-720-Icons-darkened-mini-consoles-modern-auto"
+      },
+      {
+        "label": "Latest upstream hd-1280-720-Icons-darkened-mini-consoles-modern-auto",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-original-hd-1280-720-Icons-darkened-mini-consoles-modern-auto",
+        "after": "carbon240p-r11-after-hd-1280-720-Icons-darkened-mini-consoles-modern-auto"
+      },
+      {
+        "label": "Latest upstream hd-1280-720-Content-darkened-mini-consoles-modern-auto",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-original-hd-1280-720-Content-darkened-mini-consoles-modern-auto",
+        "after": "carbon240p-r11-after-hd-1280-720-Content-darkened-mini-consoles-modern-auto"
+      },
+      {
+        "label": "Latest upstream hd-1280-720-Content-darkened-mini-consoles-modern-auto",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-original-hd-1280-720-Content-darkened-mini-consoles-modern-auto",
+        "after": "carbon240p-r11-after-hd-1280-720-Content-darkened-mini-consoles-modern-auto"
+      },
+      {
+        "label": "Latest upstream hd-1920-1080-detailed-darkened-mini-consoles-blue-auto",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-original-hd-1920-1080-detailed-darkened-mini-consoles-blue-auto",
+        "after": "carbon240p-r11-after-hd-1920-1080-detailed-darkened-mini-consoles-blue-auto"
+      },
+      {
+        "label": "Latest upstream hd-1920-1080-detailed-darkened-mini-consoles-blue-auto",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-original-hd-1920-1080-detailed-darkened-mini-consoles-blue-auto",
+        "after": "carbon240p-r11-after-hd-1920-1080-detailed-darkened-mini-consoles-blue-auto"
+      },
+      {
+        "label": "Latest upstream hd-1280-720-detailed-darkened-mini-consoles-modern-auto-full",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-original-hd-1280-720-detailed-darkened-mini-consoles-modern-auto-full",
+        "after": "carbon240p-r11-after-hd-1280-720-detailed-darkened-mini-consoles-modern-auto-full"
+      },
+      {
+        "label": "Latest upstream hd-1280-720-detailed-darkened-mini-consoles-modern-auto-full",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-original-hd-1280-720-detailed-darkened-mini-consoles-modern-auto-full",
+        "after": "carbon240p-r11-after-hd-1280-720-detailed-darkened-mini-consoles-modern-auto-full"
+      },
+      {
+        "label": "Latest upstream first-run-1280-720-detailed-darkened-unset-unset-unset",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-original-first-run-1280-720-detailed-darkened-unset-unset-unset",
+        "after": "carbon240p-r11-after-first-run-1280-720-detailed-darkened-unset-unset-unset"
+      },
+      {
+        "label": "Latest upstream first-run-1280-720-detailed-darkened-unset-unset-unset",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-original-first-run-1280-720-detailed-darkened-unset-unset-unset",
+        "after": "carbon240p-r11-after-first-run-1280-720-detailed-darkened-unset-unset-unset"
+      },
+      {
+        "label": "Preserved compact basic",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-before-preservation-320-240-basic-darkened-mini-consoles-blue-auto",
+        "after": "carbon240p-r11-after-games-320-240-basic-darkened-mini-consoles-blue-auto"
+      },
+      {
+        "label": "Preserved compact detailed",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-before-preservation-320-240-detailed-darkened-mini-consoles-blue-auto",
+        "after": "carbon240p-r11-after-games-320-240-detailed-darkened-mini-consoles-blue-auto"
+      },
+      {
+        "label": "Preserved compact Icons",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-before-preservation-320-240-Icons-darkened-mini-consoles-blue-auto",
+        "after": "carbon240p-r11-after-games-320-240-Icons-darkened-mini-consoles-blue-auto"
+      },
+      {
+        "label": "Preserved compact Content",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-before-preservation-320-240-Content-darkened-mini-consoles-blue-auto",
+        "after": "carbon240p-r11-after-games-320-240-Content-darkened-mini-consoles-blue-auto"
+      },
+      {
+        "label": "Saved background legacy",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-carbon_legacy-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-legacy-modern-auto"
+      },
+      {
+        "label": "Saved background legacy",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-carbon_legacy-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-legacy-modern-auto"
+      },
+      {
+        "label": "Saved background randomvideo",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-random_video-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-randomvideo-modern-auto"
+      },
+      {
+        "label": "Saved background randomvideo",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-random_video-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-randomvideo-modern-auto"
+      },
+      {
+        "label": "Saved background randomfanart",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-random_fanart-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-randomfanart-modern-auto"
+      },
+      {
+        "label": "Saved background randomfanart",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-random_fanart-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-randomfanart-modern-auto"
+      },
+      {
+        "label": "Saved background randomimage",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-random_image-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-randomimage-modern-auto"
+      },
+      {
+        "label": "Saved background randomimage",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-random_image-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-randomimage-modern-auto"
+      },
+      {
+        "label": "Saved background randombox",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-random_box-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-randombox-modern-auto"
+      },
+      {
+        "label": "Saved background randombox",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-random_box-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-randombox-modern-auto"
+      },
+      {
+        "label": "Saved background minirandomimage",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-mini_random_image-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-minirandomimage-modern-auto"
+      },
+      {
+        "label": "Saved background minirandomimage",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-mini_random_image-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-minirandomimage-modern-auto"
+      },
+      {
+        "label": "Saved background minirandombox",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-mini_random_box-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-minirandombox-modern-auto"
+      },
+      {
+        "label": "Saved background minirandombox",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-mini_random_box-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-minirandombox-modern-auto"
+      },
+      {
+        "label": "Saved background minirandomvideo",
+        "frame": "system",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-mini_random_video-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-minirandomvideo-modern-auto"
+      },
+      {
+        "label": "Saved background minirandomvideo",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-after-aliases-320-240-detailed-darkened-mini_random_video-modern-auto",
+        "after": "carbon240p-r11-after-backgrounds-320-240-detailed-darkened-minirandomvideo-modern-auto"
+      },
+      {
+        "label": "Internal-width compact compatibility",
+        "frame": "gamelist",
+        "differentPixels": 0,
+        "before": "carbon240p-r11-before-boundary-321-240-detailed-darkened-mini-consoles-blue-auto",
+        "after": "carbon240p-r11-after-boundary-321-240-detailed-darkened-mini-consoles-blue-auto"
+      }
+    ],
+    "modifiedXmlSemanticsVerified": [
+      "layouts/gpicase.xml",
+      "layouts/itemtemplate_boxes.xml",
+      "layouts/itemtemplate_details.xml",
+      "layouts/itemtemplate_icons.xml",
+      "layouts/itemtemplate_items.xml",
+      "subsets/systemview/groupgrid.xml",
+      "subsets/systemview/horizontaldark.xml",
+      "subsets/systemview/imagegrid.xml",
+      "subsets/systemview/textlist.xml",
+      "subsets/systemview/wheel.xml",
+      "theme.xml",
+      "views/basic.xml",
+      "views/common.xml",
+      "views/content.xml",
+      "views/detailed.xml",
+      "views/icons.xml"
+    ],
+    "originalFiles": 2346,
+    "runtimeFiles": 2379,
+    "activationUnchanged": true,
+    "geometryTypographyAndHelpMappingUnchanged": true,
+    "dedicatedAssetsPreserved": true,
+    "backgroundsCompatible": true,
+    "modernPaletteSupported": true,
+    "comparisonMethod": "Identical private animation/scroll normalization and matched demonstration artwork for HD; shipped animations unchanged"
+  },
+  "previousRevision10Validation": {
+    "sourceCommit": "65bbd5a0fc8bb7c65de029a7f676635c2caaebd3",
+    "testedPackageRevision": 10,
+    "testedPackageSha256": "bb028df753512e023e7e508b79bd52812379fd25edcbf2fbe6f4611bc0d68c3a",
+    "testedRuntimeMatchesPackage": true,
+    "environment": "EmulationStation; Xvfb; llvmpipe; synthetic test entries",
+    "configurations": 44,
+    "captures": 94,
+    "issues": [],
+    "originalFiles": 2342,
+    "originalArtworkUnchanged": true,
+    "originalNon240pXmlSemanticsPreserved": true,
+    "modifiedRuntimeFiles": 13,
+    "addedRuntimeFiles": 33,
+    "compactProfileUnchangedFromRevision9": true,
+    "reviewFollowup": {
+      "expectedCases": 44,
+      "completedCases": 44,
+      "captures": 94,
+      "issues": [],
+      "comparisons": [
+        {
+          "label": "No saved preference uses Automatic at 320",
+          "before": "carbon240p-r10-after-activation-320-unset-snes-darkened",
+          "after": "carbon240p-r10-after-activation-320-auto-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        },
+        {
+          "label": "Automatic selects the expected layout at 320",
+          "before": "carbon240p-r10-after-activation-320-auto-snes-darkened",
+          "after": "carbon240p-r10-after-activation-320-on-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        },
+        {
+          "label": "Standard and 240p differ at 320",
+          "before": "carbon240p-r10-after-activation-320-standard-snes-darkened",
+          "after": "carbon240p-r10-after-activation-320-on-snes-darkened",
+          "differentPixels": 76223,
+          "expectedEqual": false,
+          "region": "full frame"
+        },
+        {
+          "label": "No saved preference uses Automatic at 321",
+          "before": "carbon240p-r10-after-activation-321-unset-snes-darkened",
+          "after": "carbon240p-r10-after-activation-321-auto-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        },
+        {
+          "label": "Automatic selects the expected layout at 321",
+          "before": "carbon240p-r10-after-activation-321-auto-snes-darkened",
+          "after": "carbon240p-r10-after-activation-321-on-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        },
+        {
+          "label": "Standard and 240p differ at 321",
+          "before": "carbon240p-r10-after-activation-321-standard-snes-darkened",
+          "after": "carbon240p-r10-after-activation-321-on-snes-darkened",
+          "differentPixels": 76452,
+          "expectedEqual": false,
+          "region": "full frame"
+        },
+        {
+          "label": "No saved preference uses Automatic at 1280",
+          "before": "carbon240p-r10-after-activation-1280-unset-snes-darkened",
+          "after": "carbon240p-r10-after-activation-1280-auto-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        },
+        {
+          "label": "Automatic selects the expected layout at 1280",
+          "before": "carbon240p-r10-after-activation-1280-auto-snes-darkened",
+          "after": "carbon240p-r10-after-activation-1280-standard-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        },
+        {
+          "label": "Standard and 240p differ at 1280",
+          "before": "carbon240p-r10-after-activation-1280-standard-snes-darkened",
+          "after": "carbon240p-r10-after-activation-1280-on-snes-darkened",
+          "differentPixels": 921291,
+          "expectedEqual": false,
+          "region": "full frame"
+        },
+        {
+          "label": "No saved preference uses Automatic at 1920",
+          "before": "carbon240p-r10-after-activation-1920-unset-snes-darkened",
+          "after": "carbon240p-r10-after-activation-1920-auto-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        },
+        {
+          "label": "Automatic selects the expected layout at 1920",
+          "before": "carbon240p-r10-after-activation-1920-auto-snes-darkened",
+          "after": "carbon240p-r10-after-activation-1920-standard-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        },
+        {
+          "label": "Standard and 240p differ at 1920",
+          "before": "carbon240p-r10-after-activation-1920-standard-snes-darkened",
+          "after": "carbon240p-r10-after-activation-1920-on-snes-darkened",
+          "differentPixels": 2072853,
+          "expectedEqual": false,
+          "region": "full frame"
+        },
+        {
+          "label": "Existing layout unchanged at 320 auto",
+          "before": "carbon240p-r10-before-reference-320-auto-snes-darkened",
+          "after": "carbon240p-r10-after-activation-320-auto-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        },
+        {
+          "label": "Existing layout unchanged at 321 auto",
+          "before": "carbon240p-r10-before-reference-321-auto-snes-darkened",
+          "after": "carbon240p-r10-after-activation-321-auto-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        },
+        {
+          "label": "Existing layout unchanged at 1280 auto",
+          "before": "carbon240p-r10-before-reference-1280-auto-snes-darkened",
+          "after": "carbon240p-r10-after-activation-1280-auto-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        },
+        {
+          "label": "Existing layout unchanged at 1920 auto",
+          "before": "carbon240p-r10-before-reference-1920-auto-snes-darkened",
+          "after": "carbon240p-r10-after-activation-1920-auto-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        },
+        {
+          "label": "Existing layout unchanged at 1920 on",
+          "before": "carbon240p-r10-before-reference-1920-on-snes-darkened",
+          "after": "carbon240p-r10-after-activation-1920-on-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        },
+        {
+          "label": "Per-system standard overrides global on",
+          "before": "carbon240p-r10-after-per-system-320-on-snes-darkened",
+          "after": "carbon240p-r10-after-activation-320-standard-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "view content between stock header and status strips"
+        },
+        {
+          "label": "Per-system on overrides global standard",
+          "before": "carbon240p-r10-after-per-system-1280-standard-snes-darkened",
+          "after": "carbon240p-r10-after-activation-1280-on-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "view content between stock header and status strips"
+        },
+        {
+          "label": "Standard equals original upstream at 320",
+          "before": "carbon240p-r10-original-reference-320-standard-snes-darkened",
+          "after": "carbon240p-r10-after-activation-320-standard-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        },
+        {
+          "label": "Standard equals original upstream at 1280",
+          "before": "carbon240p-r10-original-reference-1280-standard-snes-darkened",
+          "after": "carbon240p-r10-after-activation-1280-standard-snes-darkened",
+          "differentPixels": 0,
+          "expectedEqual": true,
+          "region": "full frame"
+        }
+      ],
+      "originalXmlSemanticsVerified": [
+        "layouts/gpicase.xml",
+        "layouts/itemtemplate_boxes.xml",
+        "layouts/itemtemplate_details.xml",
+        "layouts/itemtemplate_icons.xml",
+        "layouts/itemtemplate_items.xml",
+        "subsets/systemview/horizontaldark.xml",
+        "subsets/systemview/imagegrid.xml",
+        "subsets/systemview/textlist.xml",
+        "subsets/systemview/wheel.xml",
+        "theme.xml",
+        "views/basic.xml",
+        "views/content.xml",
+        "views/icons.xml"
+      ],
+      "originalFiles": 2342,
+      "upstream": "65bbd5a0fc8bb7c65de029a7f676635c2caaebd3",
+      "upstreamArtworkExact": true,
+      "compactProfileUnchanged": true,
+      "packageSha256": "bb028df753512e023e7e508b79bd52812379fd25edcbf2fbe6f4611bc0d68c3a",
+      "testedRuntimeMatchesPackage": true,
+      "menuChoices": [
+        "Automatic",
+        "Standard",
+        "240p"
+      ],
+      "previousSavedChoicesPreserved": true,
+      "knownLimitations": [
+        "The frontend applies screen-level clock/network widgets globally. Mixing per-system layouts can change status visibility or duplicate a status widget; use a consistent global Screen layout for consistent status placement."
+      ]
+    },
+    "previousRevision9Validation": {
+      "sourceCommit": "f58038ef7797d87904fea1ca2d8bdf5c52721a0b",
+      "testedPackageRevision": 9,
+      "testedPackageSha256": "4ddccb5818c28c4f03fd528ca95b5aac782b4bd2f8519bf100c1206ed4edb8ae",
+      "testedFromCleanExtractedZip": true,
+      "method": "Native checks of description timing, optional video playback, artwork and HD equivalence; includes five baseline reference cases",
+      "environment": "Batocera EmulationStation v39; Xvfb; llvmpipe; synthetic test entries and media",
+      "userTesting": {
+        "testedBy": "Redemp",
+        "batoceraVersions": [
+          "v44",
+          "v45"
+        ],
+        "source": "Confirmed by Redemp"
+      },
+      "resolutions": [
+        "320x240",
+        "321x240"
+      ],
+      "configurations": 54,
+      "captures": 211,
+      "issues": [],
+      "originalFiles": 2330,
+      "originalArtworkUnchanged": true,
+      "originalNon240pXmlSemanticsPreserved": true,
+      "modifiedRuntimeFiles": 13,
+      "addedRuntimeFiles": 33,
+      "rootSvgFiles": 0,
+      "previousBaselineValidation": [
+        {
+          "revision": 7,
+          "configurations": 38,
+          "captures": 226
+        },
+        {
+          "revision": 8,
+          "configurations": 18,
+          "captures": 108
+        }
+      ],
+      "candidateCases": 49,
+      "referenceCases": 5,
+      "hdComparisons": [
+        {
+          "width": 1280,
+          "height": 720,
+          "view": "detailed",
+          "differentPixels": 0
+        },
+        {
+          "width": 1280,
+          "height": 720,
+          "view": "Content",
+          "differentPixels": 0
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "view": "detailed",
+          "differentPixels": 0
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "view": "Content",
+          "differentPixels": 0
+        }
+      ],
+      "hdComparisonMethod": "Identical private removal of storyboards, text scrolling, selected-card zoom and border colour animation in before/after HD fixtures; shipped files unchanged",
+      "forced1080pLayoutChecked": true,
+      "metadataFontReductionPercent": 6.805111821086262,
+      "verticalScrollReductionPercent": 35.71428571428571,
+      "screenshotNativeResolution": [
+        320,
+        240
+      ],
+      "screenshotPublishedResolution": [
+        640,
+        480
+      ],
+      "screenshotScaling": "2x nearest-neighbour",
+      "screenshotsUseBundledCarbonArtwork": true,
+      "additionalDeepReview": {
+        "configurations": 64,
+        "captures": 1059,
+        "issues": [],
+        "caseKinds": {
+          "motion": 20,
+          "edges": 10,
+          "toggle": 11,
+          "manual": 6,
+          "activation": 10,
+          "menu": 3,
+          "status": 4
+        },
+        "runtimeUnchanged": true,
+        "method": "Current packaged theme; independent video switches, rapid/held system navigation, media/metadata edge cases, manual grids, resolution boundaries, menus and status visibility",
+        "activationMethod": "Private marker inside the unchanged conditional 240p include; production files and resolution predicate unmodified",
+        "originalXmlSemanticsChecked": 13,
+        "literalAssetReferencesChecked": 124,
+        "generatorReproducesPublishedTheme": true
+      }
+    }
+  }
+}
