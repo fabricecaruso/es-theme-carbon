@@ -9,15 +9,6 @@ originally based on: "simple" by nils bonenberger
 <theme defaultView="Icons">
   <formatVersion>7</formatVersion>
   <view name="basic">
-    <image name="background">
-      <tile>false</tile>
-      <size>1 1</size>
-      <pos>0 0</pos>
-      <origin>0 0</origin>
-      <path>./../art/bg.png</path>
-      <color>${backgroundColor}</color>
-      <zIndex>10</zIndex>
-    </image>
     <image name="consolebk" extra="true" ifSubset="systembackground:consoles">
       <path>./../art/background/${system.theme}.jpg</path>
       <linearSmooth>true</linearSmooth>
@@ -27,6 +18,7 @@ originally based on: "simple" by nils bonenberger
       <color>FFFFFF12</color>
       <zIndex>11</zIndex>
     </image>
+    <image name="consolebk" extra="true" if="${modern}" visible="false"/>
     <image name="ControllerOverlay" extra="true" ifSubset="systembackground:mini-consoles">
       <path>./../art/consoles/default.png</path>
       <path>./../art/consoles/${system.theme}.png</path>
@@ -37,6 +29,7 @@ originally based on: "simple" by nils bonenberger
       <color>FFFFFF09</color>
       <zIndex>11</zIndex>
     </image>
+    <image name="ControllerOverlay" extra="true" if="${modern}" visible="false"/>
     <textlist name="gamelist">
       <pos>0.025 0.18</pos>
       <size>0.950 0.73</size>
@@ -93,6 +86,7 @@ originally based on: "simple" by nils bonenberger
               <autoScrollDelay>250</autoScrollDelay>
               <fontSize>0.026</fontSize>
               <fontSize ifSubset="optimizesmallscreens:yes">0.034</fontSize>
+              <fontSize if="${modern}">0.022</fontSize>
               <color>C0C0C0</color>
               <storyboard event="activate">
                 <animation property="color" to="FFFFFFFF"/>

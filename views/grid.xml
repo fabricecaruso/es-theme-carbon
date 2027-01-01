@@ -9,7 +9,7 @@ originally based on: "simple" by nils bonenberger
 <theme defaultView="Icons">
   <formatVersion>7</formatVersion>
   <view name="grid">
-    <image name="background">
+    <!--<image name="background">
       <tile>false</tile>
       <size>1 1</size>
       <pos>0 0</pos>
@@ -18,7 +18,7 @@ originally based on: "simple" by nils bonenberger
       <color>${backgroundColor}</color>
       <zIndex>8</zIndex>      
     </image>
-    <!--
+    
     <image name="consolebk" extra="true" ifSubset="systembackground:consoles">
       <path>./art/background/${system.theme}.jpg</path>
       <linearSmooth>true</linearSmooth>
@@ -38,6 +38,7 @@ originally based on: "simple" by nils bonenberger
       <color>FFFFFF09</color>
       <zIndex>9</zIndex>
     </image>
+	<image name="ControllerOverlay" extra="true" if="${modern}" visible="false"/>
     <text name="md_lbl_rating, md_lbl_releasedate, md_lbl_developer, md_lbl_publisher, md_lbl_genre, md_lbl_players, md_lbl_lastplayed, md_lbl_playcount">
       <color>A0A0B000</color>
     </text>

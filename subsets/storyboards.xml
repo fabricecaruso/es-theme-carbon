@@ -2,7 +2,7 @@
 <theme>
   <formatVersion>7</formatVersion>
   <view name="system">
-    <image name="ControllerOverlay" extra="true">
+    <image name="ControllerOverlay">
       <opacity>0</opacity>
       <scale>0</scale>
       <storyboard>

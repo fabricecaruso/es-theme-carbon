@@ -1,9 +1,9 @@
-Carbon 240p additions - revision 10
+Carbon 240p additions - revision 11
 ================================
 
 Adds a dedicated 240p layout to Batocera's stock Carbon theme.
 Based on fabricecaruso/es-theme-carbon commit
-65bbd5a0fc8bb7c65de029a7f676635c2caaebd3 (including updated arcade and Amstrad PCW artwork).
+619342cb5992754c3a76a4baa0ffc434c7411013 (including Modern blue and updated upstream layouts).
 
 INSTALLATION
 
@@ -69,7 +69,7 @@ WHAT IS ADDED
   those paths; the root SVG copies are no longer needed.
 * Higher contrast selection backgrounds in the lighter colour schemes,
   with the original hues and artwork retained.
-* All eight colour schemes control the background tint, selections,
+* All nine colour schemes control the background tint, selections,
   menu accents and coloured help icons.
 * Fixed-height card captions and a separate artwork area so manual grid
   sizes do not squeeze caption text. Long selected captions scroll.
@@ -116,3 +116,11 @@ theme changes prepared for Redemp's 240p project; they do not imply
 upstream endorsement. The 240p additions are distributed under the same
 terms as Carbon. Logos and trademarks belong to their respective owners.
 The original artwork has not been redrawn or replaced.
+
+REVISION 11 UPSTREAM SYNC
+Retains strict automatic 320x240 activation, the existing Screen layout
+choices, compact typography, button artwork and metadata timing.
+Includes upstream Modern blue, the revised system backgrounds, full
+system information, grid templates and detailed-view improvements.
+Earlier saved background names remain recognized. Video backgrounds use
+a static artwork fallback when the selected system has no video media.

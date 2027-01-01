@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <theme>
   <formatVersion>7</formatVersion>
   <!-- English -->
@@ -27,6 +27,7 @@
     <systemViewInfo>System information</systemViewInfo>
     <standard>Standard</standard>
     <extended>Extended</extended>
+    <full>Full</full>
     <yes>Yes</yes>
     <no>No</no>
     <!-- Subset options for screen / System view -->

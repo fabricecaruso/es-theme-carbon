@@ -100,12 +100,7 @@
       <path>./../centerfade_v.png</path>
       <color>${centerFadeColor}</color>
       <zIndex>11</zIndex>
-    </image>
-    <image name="ControllerOverlay" extra="true">
-      <tile>false</tile>
-      <pos>0.675 0.40</pos>
-      <maxSize>0.4 0.5</maxSize>
-    </image>
+    </image>  
   </view>
   <feature supported="manufacturer">
     <view name="system">

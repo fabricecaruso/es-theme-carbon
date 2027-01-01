@@ -2,13 +2,35 @@
 <theme>
   <formatVersion>7</formatVersion>
   <view name="system">
-    <image name="background" extra="true">
+    <image name="background" extra="static">
       <tile>true</tile>
       <size>1 1</size>
       <pos>0 0</pos>
       <origin>0 0</origin>
-      <path>./../../art/carbon_fiber.png</path>
-      <color>FFFFFF</color>
+      <path>${themePath}/art/carbon_fiber.png</path>
+      <color>FFFFFF50</color>
+    </image>
+    <image name="ControllerOverlay" extra="true">
+      <pos>0.5 0.19</pos>
+      <origin>0.5 0.5</origin>
+      <maxSize>0.25 0.20</maxSize>
+      <path>${themePath}/art/controllers/default.svg</path>
+      <path>${themePath}/art/controllers/${system.theme}.svg</path>
+      <color>${baseColor}</color>
+      <linearSmooth>true</linearSmooth>
+      <zIndex>21</zIndex>
+      <pos verticalScreen="true">0.5 0.22</pos>
+      <maxSize verticalScreen="true">0.33 0.33</maxSize>
+      <pos ifSubset="systemview:imagegrid">0.5 0.08</pos>
+      <maxSize ifSubset="systemview:imagegrid">0.33 0.13</maxSize>
+      <pos ifSubset="systemview:groupimagegrid">0.5 0.08</pos>
+      <maxSize ifSubset="systemview:groupimagegrid">0.33 0.13</maxSize>
+      <pos ifSubset="systemview:vertical">0.675 0.40</pos>
+      <maxSize ifSubset="systemview:vertical">0.4 0.4</maxSize>
+      <pos ifSubset="systemview:simple">0.675 0.40</pos>
+      <maxSize ifSubset="systemview:simple">0.4 0.4</maxSize>
+      <pos ifSubset="systemview:wheel">0.675 0.40</pos>
+      <maxSize ifSubset="systemview:wheel">0.4 0.5</maxSize>
     </image>
   </view>
 </theme>

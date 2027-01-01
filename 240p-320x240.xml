@@ -63,6 +63,7 @@
     <help240pColor ifSubset="colorset:gray">A4A4A4</help240pColor>
     <selection240pColor ifSubset="colorset:green">1F891F</selection240pColor>
     <help240pColor ifSubset="colorset:green">449E44</help240pColor>
+    <help240pColor ifSubset="colorset:modern">588CD3</help240pColor>
     <selection240pColor ifSubset="colorset:orange">A86700</selection240pColor>
     <help240pColor ifSubset="colorset:orange">DD8800</help240pColor>
     <help240pColor ifSubset="colorset:red">C27878</help240pColor>
@@ -71,14 +72,14 @@
     <help240pColor ifSubset="colorset:yellow">BF9F1C</help240pColor>
     <help240pColor ifSubset="helpsystem:standard">D8D8D8</help240pColor>
   </variables>
-  <include ifSubset="systembackground:carbon controllers|mini-consoles|simple|mini random image|mini random box|mini random video">./subsets/systembackground/animatedbackground.xml</include>
+  <include ifSubset="systembackground:carbon controllers|mini-consoles|simple|minirandomimage|mini random image|minirandombox|mini random box|minirandomvideo|mini random video">./subsets/systembackground/animatedbackground.xml</include>
   <view name="basic,detailed,video,grid,gamecarousel">
     <image name="logo,md_image,md_thumbnail,md_marquee,md_flag,md_manual,md_nomanual,md_savestate,md_nosavestate,md_cheevos,md_notcheevos,md_kidgame,md_notkidgame,md_hidden" />
     <text name="logoText,md_name,md_description,md_developer,md_publisher,md_genre,md_players,md_playcount,md_gametime,md_lbl_rating,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_releasedate" />
     <rating name="md_rating" />
     <datetime name="md_releasedate,md_lastplayed" />
     <video name="md_video" />
-    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoEx,top,top-shadow,topLine,topline,videobox">
+    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,bottomLine,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gameInfoBlock,gameblock,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoData,systemInfoEx,textListBlock,top,top-shadow,topLine,topline,videobox">
       <visible>false</visible>
     </control>
     <clock name="clock">
@@ -166,7 +167,7 @@
     <rating name="md_rating" />
     <datetime name="md_releasedate,md_lastplayed" />
     <video name="md_video" />
-    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoEx,top,top-shadow,topLine,topline,videobox">
+    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,bottomLine,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gameInfoBlock,gameblock,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoData,systemInfoEx,textListBlock,top,top-shadow,topLine,topline,videobox">
       <visible>false</visible>
     </control>
     <clock name="clock">
@@ -254,7 +255,7 @@
     <rating name="md_rating" />
     <datetime name="md_releasedate,md_lastplayed" />
     <video name="md_video" />
-    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoEx,top,top-shadow,topLine,topline,videobox">
+    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,bottomLine,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gameInfoBlock,gameblock,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoData,systemInfoEx,textListBlock,top,top-shadow,topLine,topline,videobox">
       <visible>false</visible>
     </control>
     <clock name="clock">
@@ -342,7 +343,7 @@
     <rating name="md_rating" />
     <datetime name="md_releasedate,md_lastplayed" />
     <video name="md_video" />
-    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoEx,top,top-shadow,topLine,topline,videobox">
+    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,bottomLine,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gameInfoBlock,gameblock,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoData,systemInfoEx,textListBlock,top,top-shadow,topLine,topline,videobox">
       <visible>false</visible>
     </control>
     <clock name="clock">
@@ -430,7 +431,7 @@
     <rating name="md_rating" />
     <datetime name="md_releasedate,md_lastplayed" />
     <video name="md_video" />
-    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoEx,top,top-shadow,topLine,topline,videobox">
+    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,bottomLine,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gameInfoBlock,gameblock,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoData,systemInfoEx,textListBlock,top,top-shadow,topLine,topline,videobox">
       <visible>false</visible>
     </control>
     <clock name="clock">
@@ -518,7 +519,7 @@
     <rating name="md_rating" />
     <datetime name="md_releasedate,md_lastplayed" />
     <video name="md_video" />
-    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoEx,top,top-shadow,topLine,topline,videobox">
+    <control name="BottomBar,BottomBar-shadow,CenterFade,CenterFade2,ControllerOverlay,animBk,backgroundEraser,backgroundFade,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundMachines,backgroundOpaque,backgroundvideo,blur,bottom,bottom-shadow,bottomLine,box,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gameInfoBlock,gameblock,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,randomImage,releaseYyear,selected,splash,staticBackground,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoData,systemInfoEx,textListBlock,top,top-shadow,topLine,topline,videobox">
       <visible>false</visible>
     </control>
     <clock name="clock">
@@ -2126,7 +2127,7 @@
     <rating name="md_rating" />
     <datetime name="md_releasedate,md_lastplayed" />
     <video name="md_video" />
-    <control name="BottomBar,BottomBar-shadow,CenterFade2,animBk,backgroundEraser,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundOpaque,blur,bottom,bottom-shadow,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,releaseYyear,selected,splash,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoEx,top,top-shadow,topLine,topline">
+    <control name="BottomBar,BottomBar-shadow,CenterFade2,animBk,backgroundEraser,backgroundFadeX,backgroundFadeX2,backgroundFader,backgroundHeader,backgroundOpaque,blur,bottom,bottom-shadow,bottomLine,box1,box2,box3,box4,box5,box6,box7,box8,carousel-back,carousel-bottomline,carousel-inner,carousel-shadow,carousel-topline,clock,consolebk,crt,crt_border,darken,darkwheel,default,detailsBk,detailsBkLine,filterInfo,folderpath,fullName,gameInfoBlock,gameblock,gamecarouselLogo,gamecarouselLogoText,gamelistBackground,gamelistLineZ,gamelistblur,gridgroup,gridtile,gridtile.background,gridtile.background:selected,gridtile.favorite,gridtile.favorite:selected,gridtile.image,gridtile.marquee,gridtile.marquee:selected,gridtile.marquee:videoplaying,gridtile.overlay,gridtile.text,gridtile:selected,headerConsole,headerLine,headerLineShadow,iconsBk,iconsLine,label,logo,logoText,manufacturerName,md_cheevos,md_description,md_developer,md_fanart,md_flag,md_gametime,md_genre,md_hidden,md_image,md_kidgame,md_lastplayed,md_lbl_developer,md_lbl_genre,md_lbl_lastplayed,md_lbl_playcount,md_lbl_players,md_lbl_publisher,md_lbl_rating,md_lbl_releasedate,md_manual,md_marquee,md_name,md_nomanual,md_nosavestate,md_notcheevos,md_notkidgame,md_playcount,md_players,md_publisher,md_rating,md_releasedate,md_savestate,md_thumbnail,md_video,menubg,menubutton,menufooter,menugrid,menugroup,menuicons,menutext,menutextedit,menutextsmall,menutitle,progressbar,progressbar:active,releaseYyear,selected,splash,sys_bk,sys_bkC,sys_bkXXXXXX,sys_bkXXXXXXblur,syshelpblur,systemInfo,systemInfoData,systemInfoEx,textListBlock,top,top-shadow,topLine,topline">
       <visible>false</visible>
     </control>
     <clock name="clock">
@@ -2291,7 +2292,7 @@
       <glowOffset>0 0</glowOffset>
     </text>
   </view>
-  <view name="system" ifSubset="systembackground:carbon legacy">
+  <view name="system" ifSubset="systembackground:legacy|carbon legacy">
     <rectangle name="240p-legacy-base" extra="static">
       <pos>0 0</pos>
       <size>1 1</size>
@@ -2320,7 +2321,7 @@
       <visible>true</visible>
     </image>
   </view>
-  <view name="system" ifSubset="systembackground:carbon controllers|mini-consoles|simple|mini random image|mini random box|mini random video">
+  <view name="system" ifSubset="systembackground:carbon controllers|mini-consoles|simple|minirandomimage|mini random image|minirandombox|mini random box|minirandomvideo|mini random video">
     <image name="staticBackground">
       <pos>0.5 0.5</pos>
       <size>1.3 1.733333333</size>
@@ -2339,23 +2340,30 @@
       <zIndex>19</zIndex>
     </image>
   </view>
-  <view name="system" ifSubset="systembackground:random video">
+  <view name="system" ifSubset="systembackground:randomvideo|random video">
     <video name="backgroundvideo">
-      <showSnapshotNoVideo>true</showSnapshotNoVideo>
-      <showSnapshotDelay>true</showSnapshotDelay>
-      <defaultSnapshot>./art/bg.png</defaultSnapshot>
-      <defaultSnapshot>./art/background/collections/${system.theme}.jpg</defaultSnapshot>
-      <defaultSnapshot>./art/background/${system.theme}.jpg</defaultSnapshot>
+      <showSnapshotNoVideo>false</showSnapshotNoVideo>
+      <showSnapshotDelay>false</showSnapshotDelay>
+      <visible>exists({system:random:video})</visible>
     </video>
   </view>
-  <view name="system" ifSubset="systembackground:mini random video">
+  <view name="system" ifSubset="systembackground:minirandomvideo|mini random video">
     <video name="videobox">
-      <showSnapshotNoVideo>true</showSnapshotNoVideo>
-      <showSnapshotDelay>true</showSnapshotDelay>
-      <defaultSnapshot>./art/bg.png</defaultSnapshot>
-      <defaultSnapshot>./art/background/collections/${system.theme}.jpg</defaultSnapshot>
-      <defaultSnapshot>./art/background/${system.theme}.jpg</defaultSnapshot>
+      <showSnapshotNoVideo>false</showSnapshotNoVideo>
+      <showSnapshotDelay>false</showSnapshotDelay>
+      <visible>exists({system:random:video})</visible>
     </video>
+  </view>
+  <view name="system" ifSubset="systembackground:randomvideo|random video">
+    <image name="240p-video-fallback" extra="true">
+      <path>firstfile("${themePath}/art/background/${region}/${system.theme}.jpg", "${themePath}/art/background/${system.theme}.jpg", "${themePath}/art/background/collections/${system.theme}.jpg", "${themePath}/art/bg.png")</path>
+      <pos>0.5 0.5</pos>
+      <origin>0.5 0.5</origin>
+      <minSize>1 1</minSize>
+      <color>FFFFFFA0</color>
+      <zIndex>11</zIndex>
+      <visible>!exists({system:random:video})</visible>
+    </image>
   </view>
   <view name="system" ifSubset="systemview:darkened|horizontal|legacy|transparent">
     <carousel name="systemcarousel">
@@ -2879,7 +2887,7 @@
       </itemTemplate>
     </textlist>
   </view>
-  <view name="system" ifSubset="systembackground:carbon controllers|mini-consoles|mini random image|mini random box|mini random video,systemview:darkened|horizontal|legacy|transparent|simple">
+  <view name="system" ifSubset="systembackground:carbon controllers|mini-consoles|minirandomimage|mini random image|minirandombox|mini random box|minirandomvideo|mini random video,systemview:darkened|horizontal|legacy|transparent|simple">
     <image name="ControllerOverlay" ifSubset="systembackground:carbon controllers|mini-consoles">
       <pos>0.5 0.305</pos>
       <maxSize>0.35 0.20</maxSize>
@@ -2890,7 +2898,7 @@
       <rotation>0</rotation>
       <zIndex>20</zIndex>
     </image>
-    <image name="box" ifSubset="systembackground:mini random image|mini random box">
+    <image name="box" ifSubset="systembackground:minirandomimage|mini random image|minirandombox|mini random box">
       <pos>0.5 0.305</pos>
       <maxSize>0.35 0.20</maxSize>
       <origin>0.5 0.5</origin>
@@ -2900,7 +2908,7 @@
       <rotation>0</rotation>
       <zIndex>20</zIndex>
     </image>
-    <video name="videobox" ifSubset="systembackground:mini random video">
+    <video name="videobox" ifSubset="systembackground:minirandomvideo|mini random video">
       <pos>0.5 0.305</pos>
       <maxSize>0.35 0.20</maxSize>
       <origin>0.5 0.5</origin>
@@ -2909,7 +2917,17 @@
       <scale>1</scale>
       <rotation>0</rotation>
       <zIndex>20</zIndex>
+      <visible>exists({system:random:video})</visible>
     </video>
+    <image name="240p-mini-video-fallback" extra="true" ifSubset="systembackground:minirandomvideo|mini random video">
+      <path>firstfile("${themePath}/art/background/${region}/${system.theme}.jpg", "${themePath}/art/background/${system.theme}.jpg", "${themePath}/art/background/collections/${system.theme}.jpg", "${themePath}/art/bg.png")</path>
+      <pos>0.5 0.305</pos>
+      <maxSize>0.35 0.20</maxSize>
+      <origin>0.5 0.5</origin>
+      <color>FFFFFF</color>
+      <zIndex>20</zIndex>
+      <visible>!exists({system:random:video})</visible>
+    </image>
     <carousel name="systemcarousel">
       <pos>0.05 0.43</pos>
       <size>0.9 0.33</size>
@@ -2917,7 +2935,7 @@
       <logoSize>0.78 0.25</logoSize>
     </carousel>
   </view>
-  <view name="system" ifSubset="systembackground:carbon controllers|mini-consoles|mini random image|mini random box|mini random video,systemview:vertical|wheel|textlist|imagegrid|groupimagegrid">
+  <view name="system" ifSubset="systembackground:carbon controllers|mini-consoles|minirandomimage|mini random image|minirandombox|mini random box|minirandomvideo|mini random video,systemview:vertical|wheel|textlist|imagegrid|groupimagegrid">
     <image name="ControllerOverlay" ifSubset="systembackground:carbon controllers|mini-consoles">
       <pos>0.20 0.49</pos>
       <maxSize>0.34 0.53</maxSize>
@@ -2928,7 +2946,7 @@
       <rotation>0</rotation>
       <zIndex>20</zIndex>
     </image>
-    <image name="box" ifSubset="systembackground:mini random image|mini random box">
+    <image name="box" ifSubset="systembackground:minirandomimage|mini random image|minirandombox|mini random box">
       <pos>0.20 0.49</pos>
       <maxSize>0.34 0.53</maxSize>
       <origin>0.5 0.5</origin>
@@ -2938,7 +2956,7 @@
       <rotation>0</rotation>
       <zIndex>20</zIndex>
     </image>
-    <video name="videobox" ifSubset="systembackground:mini random video">
+    <video name="videobox" ifSubset="systembackground:minirandomvideo|mini random video">
       <pos>0.20 0.49</pos>
       <maxSize>0.34 0.53</maxSize>
       <origin>0.5 0.5</origin>
@@ -2947,7 +2965,17 @@
       <scale>1</scale>
       <rotation>0</rotation>
       <zIndex>20</zIndex>
+      <visible>exists({system:random:video})</visible>
     </video>
+    <image name="240p-mini-video-fallback" extra="true" ifSubset="systembackground:minirandomvideo|mini random video">
+      <path>firstfile("${themePath}/art/background/${region}/${system.theme}.jpg", "${themePath}/art/background/${system.theme}.jpg", "${themePath}/art/background/collections/${system.theme}.jpg", "${themePath}/art/bg.png")</path>
+      <pos>0.20 0.49</pos>
+      <maxSize>0.34 0.53</maxSize>
+      <origin>0.5 0.5</origin>
+      <color>FFFFFF</color>
+      <zIndex>20</zIndex>
+      <visible>!exists({system:random:video})</visible>
+    </image>
     <carousel name="systemcarousel" ifSubset="systemview:vertical|wheel">
       <pos>0.42 0.2</pos>
       <size>0.53 0.55</size>
