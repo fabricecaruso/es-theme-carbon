@@ -281,7 +281,7 @@
     </image>
   </view>
   <!-- DETAILED -->
-  <view name="detailed,gamecarousel" if="!${modern}">
+  <view name="detailed" if="!${modern}">
     <video name="md_video">
       <pos>0.74 0.39</pos>
       <maxSize>0.39 0.4</maxSize>
@@ -343,6 +343,70 @@
       <size>0.38 0.132</size>
     </text>
   </view>
+
+<view name="gamecarousel">
+    <video name="md_video">
+      <pos>0.74 0.39</pos>
+      <maxSize>0.39 0.4</maxSize>
+    </video>
+    <control name="md_image">
+      <pos>0.74 0.39</pos>
+      <maxSize>0.39 0.4</maxSize>
+    </control>
+    <text name="md_description">
+      <pos>0.55 0.615</pos>
+      <size>0.38 0.25</size>
+    </text>
+    <!--
+		<image name="developerImage" extra="true">
+			<origin>1 0.5</origin>
+			<pos>0.56 0.64</pos>
+			<path>./../art/icons/copyright.svg</path>
+			<maxSize>0.022 0.022</maxSize>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>100</zIndex>
+		</image>
+	-->
+    <text name="md_developer">
+      <pos>0.55 0.88</pos>
+      <size>0.18 0.035</size>
+    </text>
+    <!--
+		<image name="genreImage" extra="true">
+			<origin>1 0.5</origin>
+			<pos>0.57 0.91</pos>
+			<path>./../art/icons/Games.png</path>
+			<maxSize>0.025 0.04</maxSize>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>100</zIndex>
+		</image>
+	-->
+    <text name="md_genre">
+      <pos>0.75 0.88</pos>
+      <size>0.18 0.035</size>
+      <alignment>right</alignment>
+    </text>
+    <!--
+		<image name="releaseDateImage" extra="true">
+			<visible>false</visible>
+		</image>
+-->
+    <text name="md_lbl_releasedate">
+      <visible>false</visible>
+    </text>
+    <text name="md_lbl_players">
+      <visible>false</visible>
+    </text>
+    <video name="md_video">
+      <pos>0.74 0.45</pos>
+      <maxSize>0.39 0.55</maxSize>
+    </video>
+    <text name="md_description">
+      <pos>0.55 0.73</pos>
+      <size>0.38 0.132</size>
+    </text>
+  </view>
+
   <!--   GRID  -->
   <view name="grid">
     <imagegrid name="gamegrid">
